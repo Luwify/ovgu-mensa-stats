@@ -75,10 +75,10 @@
       "section": null
     },
     {
-      "key": "7 brokkoli-käse-nuggets, tomatensauce, blumenkohl, bio vollkorn-penne rigate",
+      "key": "2 vegetarische schnitzel, tomatensauce, blumenkohl, bio vollkorn-penne rigate",
       "name": {
-        "de": "7 Brokkoli-Käse-Nuggets, Tomatensauce, Blumenkohl, BIO Vollkorn-Penne Rigate",
-        "en": "7 broccoli cheese nuggets, tomato sauce, cauliflower, organic wholemeal Penne Rigate"
+        "de": "2 vegetarische Schnitzel, Tomatensauce, Blumenkohl, BIO Vollkorn-Penne Rigate",
+        "en": "2 vegetarian escalopes, tomato sauce, cauliflower, organic wholemeal Penne Rigate"
       },
       "labels": [],
       "prices": {
@@ -95,36 +95,9 @@
       ],
       "codes": [
         "a1",
-        "a3",
+        "a4",
         "c",
-        "f",
         "g"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "kohlroulade mit hackfleischfüllung, zwiebelsauce, salzkartoffeln, marinierte blattsalate",
-      "name": {
-        "de": "Kohlroulade mit Hackfleischfüllung, Zwiebelsauce, Salzkartoffeln, marinierte Blattsalate",
-        "en": "stuffed cabbage with minced meat filling, onion sauce, salt potatoes, marinated leaf salads"
-      },
-      "labels": [],
-      "prices": {
-        "students": 340,
-        "staff": 510,
-        "guests": 650
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "schwein",
-          "label": "Schwein"
-        }
-      ],
-      "codes": [
-        "a1"
       ],
       "dinner": false,
       "cake": false,

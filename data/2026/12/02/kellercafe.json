@@ -17,7 +17,12 @@
         "de": "Rührei mit Blattspinat in Rahm, Salzkartoffeln",
         "en": "scrambled eggs with leaf spinach in creme, salt potatoes"
       },
-      "labels": [],
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
       "prices": {
         "students": 280,
         "staff": 450,

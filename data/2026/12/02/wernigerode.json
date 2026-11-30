@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "paprika-sahne-hähnchen, rustikales möhrengemüse oder wirsinggemüse, kartoffelstampf oder langkornreis",
+      "key": "paprika-sahne-hähnchen, rustikales möhrengemüse, kartoffelstampf oder langkornreis",
       "name": {
-        "de": "Paprika-Sahne-Hähnchen, rustikales Möhrengemüse oder Wirsinggemüse, Kartoffelstampf oder Langkornreis",
-        "en": "bell pepper cream chicken, rustic carrot vegetables or savoy cabbage vegetables, mashed potatoes or long grain rice"
+        "de": "Paprika-Sahne-Hähnchen, rustikales Möhrengemüse, Kartoffelstampf oder Langkornreis",
+        "en": "bell pepper cream chicken, rustic carrot vegetables, mashed potatoes or long grain rice"
       },
       "labels": [],
       "prices": {

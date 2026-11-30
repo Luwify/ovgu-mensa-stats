@@ -102,10 +102,10 @@
       "section": null
     },
     {
-      "key": "heidelbeer-streusel-kuchen vom blech",
+      "key": "zupfkuchen vom blech",
       "name": {
-        "de": "Heidelbeer-Streusel-Kuchen vom Blech",
-        "en": "blueberry crumble cake from the baking tray"
+        "de": "Zupfkuchen vom Blech",
+        "en": "Russian plucked cake from the baking tray"
       },
       "labels": [
         {
@@ -172,10 +172,10 @@
       "section": null
     },
     {
-      "key": "penne rigate alla norma mit pikantem auberginen-tomatensugo",
+      "key": "penne rigate alla napoli mit fruchtiger tomaten-basilikumsauce",
       "name": {
-        "de": "Penne Rigate alla Norma mit pikantem Auberginen-Tomatensugo",
-        "en": "penne rigate alla Norma with spicy eggplant tomato sauce"
+        "de": "Penne Rigate alla Napoli mit fruchtiger Tomaten-Basilikumsauce",
+        "en": "penne rigate alla Napoli with fruity tomato-basil sauce"
       },
       "labels": [
         {
@@ -196,23 +196,26 @@
         }
       ],
       "codes": [
+        "1",
         "2",
-        "a1"
+        "5",
+        "a1",
+        "l"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "käseschnitzel, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
+      "key": "käseschnitzel, tomaten-basilikumsauce, pasta, marinierte blattsalate",
       "name": {
-        "de": "Käseschnitzel, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
-        "en": "cheese escalope, tomato basil sauce, pasta or French fries, marinated leaf salads"
+        "de": "Käseschnitzel, Tomaten-Basilikumsauce, Pasta, marinierte Blattsalate",
+        "en": "cheese escalope, tomato basil sauce, pasta, marinated leaf salads"
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -243,8 +246,8 @@
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -272,15 +275,15 @@
       "section": null
     },
     {
-      "key": "gebratene hähnchenbrust appenzeller art mit röstzwiebeln und reibekäse überbacken, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
+      "key": "hähnchenbrust formaggio mit kräuter-frischkäsefüllung, tomaten-basilikumsauce, pasta, marinierte blattsalate",
       "name": {
-        "de": "Gebratene Hähnchenbrust Appenzeller Art mit Röstzwiebeln und Reibekäse überbacken, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
-        "en": "fried chicken breast 'Appenzeller style' baked with fried onions and grated cheese, tomato basil sauce, pasta or French fries, marinated leaf salads"
+        "de": "Hähnchenbrust Formaggio mit Kräuter-Frischkäsefüllung, Tomaten-Basilikumsauce, Pasta, marinierte Blattsalate",
+        "en": "chicken breast Formaggio with herb and cream cheese filling, tomato basil sauce, pasta, marinated leaf salads"
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -293,6 +296,10 @@
         {
           "key": "gefluegel",
           "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
         }
       ],
       "codes": [

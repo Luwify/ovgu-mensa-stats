@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "hähnchenschnitzel peppadew mit paprika-frischkäsefüllung, thymiansauce, pfannengemüse, langkornreis oder pommes frites",
+      "key": "hähnchenbrust formaggio mit kräuter-frischkäsefüllung, thymiansauce, pfannengemüse, langkornreis oder pommes frites",
       "name": {
-        "de": "Hähnchenschnitzel Peppadew mit Paprika-Frischkäsefüllung, Thymiansauce, Pfannengemüse, Langkornreis oder Pommes Frites",
-        "en": "chicken escalope peppadew with bell pepper cream cheese filling, thyme sauce, pan-fried vegetables, long grain rice or French fries"
+        "de": "Hähnchenbrust Formaggio mit Kräuter-Frischkäsefüllung, Thymiansauce, Pfannengemüse, Langkornreis oder Pommes Frites",
+        "en": "chicken breast Formaggio with herb and cream cheese filling, thyme sauce, pan-fried vegetables, long grain rice or French fries"
       },
       "labels": [],
       "prices": {
@@ -28,10 +28,13 @@
         {
           "key": "gefluegel",
           "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
         }
       ],
       "codes": [
-        "3",
         "a1",
         "g"
       ],
@@ -258,10 +261,10 @@
       "section": null
     },
     {
-      "key": "gebratene hähnchenbrust appenzeller art mit röstzwiebeln und reibekäse überbacken, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
+      "key": "hähnchenbrust formaggio mit kräuter-frischkäsefüllung, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Gebratene Hähnchenbrust Appenzeller Art mit Röstzwiebeln und Reibekäse überbacken, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
-        "en": "fried chicken breast 'Appenzeller style' baked with fried onions and grated cheese, tomato basil sauce, pasta or French fries, marinated leaf salads"
+        "de": "Hähnchenbrust Formaggio mit Kräuter-Frischkäsefüllung, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "chicken breast Formaggio with herb and cream cheese filling, tomato basil sauce, pasta or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -279,12 +282,15 @@
         {
           "key": "gefluegel",
           "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
         }
       ],
       "codes": [
         "a1",
-        "g",
-        "T"
+        "g"
       ],
       "dinner": true,
       "cake": false,

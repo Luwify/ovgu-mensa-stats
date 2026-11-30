@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "hähnchenschnitzel peppadew mit paprika-frischkäsefüllung, thymiansauce, pfannengemüse, langkornreis oder pommes frites",
+      "key": "hähnchen-cordon bleu mit putenkochschinken-goudafüllung, thymiansauce, pfannengemüse, langkornreis oder pommes frites",
       "name": {
-        "de": "Hähnchenschnitzel Peppadew mit Paprika-Frischkäsefüllung, Thymiansauce, Pfannengemüse, Langkornreis oder Pommes Frites",
-        "en": "chicken escalope peppadew with bell pepper cream cheese filling, thyme sauce, pan-fried vegetables, long grain rice or French fries"
+        "de": "Hähnchen-Cordon bleu mit Putenkochschinken-Goudafüllung, Thymiansauce, Pfannengemüse, Langkornreis oder Pommes Frites",
+        "en": "chicken cordon bleu with cooked turkey ham Gouda cheese filling, thyme sauce, pan-fried vegetables, long grain rice or French fries"
       },
       "labels": [],
       "prices": {
@@ -31,7 +31,8 @@
         }
       ],
       "codes": [
-        "3",
+        "2",
+        "8",
         "a1",
         "g"
       ],

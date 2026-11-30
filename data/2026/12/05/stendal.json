@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "mensa": {
+    "id": "stendal",
+    "name": {
+      "de": "Stendal",
+      "en": "Stendal"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "asiatische gemüsepfanne mit plantbased chicken in hoisinsauce mit langkornreis",
+      "name": {
+        "de": "Asiatische Gemüsepfanne mit Plantbased Chicken in Hoisinsauce mit Langkornreis",
+        "en": "Asian pan-fried vegetables with plantbased chicken in hoisin sauce with long grain rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

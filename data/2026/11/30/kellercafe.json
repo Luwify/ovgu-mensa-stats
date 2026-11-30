@@ -152,6 +152,30 @@
       "dinner": false,
       "cake": true,
       "section": null
+    },
+    {
+      "key": "7 gemüse-maultaschen, käsesauce, rucola",
+      "name": {
+        "de": "7 Gemüse-Maultaschen, Käsesauce, Rucola",
+        "en": "7 vegetable pasta bags, cheese sauce, rucola"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 280,
+        "staff": 450,
+        "guests": 590
+      },
+      "unassignedPrices": [],
+      "tags": [],
+      "codes": [],
+      "dinner": false,
+      "cake": false,
+      "section": null
     }
   ]
 }

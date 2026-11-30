@@ -12,6 +12,39 @@
   "source": "main",
   "dishes": [
     {
+      "key": "big rib-burger, kartoffelspalten, pepper-sour cream",
+      "name": {
+        "de": "Big Rib-Burger, Kartoffelspalten, Pepper-Sour Cream",
+        "en": "Big Rib Burgers, potato wedges, pepper sour cream"
+      },
+      "labels": [],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "9",
+        "a1",
+        "c",
+        "g",
+        "i",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "4 eierkuchen, heiße zimtkirschen",
       "name": {
         "de": "4 Eierkuchen, heiße Zimtkirschen",

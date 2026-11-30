@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "hähnchenschnitzel peppadew mit paprika-frischkäsefüllung, thymiansauce, pfannengemüse, langkornreis oder pommes frites",
+      "key": "hähnchenschnitzel peppadew mit paprika-frischkäsefüllung, thymiansauce, pfannengemüse, zartweizen oder pommes frites",
       "name": {
-        "de": "Hähnchenschnitzel Peppadew mit Paprika-Frischkäsefüllung, Thymiansauce, Pfannengemüse, Langkornreis oder Pommes Frites",
-        "en": "chicken escalope peppadew with bell pepper cream cheese filling, thyme sauce, pan-fried vegetables, long grain rice or French fries"
+        "de": "Hähnchenschnitzel Peppadew mit Paprika-Frischkäsefüllung, Thymiansauce, Pfannengemüse, Zartweizen oder Pommes Frites",
+        "en": "chicken escalope peppadew with bell pepper cream cheese filling, thyme sauce, pan-fried vegetables, tender wheat or French fries"
       },
       "labels": [],
       "prices": {
@@ -33,33 +33,6 @@
       "codes": [
         "3",
         "a1",
-        "g"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "kartoffel-blumenkohl-brokkoliauflauf",
-      "name": {
-        "de": "Kartoffel-Blumenkohl-Brokkoliauflauf",
-        "en": "potato cauliflower broccoli casserole"
-      },
-      "labels": [],
-      "prices": {
-        "students": 200,
-        "staff": 380,
-        "guests": 520
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegetarisch",
-          "label": "vegetarisch"
-        }
-      ],
-      "codes": [
-        "c",
         "g"
       ],
       "dinner": false,
@@ -102,12 +75,7 @@
         "de": "Mexican One-Pot mit Kartoffeln, bunten Bohnen, Paprika, Erbsen, Mais und Tomaten",
         "en": "Mexican One-Pot with potatoes, mixed beans, bell pepper, peas, corn and tomatoes"
       },
-      "labels": [
-        {
-          "de": "Ausgabe Cafeteria",
-          "en": "Counter Cafeteria"
-        }
-      ],
+      "labels": [],
       "prices": {
         "students": 200,
         "staff": 380,
@@ -123,6 +91,44 @@
       "codes": [
         "2",
         "3"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "asiatische gemüsepfanne mit plantbased chicken in hoisinsauce, langkornreis",
+      "name": {
+        "de": "Asiatische Gemüsepfanne mit Plantbased Chicken in Hoisinsauce, Langkornreis",
+        "en": "Asian pan-fried vegetables with plantbased chicken in hoisin sauce, long grain rice"
+      },
+      "labels": [
+        {
+          "de": "Ausgabe Cafeteria",
+          "en": "Counter Cafeteria"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "a1",
+        "f"
       ],
       "dinner": false,
       "cake": false,
@@ -151,43 +157,6 @@
         "3",
         "c",
         "j"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "penne rigate carbonara mit schinkenspeck in käse-sahnesauce",
-      "name": {
-        "de": "Penne Rigate Carbonara mit Schinkenspeck in Käse-Sahnesauce",
-        "en": "penne rigate Carbonara with ham in cheese cream sauce"
-      },
-      "labels": [
-        {
-          "de": "Pastabuffet",
-          "en": "pasta buffet"
-        }
-      ],
-      "prices": {
-        "students": 50,
-        "staff": 80,
-        "guests": 110
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "schwein",
-          "label": "Schwein"
-        }
-      ],
-      "codes": [
-        "1",
-        "2",
-        "3",
-        "8",
-        "a1",
-        "g",
-        "i"
       ],
       "dinner": false,
       "cake": false,
