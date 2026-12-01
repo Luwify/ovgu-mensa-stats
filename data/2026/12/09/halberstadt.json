@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "mensa": {
+    "id": "halberstadt",
+    "name": {
+      "de": "DomCafete Halberstadt",
+      "en": "DomCafete Halberstadt"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "geschnetzeltes vom hirsch mit wald- und wiesenpilzen in wacholderrahm, heidelbeer-rotkohl, semmelknödel",
+      "name": {
+        "de": "Geschnetzeltes vom Hirsch mit Wald- und Wiesenpilzen in Wacholderrahm, Heidelbeer-Rotkohl, Semmelknödel",
+        "en": "sautéed venison strips with forest and meadow mushrooms in juniper cream, blueberry red cabbage, bread dumplings"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 430,
+        "staff": 600,
+        "guests": 740
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "wild",
+          "label": "Wild"
+        }
+      ],
+      "codes": [
+        "9",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "2 kohlrabi-kräutermedaillons, paprika-rucolasauce, buttererbsen, spätzle",
+      "name": {
+        "de": "2 Kohlrabi-Kräutermedaillons, Paprika-Rucolasauce, Buttererbsen, Spätzle",
+        "en": "2 kohlrabi herb medallions, bell pepper arugula sauce, butter peas, spaetzle"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

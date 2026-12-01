@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "mensa": {
+    "id": "unicampus-unten",
+    "name": {
+      "de": "UniCampus unten",
+      "en": "UniCampus lower"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "bunter gemüsebratling, vegane sauce hollandaise, pfannengemüse, salzkartoffeln oder zartweizen",
+      "name": {
+        "de": "Bunter Gemüsebratling, vegane Sauce Hollandaise, Pfannengemüse, Salzkartoffeln oder Zartweizen",
+        "en": "colourful vegetable hash brown, vegan Sauce Hollandaise, pan-fried vegetables, salt potatoes or soft wheat"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "a5"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "putengyros, tzatziki, pommes frites, bunter weißkrautsalat",
+      "name": {
+        "de": "Putengyros, Tzatziki, Pommes Frites, bunter Weißkrautsalat",
+        "en": "turkey gyros, tzatziki, french fries, colourful white cabbage salad"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "g",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "bunter gemüsebratling, vegane sauce hollandaise, pfannengemüse oder zartweizen",
+      "name": {
+        "de": "Bunter Gemüsebratling, vegane Sauce Hollandaise, Pfannengemüse oder Zartweizen",
+        "en": "colourful vegetable hash brown, vegan Sauce Hollandaise, pan-fried vegetables or soft wheat"
+      },
+      "labels": [
+        {
+          "de": "Grab the prep",
+          "en": "Grab the prep"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "a5"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "sauerkirsch-streusel-kuchen vom blech",
+      "name": {
+        "de": "Sauerkirsch-Streusel-Kuchen vom Blech",
+        "en": "sour cherry crumble cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "spanferkel-rollbraten in bier-senfsauce, rosenkohl-möhren-pastinakengemüse, gebackene kartoffelzapfen",
+      "name": {
+        "de": "Spanferkel-Rollbraten in Bier-Senfsauce, Rosenkohl-Möhren-Pastinakengemüse, gebackene Kartoffelzapfen",
+        "en": "rolled suckling pig roast in beer mustard sauce, Brussels sprouts-carrot-parsnips vegetables, baked potato cones"
+      },
+      "labels": [],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "a3",
+        "c",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

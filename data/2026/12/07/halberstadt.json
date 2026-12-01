@@ -12,10 +12,38 @@
   "source": "main",
   "dishes": [
     {
-      "key": "brokkoli-nuss-ecke, tomatensauce, blumenkohl, spirelli-nudeln",
+      "key": "2 mini chicken-haxen, majoran-senfsauce, rahmporree, salzkartoffeln oder pommes frites",
       "name": {
-        "de": "Brokkoli-Nuss-Ecke, Tomatensauce, Blumenkohl, Spirelli-Nudeln",
-        "en": "broccoli nut steak, tomato sauce, cauliflower, spirelli noodles"
+        "de": "2 Mini Chicken-Haxen, Majoran-Senfsauce, Rahmporree, Salzkartoffeln oder Pommes Frites",
+        "en": "2 mini chicken legs, marjoram mustard sauce, cream leek, salt potatoes or French fries"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "käse-spinat-rostbratwurst, majoran-senfsauce, rahmporree, salzkartoffeln oder pommes frites",
+      "name": {
+        "de": "Käse-Spinat-Rostbratwurst, Majoran-Senfsauce, Rahmporree, Salzkartoffeln oder Pommes Frites",
+        "en": "roasted cheese spinach sausage, marjoram mustard sauce, cream leek, salt potatoes or French fries"
       },
       "labels": [],
       "prices": {
@@ -26,15 +54,14 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "vegan",
-          "label": "vegan"
+          "key": "schwein",
+          "label": "Schwein"
         }
       ],
       "codes": [
-        "a1",
-        "a4",
-        "h1",
-        "h2"
+        "8",
+        "g",
+        "j"
       ],
       "dinner": false,
       "cake": false,

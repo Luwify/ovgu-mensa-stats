@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "mensa": {
+    "id": "unicampus-unten",
+    "name": {
+      "de": "UniCampus unten",
+      "en": "UniCampus lower"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "schweinerückensteak, schmorzwiebeln in sauce, grüne bohnen oder rahm-schwarzwurzeln, pommes frites oder bratkartoffeln",
+      "name": {
+        "de": "Schweinerückensteak, Schmorzwiebeln in Sauce, grüne Bohnen oder Rahm-Schwarzwurzeln, Pommes Frites oder Bratkartoffeln",
+        "en": "pork loin steak, braised onions in sauce, green beans or creamed black salsify, french fries or fried potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "schweinerückensteak, schmorzwiebeln in sauce, grüne bohnen oder bratkartoffeln",
+      "name": {
+        "de": "Schweinerückensteak, Schmorzwiebeln in Sauce, grüne Bohnen oder Bratkartoffeln",
+        "en": "pork loin steak, braised onions in sauce, green beans or fried potatoes"
+      },
+      "labels": [
+        {
+          "de": "Grab the prep",
+          "en": "Grab the prep"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "grießbrei, zimtpflaumen, geröstete mandeln",
+      "name": {
+        "de": "Grießbrei, Zimtpflaumen, geröstete Mandeln",
+        "en": "Semolina pudding, cinnamon plums, roasted almonds"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g",
+        "h1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "fruchtiger aprikosen-quark-kuchen vom blech",
+      "name": {
+        "de": "Fruchtiger Aprikosen-Quark-Kuchen vom Blech",
+        "en": "fruity apricot quark cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "geschnetzeltes vom hirsch mit wald- und wiesenpilzen in wacholderrahm, heidelbeer-rotkohl, semmelknödel",
+      "name": {
+        "de": "Geschnetzeltes vom Hirsch mit Wald- und Wiesenpilzen in Wacholderrahm, Heidelbeer-Rotkohl, Semmelknödel",
+        "en": "sautéed venison strips with forest and meadow mushrooms in juniper cream, blueberry red cabbage, bread dumplings"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 430,
+        "staff": 600,
+        "guests": 740
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "wild",
+          "label": "Wild"
+        }
+      ],
+      "codes": [
+        "9",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

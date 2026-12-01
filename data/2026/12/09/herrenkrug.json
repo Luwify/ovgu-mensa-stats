@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "mensa": {
+    "id": "herrenkrug",
+    "name": {
+      "de": "Herrenkrug",
+      "en": "Herrenkrug"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "3 palatschinken mit quarkfüllung, zimtpflaumen, geröstete mandeln",
+      "name": {
+        "de": "3 Palatschinken mit Quarkfüllung, Zimtpflaumen, geröstete Mandeln",
+        "en": "3 pancakes with quark filling, cinnamon plums, roasted almonds"
+      },
+      "labels": [
+        {
+          "de": "Ausgabe Cafeteria",
+          "en": "Counter Cafeteria"
+        }
+      ],
+      "prices": {
+        "students": 310,
+        "staff": 480,
+        "guests": 620
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g",
+        "h1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "grießbrei, zimtpflaumen, geröstete mandeln",
+      "name": {
+        "de": "Grießbrei, Zimtpflaumen, geröstete Mandeln",
+        "en": "Semolina pudding, cinnamon plums, roasted almonds"
+      },
+      "labels": [
+        {
+          "de": "Ausgabe Cafeteria",
+          "en": "Counter Cafeteria"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g",
+        "h1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gebratene kartoffel-gnocchi, mediterranes gemüseragout, marinierter rucola",
+      "name": {
+        "de": "Gebratene Kartoffel-Gnocchi, mediterranes Gemüseragout, marinierter Rucola",
+        "en": "fried potato gnocchi, mediterranean vegetable ragout, marinated arugula"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "5",
+        "a1",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "geschnetzeltes vom hirsch mit wald- und wiesenpilzen in wacholderrahm, heidelbeer-rotkohl, semmelknödel",
+      "name": {
+        "de": "Geschnetzeltes vom Hirsch mit Wald- und Wiesenpilzen in Wacholderrahm, Heidelbeer-Rotkohl, Semmelknödel",
+        "en": "sautéed venison strips with forest and meadow mushrooms in juniper cream, blueberry red cabbage, bread dumplings"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 430,
+        "staff": 600,
+        "guests": 740
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "wild",
+          "label": "Wild"
+        }
+      ],
+      "codes": [
+        "9",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gabelspaghetti alla diavolo mit salami, paprika und zwiebel in tomaten-chilisauce",
+      "name": {
+        "de": "Gabelspaghetti alla Diavolo mit Salami, Paprika und Zwiebel in Tomaten-Chilisauce",
+        "en": "cut up shortened spaghetti alla Diavolo with salami, bell pepper and onions in tomato chili sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "a1",
+        "Q"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gabelspaghetti al broccoli mit brokkoli-cremesauce",
+      "name": {
+        "de": "Gabelspaghetti al Broccoli mit Brokkoli-Cremesauce",
+        "en": "cut up shortened spaghetti al Broccoli with broccoli cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

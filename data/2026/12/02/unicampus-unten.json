@@ -241,10 +241,10 @@
       "section": null
     },
     {
-      "key": "asiatische gemüsepfanne mit plantbased chicken in hoisinsauce, basmatireis",
+      "key": "yellow thai curry mit plantbased beef, möhren, zuckerschoten, paprika, sprossen und erdnüssen, basmatireis",
       "name": {
-        "de": "Asiatische Gemüsepfanne mit Plantbased Chicken in Hoisinsauce, Basmatireis",
-        "en": "Asian pan-fried vegetables with plantbased chicken in hoisin sauce, basmati rice"
+        "de": "Yellow Thai Curry mit Plantbased Beef, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, Basmatireis",
+        "en": "Yellow Thai curry with plant-based beef, carrots, mangetout, bell pepper, sprouts and peanuts, basmati rice"
       },
       "labels": [
         {
@@ -269,9 +269,9 @@
         }
       ],
       "codes": [
-        "1",
-        "2",
         "a1",
+        "a3",
+        "e",
         "f"
       ],
       "dinner": true,
@@ -279,10 +279,10 @@
       "section": null
     },
     {
-      "key": "schweineschnitzel cordon bleu mit schinken-käsefüllung, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "key": "schweinerückensteak in senf-zwiebel-eihülle, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Schweineschnitzel Cordon bleu mit Schinken-Käsefüllung, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
-        "en": "pork escalope cordon bleu with ham cheese filling, cream sauce, mashed potatoes or French fries, marinated leaf salads"
+        "de": "Schweinerückensteak in Senf-Zwiebel-Eihülle, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "pork loin steak in a mustard-onion egg coating, cream sauce, mashed potatoes or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -300,6 +300,77 @@
         {
           "key": "schwein",
           "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "3",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pizza-special 14:00 bis 16:00 uhr: brokkoli-pizza mit paprika und veganer sauce hollandaise",
+      "name": {
+        "de": "Pizza-Special 14:00 bis 16:00 Uhr: Brokkoli-Pizza mit Paprika und veganer Sauce Hollandaise",
+        "en": "pizza special 2:00 pm - 4:00 pm: broccoli pizza with bell peper and vegan Sauce Hollandaise"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 550,
+        "staff": 720,
+        "guests": 860
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pizza-special 14:00 bis 16:00 uhr: geflügelsalami-pizza mit gouda und oregano",
+      "name": {
+        "de": "Pizza-Special 14:00 bis 16:00 Uhr: Geflügelsalami-Pizza mit Gouda und Oregano",
+        "en": "pizza special 2:00 pm - 4:00 pm: chicken salami pizza with oregano and gouda cheese"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 550,
+        "staff": 720,
+        "guests": 860
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
         }
       ],
       "codes": [

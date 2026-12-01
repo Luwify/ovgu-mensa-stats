@@ -199,10 +199,10 @@
       "section": null
     },
     {
-      "key": "2 back-camembert, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "key": "2 back-camembert, rahmsauce oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "2 Back-Camembert, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
-        "en": "2 baked camembert, cream sauce, mashed potatoes or French fries, marinated leaf salads"
+        "de": "2 Back-Camembert, Rahmsauce oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 baked camembert, cream sauce or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -223,7 +223,6 @@
         }
       ],
       "codes": [
-        "3",
         "a1",
         "g"
       ],
@@ -232,10 +231,10 @@
       "section": null
     },
     {
-      "key": "asiatische gemüsepfanne mit plantbased chicken in hoisinsauce, basmatireis",
+      "key": "yellow thai curry mit plantbased beef, möhren, zuckerschoten, paprika, sprossen und erdnüssen, basmatireis",
       "name": {
-        "de": "Asiatische Gemüsepfanne mit Plantbased Chicken in Hoisinsauce, Basmatireis",
-        "en": "Asian pan-fried vegetables with plantbased chicken in hoisin sauce, basmati rice"
+        "de": "Yellow Thai Curry mit Plantbased Beef, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, Basmatireis",
+        "en": "Yellow Thai curry with plant-based beef, carrots, mangetout, bell pepper, sprouts and peanuts, basmati rice"
       },
       "labels": [
         {
@@ -260,9 +259,9 @@
         }
       ],
       "codes": [
-        "1",
-        "2",
         "a1",
+        "a3",
+        "e",
         "f"
       ],
       "dinner": true,
@@ -270,10 +269,10 @@
       "section": null
     },
     {
-      "key": "schweineschnitzel cordon bleu mit schinken-käsefüllung, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "key": "schweinerückensteak in senf-zwiebel-eihülle, rahmsauce oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Schweineschnitzel Cordon bleu mit Schinken-Käsefüllung, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
-        "en": "pork escalope cordon bleu with ham cheese filling, cream sauce, mashed potatoes or French fries, marinated leaf salads"
+        "de": "Schweinerückensteak in Senf-Zwiebel-Eihülle, Rahmsauce oder Pommes Frites, marinierte Blattsalate",
+        "en": "pork steak, cream sauce or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -294,9 +293,6 @@
         }
       ],
       "codes": [
-        "2",
-        "3",
-        "a1",
         "g"
       ],
       "dinner": true,

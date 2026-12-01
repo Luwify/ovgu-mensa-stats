@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "hähnchen-cordon bleu mit putenkochschinken-goudafüllung, pfeffer-rahmsauce, kaisergemüse, pommes frites oder salzkartoffeln",
+      "key": "schweineschnitzel cordon bleu mit schinken-käsefüllung, pfeffer-rahmsauce, kaisergemüse, pommes frites oder salzkartoffeln",
       "name": {
-        "de": "Hähnchen-Cordon bleu mit Putenkochschinken-Goudafüllung, Pfeffer-Rahmsauce, Kaisergemüse, Pommes Frites oder Salzkartoffeln",
-        "en": "chicken cordon bleu with cooked turkey ham Gouda cheese filling, pepper cream sauce, mixed creamed vegetables, french fries or salt potatoes"
+        "de": "Schweineschnitzel Cordon bleu mit Schinken-Käsefüllung, Pfeffer-Rahmsauce, Kaisergemüse, Pommes Frites oder Salzkartoffeln",
+        "en": "pork escalope cordon bleu with ham cheese filling, pepper cream sauce, mixed creamed vegetables, french fries or salt potatoes"
       },
       "labels": [],
       "prices": {
@@ -26,13 +26,13 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "gefluegel",
-          "label": "Geflügel"
+          "key": "schwein",
+          "label": "Schwein"
         }
       ],
       "codes": [
         "2",
-        "8",
+        "3",
         "a1",
         "g"
       ],

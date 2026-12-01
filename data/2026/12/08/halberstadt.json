@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "mensa": {
+    "id": "halberstadt",
+    "name": {
+      "de": "DomCafete Halberstadt",
+      "en": "DomCafete Halberstadt"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "brokkoli-nuss-ecke, tomatensauce, blumenkohl, fusilli tricolore",
+      "name": {
+        "de": "Brokkoli-Nuss-Ecke, Tomatensauce, Blumenkohl, Fusilli Tricolore",
+        "en": "broccoli nut steak, tomato sauce, cauliflower, fusilli tricolore"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "a4",
+        "h1",
+        "h2"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "spanferkel-rollbraten in bier-senfsauce, rosenkohl-möhren-pastinakengemüse, gebackene kartoffelzapfen",
+      "name": {
+        "de": "Spanferkel-Rollbraten in Bier-Senfsauce, Rosenkohl-Möhren-Pastinakengemüse, gebackene Kartoffelzapfen",
+        "en": "rolled suckling pig roast in beer mustard sauce, Brussels sprouts-carrot-parsnips vegetables, baked potato cones"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "a3",
+        "c",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}
