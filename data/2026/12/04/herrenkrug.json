@@ -134,15 +134,15 @@
       "section": null
     },
     {
-      "key": "apfelkuchen mit zimtstreusel",
+      "key": "zupfkuchen vom blech",
       "name": {
-        "de": "Apfelkuchen mit Zimtstreusel",
-        "en": "apple cake with cinnamon crumble"
+        "de": "Zupfkuchen vom Blech",
+        "en": "Russian plucked cake from the baking tray"
       },
       "labels": [
         {
           "de": "Der heutige Lieblingskuchen vom Mensa-Team",
-          "en": "Today's favourite cake of our Mensa-Team"
+          "en": "Today's favorite cake of the Mensa team"
         }
       ],
       "prices": {

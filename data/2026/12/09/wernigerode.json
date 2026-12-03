@@ -93,6 +93,10 @@
       "unassignedPrices": [],
       "tags": [
         {
+          "key": "schwein",
+          "label": "Schwein"
+        },
+        {
           "key": "wild",
           "label": "Wild"
         }

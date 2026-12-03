@@ -12,6 +12,48 @@
   "source": "main",
   "dishes": [
     {
+      "key": "chop suey mit plantbased beef und chinagemüse, mienudeln",
+      "name": {
+        "de": "Chop Suey mit Plantbased Beef und Chinagemüse, Mienudeln",
+        "en": "Chop Suey with plantbased beef and Chinese vegetables, mie noodles"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "5",
+        "a1",
+        "a3",
+        "f",
+        "k",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "paniertes seelachsfilet, dillsauce, leipziger allerlei, kartoffelstampf",
       "name": {
         "de": "Paniertes Seelachsfilet, Dillsauce, Leipziger Allerlei, Kartoffelstampf",
@@ -100,6 +142,37 @@
       ],
       "dinner": false,
       "cake": false,
+      "section": null
+    },
+    {
+      "key": "veganer karottenkuchen",
+      "name": {
+        "de": "Veganer Karottenkuchen",
+        "en": "vegan carrot cake"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favourite cake of our Mensa-Team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1"
+      ],
+      "dinner": false,
+      "cake": true,
       "section": null
     },
     {

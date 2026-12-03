@@ -126,11 +126,14 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "vegan",
-          "label": "vegan"
+          "key": "schwein",
+          "label": "Schwein"
         }
       ],
       "codes": [
+        "2",
+        "3",
+        "9",
         "a1"
       ],
       "dinner": false,

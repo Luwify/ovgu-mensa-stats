@@ -12,27 +12,32 @@
   "source": "main",
   "dishes": [
     {
-      "key": "paprika-sahne-hähnchen, rustikales möhrengemüse oder wirsinggemüse, kartoffelstampf oder langkornreis",
+      "key": "szegediner schweinegulasch mit sauerkraut, paprikamus, böhmische knödel",
       "name": {
-        "de": "Paprika-Sahne-Hähnchen, rustikales Möhrengemüse oder Wirsinggemüse, Kartoffelstampf oder Langkornreis",
-        "en": "bell pepper cream chicken, rustic carrot vegetables or savoy cabbage vegetables, mashed potatoes or long grain rice"
+        "de": "Szegediner Schweinegulasch mit Sauerkraut, Paprikamus, Böhmische Knödel",
+        "en": "'Szegedin style' pork goulash with sauerkraut, sweet pepper puree, Bohemian dumplings"
       },
-      "labels": [],
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
       "prices": {
-        "students": 340,
-        "staff": 510,
-        "guests": 650
+        "students": 310,
+        "staff": 480,
+        "guests": 620
       },
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "gefluegel",
-          "label": "Geflügel"
+          "key": "schwein",
+          "label": "Schwein"
         }
       ],
       "codes": [
-        "2",
-        "3",
+        "a1",
+        "c",
         "g"
       ],
       "dinner": false,
@@ -224,10 +229,10 @@
       "section": null
     },
     {
-      "key": "tagessuppe",
+      "key": "tomatencremesuppe",
       "name": {
-        "de": "Tagessuppe",
-        "en": "Soup of the day"
+        "de": "Tomatencremesuppe",
+        "en": "tomato cream soup"
       },
       "labels": [],
       "prices": {
@@ -240,9 +245,15 @@
         {
           "key": "suppe",
           "label": "Suppe"
+        },
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
         }
       ],
-      "codes": [],
+      "codes": [
+        "g"
+      ],
       "dinner": false,
       "cake": false,
       "section": null

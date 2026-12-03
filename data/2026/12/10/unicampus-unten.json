@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "mensa": {
+    "id": "unicampus-unten",
+    "name": {
+      "de": "UniCampus unten",
+      "en": "UniCampus lower"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "hähnchenbrust milano mit tomaten-käsefüllung, rahmsauce, kaisergemüse, kartoffelkroketten",
+      "name": {
+        "de": "Hähnchenbrust Milano mit Tomaten-Käsefüllung, Rahmsauce, Kaisergemüse, Kartoffelkroketten",
+        "en": "chicken breast 'Milano' with tomato cheese filling, cream sauce, mixed creamed vegetables, potato croquettes"
+      },
+      "labels": [
+        {
+          "de": "Grab the prep",
+          "en": "Grab the prep"
+        }
+      ],
+      "prices": {
+        "students": 420,
+        "staff": 590,
+        "guests": 730
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "hähnchenbrust milano mit tomaten-käsefüllung, rahmsauce, kaisergemüse, kartoffelkroketten",
+      "name": {
+        "de": "Hähnchenbrust Milano mit Tomaten-Käsefüllung, Rahmsauce, Kaisergemüse, Kartoffelkroketten",
+        "en": "chicken breast 'Milano' with tomato cheese filling, cream sauce, mixed creamed vegetables, potato croquettes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 420,
+        "staff": 590,
+        "guests": 730
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "5 fischstäbchen, zitronensauce, rahm-blattspinat oder buttererbsen, kartoffelstampf",
+      "name": {
+        "de": "5 Fischstäbchen, Zitronensauce, Rahm-Blattspinat oder Buttererbsen, Kartoffelstampf",
+        "en": "5 fish fingers, lemon sauce, creamed leaf spinach or buttered peas, mashed potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 280,
+        "staff": 450,
+        "guests": 590
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "d",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "veganer karottenkuchen mit haselnüssen",
+      "name": {
+        "de": "Veganer Karottenkuchen mit Haselnüssen",
+        "en": "vegan carrot cake with hazelnuts"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favourite cake of our Mensa-Team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "h2"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "glühweingulasch mit plantbased-chunks und wintergemüse, wildkräuterdip, haselnuss-schupfnudeln",
+      "name": {
+        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse, Wildkräuterdip, Haselnuss-Schupfnudeln",
+        "en": "mulled wine goulash with plant-based chunks and winter vegetables, wild herb dip, hazelnut potato noodles"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "5",
+        "a1",
+        "a3",
+        "a4",
+        "i",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

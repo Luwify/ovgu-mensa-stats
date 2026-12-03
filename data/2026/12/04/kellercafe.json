@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "königsberger klopse vom kalb, kapernsoße, salzkartoffeln oder langkornreis, rote beete-salat",
+      "key": "königsberger klopse vom kalb, kapernsoße, salzkartoffeln, rote beete-salat",
       "name": {
-        "de": "Königsberger Klopse vom Kalb, Kapernsoße, Salzkartoffeln oder Langkornreis, Rote Beete-Salat",
-        "en": "'Königsberger style' veal meatballs, caper sauce, salt potatoes or long grain rice, beetroot salad"
+        "de": "Königsberger Klopse vom Kalb, Kapernsoße, Salzkartoffeln, Rote Beete-Salat",
+        "en": "'Königsberger style' veal meatballs, caper sauce, salt potatoes, beetroot salad"
       },
       "labels": [],
       "prices": {
@@ -37,6 +37,89 @@
         "c",
         "g",
         "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "mexican one-pot mit kartoffeln, bunten bohnen, paprika, erbsen, mais und tomaten",
+      "name": {
+        "de": "Mexican One-Pot mit Kartoffeln, bunten Bohnen, Paprika, Erbsen, Mais und Tomaten",
+        "en": "Mexican One-Pot with potatoes, mixed beans, bell pepper, peas, corn and tomatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "3"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "erbseneintopf",
+      "name": {
+        "de": "Erbseneintopf",
+        "en": "pea stew"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "ein paar geflügel-wiener würstchen zum eintopf",
+      "name": {
+        "de": "Ein Paar Geflügel-Wiener Würstchen zum Eintopf",
+        "en": "A pair of poultry 'Vienna style' sausages to the stew"
+      },
+      "labels": [],
+      "prices": {
+        "students": 150,
+        "staff": 170,
+        "guests": 190
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "8",
+        "R",
+        "S"
       ],
       "dinner": false,
       "cake": false,
@@ -73,33 +156,6 @@
         "8",
         "9",
         "Q"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "vegane currywurst, pommes frites, rotkrautsalat",
-      "name": {
-        "de": "Vegane Currywurst, Pommes Frites, Rotkrautsalat",
-        "en": "vegan curry sausage, french fries, red cabbage salad"
-      },
-      "labels": [],
-      "prices": {
-        "students": 340,
-        "staff": 510,
-        "guests": 650
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [
-        "3",
-        "9"
       ],
       "dinner": false,
       "cake": false,

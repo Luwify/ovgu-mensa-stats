@@ -132,15 +132,19 @@
       "section": null
     },
     {
-      "key": "penne rigate alla napoletana mit geschmortem rindfleisch und wurzelgemüse",
+      "key": "all`alfredo mit käse-sahnesauce",
       "name": {
-        "de": "Penne Rigate alla Napoletana mit geschmortem Rindfleisch und Wurzelgemüse",
-        "en": "penne rigate alla Napoletana with braised beef and root vegetables"
+        "de": "all`Alfredo mit Käse-Sahnesauce",
+        "en": "all´Alfredo with cheese cream sauce"
       },
       "labels": [
         {
           "de": "Pastabuffet",
           "en": "pasta buffet"
+        },
+        {
+          "de": "Penne Rigate Save the meal",
+          "en": "penne rigate Save the meal"
         }
       ],
       "prices": {
@@ -151,13 +155,14 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "rind",
-          "label": "Rind"
+          "key": "vegetarisch",
+          "label": "vegetarisch"
         }
       ],
       "codes": [
+        "1",
         "a1",
-        "i"
+        "g"
       ],
       "dinner": false,
       "cake": false,
