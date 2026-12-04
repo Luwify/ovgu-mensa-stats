@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "date": "2026-12-11",
+  "mensa": {
+    "id": "wernigerode",
+    "name": {
+      "de": "Wernigerode",
+      "en": "Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "4 kartoffel-frischkäsetaschen, tomatendip, marinierte blattsalate",
+      "name": {
+        "de": "4 Kartoffel-Frischkäsetaschen, Tomatendip, marinierte Blattsalate",
+        "en": "4 potato cream cheese pockets, tomato dip, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "2",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "serbische bohnen-reispfanne",
+      "name": {
+        "de": "Serbische Bohnen-Reispfanne",
+        "en": "Serbian bean rice pan"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "entenkeule, orangensauce, grünkohl, kartoffelklöße mit kürbiskernschmelz",
+      "name": {
+        "de": "Entenkeule, Orangensauce, Grünkohl, Kartoffelklöße mit Kürbiskernschmelz",
+        "en": "duck leg, orange sauce, kale, potato dumplings with vegan pumpkin seed butter"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 520,
+        "staff": 690,
+        "guests": 830
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "a1",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

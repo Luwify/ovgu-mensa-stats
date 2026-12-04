@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "orientalische kürbissuppe mit kichererbsen und koriander",
+      "key": "gabelspaghetti, wurstragout mit gewürzgurkenstreifen",
       "name": {
-        "de": "Orientalische Kürbissuppe mit Kichererbsen und Koriander",
-        "en": "oriental pumpkin soup with chickpeas and coriander"
+        "de": "Gabelspaghetti, Wurstragout mit Gewürzgurkenstreifen",
+        "en": "cut up shortened spaghetti, sausage ragout with pickeld cucumber slices"
       },
       "labels": [],
       "prices": {
@@ -26,12 +26,16 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "vegan",
-          "label": "vegan"
+          "key": "schwein",
+          "label": "Schwein"
         }
       ],
       "codes": [
-        "i"
+        "2",
+        "3",
+        "8",
+        "9",
+        "a1"
       ],
       "dinner": false,
       "cake": false,

@@ -191,6 +191,112 @@
       "section": null
     },
     {
+      "key": "2 back-hirtenkäse, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "2 Back-Hirtenkäse, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 baked herder's cheese, cream sauce, mashed potatoes or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "a2",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "wok-gemüsepfanne in teriyaki-soße mit sojaschnetzel, basmatireis",
+      "name": {
+        "de": "Wok-Gemüsepfanne in Teriyaki-Soße mit Sojaschnetzel, Basmatireis",
+        "en": "Wok vegetable pan in teriyaki sauce with roasted soya, basmati rice"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 310,
+        "staff": 480,
+        "guests": 620
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "5",
+        "a1",
+        "f",
+        "l"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "hähnchencrossies, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Hähnchencrossies, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "chicken crossies, cream sauce, mashed potatoes or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "pizza-special 14:00 bis 16:00 uhr: brokkoli-pizza mit paprika und veganer sauce hollandaise",
       "name": {
         "de": "Pizza-Special 14:00 bis 16:00 Uhr: Brokkoli-Pizza mit Paprika und veganer Sauce Hollandaise",

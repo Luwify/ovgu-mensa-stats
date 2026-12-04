@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "mensa": {
+    "id": "stendal",
+    "name": {
+      "de": "Stendal",
+      "en": "Stendal"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "hähnchenbrust milano mit tomaten-käsefüllung, rahmsauce, kaisergemüse, kartoffelkroketten",
+      "name": {
+        "de": "Hähnchenbrust Milano mit Tomaten-Käsefüllung, Rahmsauce, Kaisergemüse, Kartoffelkroketten",
+        "en": "chicken breast 'Milano' with tomato cheese filling, cream sauce, mixed creamed vegetables, potato croquettes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 420,
+        "staff": 590,
+        "guests": 730
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "kidneybohnen-curry, basmatireis, koriandergrün",
+      "name": {
+        "de": "Kidneybohnen-Curry, Basmatireis, Koriandergrün",
+        "en": "kidney bean curry, basmati rice, coriander leaves"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "glühweingulasch mit plantbased-chunks und wintergemüse, wildkräuterdip, haselnuss-schupfnudeln",
+      "name": {
+        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse, Wildkräuterdip, Haselnuss-Schupfnudeln",
+        "en": "mulled wine goulash with plant-based chunks and winter vegetables, wild herb dip, hazelnut potato noodles"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "5",
+        "a1",
+        "a3",
+        "a4",
+        "i",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gabelspaghetti al peperoni mit paprika-chili-cremesauce",
+      "name": {
+        "de": "Gabelspaghetti al Peperoni mit Paprika-Chili-Cremesauce",
+        "en": "cut up shortened spaghetti al Peperoni with paprika chili cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gabelspaghetti alla casalinga mit kochschinken und erbsen in sahnesauce",
+      "name": {
+        "de": "Gabelspaghetti alla Casalinga mit Kochschinken und Erbsen in Sahnesauce",
+        "en": "cut up shortened spaghetti alla Casalinga with cooked ham and peas in cream sauce"
+      },
+      "labels": [],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "8",
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

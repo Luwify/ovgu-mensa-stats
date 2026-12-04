@@ -160,10 +160,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti alla saporita mit seelachswürfel und blattspinat in sahnesauce",
+      "key": "gabelspaghetti alla capricciosa mit kochschinken, salami, champignons und brokkoli in tomaten-sahnesauce",
       "name": {
-        "de": "Gabelspaghetti alla Saporita mit Seelachswürfel und Blattspinat in Sahnesauce",
-        "en": "cut up shortened spaghetti alla Saporita with pollock cubes and leaf spinach in cream sauce"
+        "de": "Gabelspaghetti alla Capricciosa mit Kochschinken, Salami, Champignons und Brokkoli in Tomaten-Sahnesauce",
+        "en": "cut up shortened spaghetti alla Capricciosa with cooked ham, salami, champignons and broccoli in tomato cream sauce"
       },
       "labels": [
         {
@@ -179,21 +179,18 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "alkohol",
-          "label": "enth lt Alkohol"
-        },
-        {
-          "key": "fisch",
-          "label": "Fisch"
+          "key": "schwein",
+          "label": "Schwein"
         }
       ],
       "codes": [
+        "1",
         "2",
-        "5",
+        "3",
+        "8",
         "a1",
-        "d",
         "g",
-        "l"
+        "Q"
       ],
       "dinner": false,
       "cake": false,

@@ -131,15 +131,19 @@
       "section": null
     },
     {
-      "key": "penne rigate alla primavera mit buntem gemüse in kräutersauce",
+      "key": "chop suey mit plantbased beef und chinagemüse",
       "name": {
-        "de": "Penne Rigate alla Primavera mit buntem Gemüse in Kräutersauce",
-        "en": "penne rigate alla Primavera with colourful vegetables in herb sauce"
+        "de": "Chop Suey mit Plantbased Beef und Chinagemüse",
+        "en": "Chop Suey with plantbased beef and Chinese vegetables"
       },
       "labels": [
         {
           "de": "Pastabuffet",
           "en": "pasta buffet"
+        },
+        {
+          "de": "Penne Rigate Save the meal",
+          "en": "penne rigate Save the meal"
         }
       ],
       "prices": {
@@ -150,23 +154,33 @@
       "unassignedPrices": [],
       "tags": [
         {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
           "key": "vegan",
           "label": "vegan"
         }
       ],
       "codes": [
+        "1",
+        "2",
+        "5",
         "a1",
-        "f"
+        "a3",
+        "f",
+        "k",
+        "l"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "penne rigate all´amatriciana mit kochschinken und chili in tomaten-sahnesauce",
+      "key": "penne rigate all´amatriciana mit kochschinken und chili in tomatensauce",
       "name": {
-        "de": "Penne Rigate all´Amatriciana mit Kochschinken und Chili in Tomaten-Sahnesauce",
-        "en": "penne rigate all´Amatriciana with cooked ham and chilli in tomato cream sauce"
+        "de": "Penne Rigate all´Amatriciana mit Kochschinken und Chili in Tomatensauce",
+        "en": "penne rigate all´Amatriciana with cooked ham and chilli in tomato sauce"
       },
       "labels": [
         {
@@ -190,8 +204,8 @@
         "2",
         "3",
         "8",
-        "a1",
-        "g"
+        "9",
+        "a1"
       ],
       "dinner": false,
       "cake": false,

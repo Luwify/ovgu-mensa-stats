@@ -1,0 +1,299 @@
+{
+  "schema": 1,
+  "date": "2026-12-11",
+  "mensa": {
+    "id": "unicampus-unten",
+    "name": {
+      "de": "UniCampus unten",
+      "en": "UniCampus lower"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "schweinehacksteak big rib, barbecuesauce, chili-bohnen oder erbsen-maisgemüse, kartoffelspalten",
+      "name": {
+        "de": "Schweinehacksteak Big Rib, Barbecuesauce, Chili-Bohnen oder Erbsen-Maisgemüse, Kartoffelspalten",
+        "en": "minced pork steak big rib, barbecue sauce, Chilli beans or pea corn vegetables, potato wedges"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "a1",
+        "c",
+        "i",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "2 back-camembert, preiselbeeren, buntes gemüseallerlei in rahm, zartweizen",
+      "name": {
+        "de": "2 Back-Camembert, Preiselbeeren, buntes Gemüseallerlei in Rahm, Zartweizen",
+        "en": "2 baked camembert, European cranberries, colourful mixed cream vegetables, tender wheat"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "2 back-camembert, preiselbeeren, buntes gemüseallerlei in rahm, zartweizen",
+      "name": {
+        "de": "2 Back-Camembert, Preiselbeeren, buntes Gemüseallerlei in Rahm, Zartweizen",
+        "en": "2 baked camembert, European cranberries, colourful mixed cream vegetables, tender wheat"
+      },
+      "labels": [
+        {
+          "de": "Grab the prep",
+          "en": "Grab the prep"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "papageienkuchen",
+      "name": {
+        "de": "Papageienkuchen",
+        "en": "rainbow sheet cake"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favourite cake of our Mensa-Team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1",
+        "c",
+        "g",
+        "A"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "entenkeule, orangensauce, grünkohl, kartoffelklöße mit geröstetem semmelschmelz",
+      "name": {
+        "de": "Entenkeule, Orangensauce, Grünkohl, Kartoffelklöße mit geröstetem Semmelschmelz",
+        "en": "duck leg, orange sauce, kale, potato dumplings with breadcrumbs butter"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 520,
+        "staff": 690,
+        "guests": 830
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "a1",
+        "g",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "tagessuppe",
+      "name": {
+        "de": "Tagessuppe",
+        "en": "soup of the day"
+      },
+      "labels": [],
+      "prices": {
+        "students": 60,
+        "staff": 80,
+        "guests": 100
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "suppe",
+          "label": "Suppe"
+        }
+      ],
+      "codes": [],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "käseschnitzel, tomatensauce, pasta oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Käseschnitzel, Tomatensauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "cheese escalope, tomato sauce, pasta or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "2 rote beete-puffer, tomatensauce, pasta oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "2 Rote Beete-Puffer, Tomatensauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 beetroot hash browns, tomato sauce, pasta or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "putengyros-reispfanne mit paprika, weißkohl und grünen bohnen, tzatziki",
+      "name": {
+        "de": "Putengyros-Reispfanne mit Paprika, Weißkohl und grünen Bohnen, Tzatziki",
+        "en": "turkey gyros rice pan with bell peppers, white cabbage and green beans, tzatziki"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "g",
+        "i"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    }
+  ]
+}
