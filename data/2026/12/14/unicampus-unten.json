@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "mensa": {
+    "id": "unicampus-unten",
+    "name": {
+      "de": "UniCampus unten",
+      "en": "UniCampus lower"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "veggie köttbullar, rahmsauce, buttererbsen, preiselbeeren, kartoffelstampf",
+      "name": {
+        "de": "Veggie Köttbullar, Rahmsauce, Buttererbsen, Preiselbeeren, Kartoffelstampf",
+        "en": "veggie köttbullar, cream sauce, butter peas, European cranberries, mashed potatoes"
+      },
+      "labels": [
+        {
+          "de": "Grab the prep",
+          "en": "Grab the prep"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "a4",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "geschmorte rinderroulade, zwiebelsauce, rotkohl oder balkangemüse, kartoffelklöße oder salzkartoffeln",
+      "name": {
+        "de": "Geschmorte Rinderroulade, Zwiebelsauce, Rotkohl oder Balkangemüse, Kartoffelklöße oder Salzkartoffeln",
+        "en": "braised beef roulade, onion sauce, red cabbage or Balkan vegetables, potato dumplings or salt potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 450,
+        "staff": 620,
+        "guests": 760
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "rind",
+          "label": "Rind"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "5",
+        "8",
+        "9",
+        "g",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "red thai curry mit hähnchen, möhren, zuckerschoten, paprika, sprossen und erdnüssen, bio-langkornreis",
+      "name": {
+        "de": "Red Thai Curry mit Hähnchen, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, BIO-Langkornreis",
+        "en": "Red Thai curry with chicken, carrots, sugar snaps, bell peppers, sprouts and peanuts, organic long grain rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "e",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "veganer marmor-kirschkuchen",
+      "name": {
+        "de": "Veganer Marmor-Kirschkuchen",
+        "en": "vegan marble cake with cherries"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favourite cake of our Mensa-Team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "veggie köttbullar, rahmsauce, buttererbsen, preiselbeeren, kartoffelstampf",
+      "name": {
+        "de": "Veggie Köttbullar, Rahmsauce, Buttererbsen, Preiselbeeren, Kartoffelstampf",
+        "en": "veggie köttbullar, cream sauce, butter peas, European cranberries, mashed potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "a4",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "käseschnitzel, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Käseschnitzel, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "cheese escalope, tomato basil sauce, pasta or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "2 quinoa-erbsen-frikadellen, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "2 Quinoa-Erbsen-Frikadellen, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 fried quinoa pea patties, tomato basil sauce, pasta or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "paprika-sahne-hähnchen, bunter gemüsereis",
+      "name": {
+        "de": "Paprika-Sahne-Hähnchen, bunter Gemüsereis",
+        "en": "bell pepper cream chicken, colourful vegetable rice"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 310,
+        "staff": 480,
+        "guests": 620
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "2",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

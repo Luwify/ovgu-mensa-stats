@@ -204,15 +204,15 @@
       "section": null
     },
     {
-      "key": "käseschnitzel, tomatensauce, pasta, marinierte blattsalate",
+      "key": "käseschnitzel, tomatensauce, pasta oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Käseschnitzel, Tomatensauce, Pasta, marinierte Blattsalate",
-        "en": "cheese escalope, tomato sauce, pasta, marinated leaf salads"
+        "de": "Käseschnitzel, Tomatensauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "cheese escalope, tomato sauce, pasta or French fries, marinated leaf salads"
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -236,15 +236,15 @@
       "section": null
     },
     {
-      "key": "2 rote beete-puffer, tomatensauce, pasta, marinierte blattsalate",
+      "key": "2 rote beete-puffer, tomatensauce, pasta oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "2 Rote Beete-Puffer, Tomatensauce, Pasta, marinierte Blattsalate",
-        "en": "2 beetroot hash browns, tomato sauce, pasta, marinated leaf salads"
+        "de": "2 Rote Beete-Puffer, Tomatensauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 beetroot hash browns, tomato sauce, pasta or French fries, marinated leaf salads"
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -274,8 +274,8 @@
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {

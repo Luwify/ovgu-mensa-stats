@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "date": "2026-12-11",
+  "mensa": {
+    "id": "stendal",
+    "name": {
+      "de": "Stendal",
+      "en": "Stendal"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "2 back-hirtenkäse, preiselbeeren, buntes gemüseallerlei in rahm, zartweizen",
+      "name": {
+        "de": "2 Back-Hirtenkäse, Preiselbeeren, buntes Gemüseallerlei in Rahm, Zartweizen",
+        "en": "2 baked herder's cheese, European cranberries, colourful mixed cream vegetables, tender wheat"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "a2",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "tofugulasch puszta art mit paprika, zwiebel und gewürzgurke, bio vollkorn-penne rigate",
+      "name": {
+        "de": "Tofugulasch Puszta Art mit Paprika, Zwiebel und Gewürzgurke, BIO Vollkorn-Penne Rigate",
+        "en": "tofu goulash 'Puszta style' with bell pepper, onion and pickled cucumber, organic wholemeal Penne Rigate"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "entenkeule, orangensauce, grünkohl, kartoffelklöße mit geröstetem semmelschmelz",
+      "name": {
+        "de": "Entenkeule, Orangensauce, Grünkohl, Kartoffelklöße mit geröstetem Semmelschmelz",
+        "en": "duck leg, orange sauce, kale, potato dumplings with breadcrumbs butter"
+      },
+      "labels": [
+        {
+          "de": "Aktion",
+          "en": "Special offer"
+        }
+      ],
+      "prices": {
+        "students": 520,
+        "staff": 690,
+        "guests": 830
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "a1",
+        "g",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

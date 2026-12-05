@@ -209,15 +209,15 @@
       "section": null
     },
     {
-      "key": "2 back-hirtenkäse, rahmsauce oder pommes frites, marinierte blattsalate",
+      "key": "2 back-hirtenkäse, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "2 Back-Hirtenkäse, Rahmsauce oder Pommes Frites, marinierte Blattsalate",
-        "en": "2 baked herder's cheese, cream sauce or French fries, marinated leaf salads"
+        "de": "2 Back-Hirtenkäse, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 baked herder's cheese, cream sauce, mashed potatoes or French fries, marinated leaf salads"
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -233,6 +233,7 @@
         }
       ],
       "codes": [
+        "3",
         "a1",
         "a2",
         "g"
@@ -249,8 +250,8 @@
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -281,15 +282,15 @@
       "section": null
     },
     {
-      "key": "hähnchencrossies, rahmsauce oder pommes frites, marinierte blattsalate",
+      "key": "hähnchencrossies, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Hähnchencrossies, Rahmsauce oder Pommes Frites, marinierte Blattsalate",
-        "en": "chicken crossies, cream sauce or French fries, marinated leaf salads"
+        "de": "Hähnchencrossies, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "chicken crossies, cream sauce, mashed potatoes or French fries, marinated leaf salads"
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -305,6 +306,7 @@
         }
       ],
       "codes": [
+        "3",
         "a1",
         "g"
       ],

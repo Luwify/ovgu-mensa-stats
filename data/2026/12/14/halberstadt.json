@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "mensa": {
+    "id": "halberstadt",
+    "name": {
+      "de": "DomCafete Halberstadt",
+      "en": "DomCafete Halberstadt"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "putengeschnetzeltes arabische art in koriander-frischkäsesoße, grüne bohnen, basmatireis",
+      "name": {
+        "de": "Putengeschnetzeltes Arabische Art in Koriander-Frischkäsesoße, grüne Bohnen, Basmatireis",
+        "en": "turkey strips 'Arabic style' in coriander cream cheese sauce, green beans, basmati rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "vegetarisch gefüllte zucchini, tomatensauce, brokkoli, couscous",
+      "name": {
+        "de": "Vegetarisch gefüllte Zucchini, Tomatensauce, Brokkoli, Couscous",
+        "en": "vegetarian filled courgette, tomato sauce, broccoli, couscous"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "2",
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gabelspaghetti, belugalinsen-bolognese, veganer käseersatz",
+      "name": {
+        "de": "Gabelspaghetti, Belugalinsen-Bolognese, veganer Käseersatz",
+        "en": "cut up shortened spaghetti, beluga lentil bolognese, vegan cheese substitute"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

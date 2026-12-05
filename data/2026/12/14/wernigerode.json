@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "mensa": {
+    "id": "wernigerode",
+    "name": {
+      "de": "Wernigerode",
+      "en": "Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "königsberger klopse vom kalb, kapernsoße, salzkartoffeln, rote beete-salat",
+      "name": {
+        "de": "Königsberger Klopse vom Kalb, Kapernsoße, Salzkartoffeln, Rote Beete-Salat",
+        "en": "'Königsberger style' veal meatballs, caper sauce, salt potatoes, beetroot salad"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "9",
+        "a1",
+        "a3",
+        "c",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "spirelli-nudeln, bolognese mit bio-sonnenblumenhack und mediterranem gemüse, veganer käseersatz",
+      "name": {
+        "de": "Spirelli-Nudeln, Bolognese mit BIO-Sonnenblumenhack und mediterranem Gemüse, veganer Käseersatz",
+        "en": "spirelli pasta, Bolognese with organic sunflower mince and mediterranean vegetables, vegan cheese substitute"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "barbecue-jackfruit-burger, kartoffelspalten, avocadodip",
+      "name": {
+        "de": "Barbecue-Jackfruit-Burger, Kartoffelspalten, Avocadodip",
+        "en": "barbecue jackfruit burger, potato wedges, avocado dip"
+      },
+      "labels": [],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "3",
+        "9",
+        "a1",
+        "a4",
+        "f",
+        "i",
+        "k"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "tex mex bowl - hackbällchen, chili con quinoa, ranchsalat, guacamole, chiasamen, koriander",
+      "name": {
+        "de": "Tex Mex Bowl - Hackbällchen, Chili con Quinoa, Ranchsalat, Guacamole, Chiasamen, Koriander",
+        "en": "Tex Mex Bowl - meatballs, chilli con quinoa, ranch salad, guacamole, chia seeds,coriander"
+      },
+      "labels": [],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "a1",
+        "c",
+        "g",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "schwedische hackbällchen köttbullar, rahmsauce, buttererbsen, preiselbeeren, kartoffelstampf",
+      "name": {
+        "de": "Schwedische Hackbällchen Köttbullar, Rahmsauce, Buttererbsen, Preiselbeeren, Kartoffelstampf",
+        "en": "'Swedish style' meatballs Köttbullar, cream sauce, butter peas, European cranberries, mashed potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

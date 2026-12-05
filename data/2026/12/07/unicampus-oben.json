@@ -140,10 +140,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti al pomodoro mit fruchtigem tomaten-zwiebel-basilikumsugo",
+      "key": "gabelspaghetti, bolognese aus rinderhackfleisch und wurzelgemüse",
       "name": {
-        "de": "Gabelspaghetti al Pomodoro mit fruchtigem Tomaten-Zwiebel-Basilikumsugo",
-        "en": "cut up shortened spaghetti al Pomodoro with fruity tomato-onion-basil sugo"
+        "de": "Gabelspaghetti, Bolognese aus Rinderhackfleisch und Wurzelgemüse",
+        "en": "cut up shortened spaghetti, Bolognese made from ground beef and root vegetables"
       },
       "labels": [
         {
@@ -159,26 +159,27 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "vegan",
-          "label": "vegan"
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
         }
       ],
       "codes": [
-        "1",
-        "2",
-        "5",
         "a1",
-        "l"
+        "i"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "gabelspaghetti al formaggio mit kräuter-käsesauce",
+      "key": "gabelspaghetti al formaggio mit pilz- kräuter-käsesauce",
       "name": {
-        "de": "Gabelspaghetti al Formaggio mit Kräuter-Käsesauce",
-        "en": "cut up shortened spaghetti al Formaggio with herb cheese sauce"
+        "de": "Gabelspaghetti al Formaggio mit Pilz- Kräuter-Käsesauce",
+        "en": "cut up shortened spaghetti al Formaggio with mushroom herb cheese sauce"
       },
       "labels": [
         {
@@ -215,8 +216,8 @@
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -247,8 +248,8 @@
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -279,8 +280,8 @@
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {

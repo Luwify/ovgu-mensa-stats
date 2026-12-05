@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "mensa": {
+    "id": "herrenkrug",
+    "name": {
+      "de": "Herrenkrug",
+      "en": "Herrenkrug"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "geschmorte rinderroulade, zwiebelsauce, rotkohl oder balkangemüse, kartoffelklöße oder salzkartoffeln",
+      "name": {
+        "de": "Geschmorte Rinderroulade, Zwiebelsauce, Rotkohl oder Balkangemüse, Kartoffelklöße oder Salzkartoffeln",
+        "en": "braised beef roulade, onion sauce, red cabbage or Balkan vegetables, potato dumplings or salt potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 450,
+        "staff": 620,
+        "guests": 760
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "rind",
+          "label": "Rind"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "5",
+        "8",
+        "9",
+        "g",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "one-pot pasta mit brokkoli, champignons, tomaten und basilikum",
+      "name": {
+        "de": "One-Pot Pasta mit Brokkoli, Champignons, Tomaten und Basilikum",
+        "en": "One-pot pasta with broccoli, champignons, tomato and basil"
+      },
+      "labels": [
+        {
+          "de": "Ausgabe Cafeteria",
+          "en": "Counter Cafeteria"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "5",
+        "a1",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "red thai curry mit hähnchen, möhren, zuckerschoten, paprika, sprossen und erdnüssen, bio-langkornreis",
+      "name": {
+        "de": "Red Thai Curry mit Hähnchen, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, BIO-Langkornreis",
+        "en": "Red Thai curry with chicken, carrots, sugar snaps, bell peppers, sprouts and peanuts, organic long grain rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "e",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "veggie köttbullar, rahmsauce, buttererbsen, preiselbeeren, kartoffelstampf",
+      "name": {
+        "de": "Veggie Köttbullar, Rahmsauce, Buttererbsen, Preiselbeeren, Kartoffelstampf",
+        "en": "veggie köttbullar, cream sauce, butter peas, European cranberries, mashed potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "a4",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

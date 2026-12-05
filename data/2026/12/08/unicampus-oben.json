@@ -131,6 +131,39 @@
       "section": null
     },
     {
+      "key": "sauerkirsch-streusel-kuchen vom blech",
+      "name": {
+        "de": "Sauerkirsch-Streusel-Kuchen vom Blech",
+        "en": "sour cherry crumble cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
       "key": "gabelspaghetti alla contadina mit champignons in tomaten-basilikumsauce",
       "name": {
         "de": "Gabelspaghetti alla Contadina mit Champignons in Tomaten-Basilikumsauce",
@@ -202,15 +235,15 @@
       "section": null
     },
     {
-      "key": "2 vegetarische schnitzel, tomaten-basilikumsauce, pasta, marinierte blattsalate",
+      "key": "2 vegetarische schnitzel, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "2 vegetarische Schnitzel, Tomaten-Basilikumsauce, Pasta, marinierte Blattsalate",
-        "en": "2 vegetarian escalopes, tomato basil sauce, pasta, marinated leaf salads"
+        "de": "2 vegetarische Schnitzel, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 vegetarian escalopes, tomato basil sauce, pasta or French fries, marinated leaf salads"
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -243,8 +276,8 @@
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
@@ -272,15 +305,15 @@
       "section": null
     },
     {
-      "key": "hähnchenschnitzel piccata im käsemantel, tomaten-basilikumsauce, pasta, marinierte blattsalate",
+      "key": "hähnchenschnitzel piccata im käsemantel, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Hähnchenschnitzel Piccata im Käsemantel, Tomaten-Basilikumsauce, Pasta, marinierte Blattsalate",
-        "en": "chicken escalope piccata in cheese coating, tomato basil sauce, pasta, marinated leaf salads"
+        "de": "Hähnchenschnitzel Piccata im Käsemantel, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
+        "en": "chicken escalope piccata in cheese coating, tomato basil sauce, pasta or French fries, marinated leaf salads"
       },
       "labels": [
         {
-          "de": "Abendessen im oberen Speisesaal",
-          "en": "Dinner in the upper dining room"
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
         }
       ],
       "prices": {
