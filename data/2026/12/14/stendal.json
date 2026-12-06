@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "mensa": {
+    "id": "stendal",
+    "name": {
+      "de": "Stendal",
+      "en": "Stendal"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "geschmorte rinderroulade, zwiebelsauce, rotkohl oder balkangemüse, kartoffelklöße oder salzkartoffeln",
+      "name": {
+        "de": "Geschmorte Rinderroulade, Zwiebelsauce, Rotkohl oder Balkangemüse, Kartoffelklöße oder Salzkartoffeln",
+        "en": "braised beef roulade, onion sauce, red cabbage or Balkan vegetables, potato dumplings or salt potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 450,
+        "staff": 620,
+        "guests": 760
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "rind",
+          "label": "Rind"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "5",
+        "8",
+        "9",
+        "g",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "red thai curry mit hähnchen, möhren, zuckerschoten, paprika, sprossen und erdnüssen, bio-langkornreis",
+      "name": {
+        "de": "Red Thai Curry mit Hähnchen, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, BIO-Langkornreis",
+        "en": "Red Thai curry with chicken, carrots, sugar snaps, bell peppers, sprouts and peanuts, organic long grain rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "e",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "veggie köttbullar, rahmsauce, buttererbsen, preiselbeeren, kartoffelstampf",
+      "name": {
+        "de": "Veggie Köttbullar, Rahmsauce, Buttererbsen, Preiselbeeren, Kartoffelstampf",
+        "en": "veggie köttbullar, cream sauce, butter peas, European cranberries, mashed potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "a4",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni al broccoli mit brokkoli-cremesauce",
+      "name": {
+        "de": "Makkaroni al Broccoli mit Brokkoli-Cremesauce",
+        "en": "macaroni al Broccoli with broccoli cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni alla boscaiola mit mischpilzen und schinkenspeck in tomaten-sahnesauce",
+      "name": {
+        "de": "Makkaroni alla Boscaiola mit Mischpilzen und Schinkenspeck in Tomaten-Sahnesauce",
+        "en": "macaroni alla Boscaiola with mixed mushrooms and bacon in tomato cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "8",
+        "a1",
+        "g",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}
