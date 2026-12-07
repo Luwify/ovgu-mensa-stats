@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "mensa": {
+    "id": "stendal",
+    "name": {
+      "de": "Stendal",
+      "en": "Stendal"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "gabelspaghetti, belugalinsen-bolognese, veganer käseersatz",
+      "name": {
+        "de": "Gabelspaghetti, Belugalinsen-Bolognese, veganer Käseersatz",
+        "en": "cut up shortened spaghetti, beluga lentil bolognese, vegan cheese substitute"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "allgäuer spätzleauflauf mit wirsing, schwarzwurzeln und schmelzkäse, röstzwiebeln dazu marinierte blattsalate",
+      "name": {
+        "de": "Allgäuer Spätzleauflauf mit Wirsing, Schwarzwurzeln und Schmelzkäse, Röstzwiebeln dazu marinierte Blattsalate",
+        "en": "spaetzle casserole 'Allgäuer style' with savoy cabbage, black salsifies and processed cheese, fried onions and marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

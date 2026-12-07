@@ -143,43 +143,6 @@
       "dinner": false,
       "cake": false,
       "section": null
-    },
-    {
-      "key": "schwedische hackbällchen köttbullar, rahmsauce, buttererbsen, preiselbeeren, kartoffelstampf",
-      "name": {
-        "de": "Schwedische Hackbällchen Köttbullar, Rahmsauce, Buttererbsen, Preiselbeeren, Kartoffelstampf",
-        "en": "'Swedish style' meatballs Köttbullar, cream sauce, butter peas, European cranberries, mashed potatoes"
-      },
-      "labels": [],
-      "prices": {
-        "students": 380,
-        "staff": 550,
-        "guests": 690
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "gefluegel",
-          "label": "Geflügel"
-        },
-        {
-          "key": "rind",
-          "label": "Rind"
-        },
-        {
-          "key": "schwein",
-          "label": "Schwein"
-        }
-      ],
-      "codes": [
-        "3",
-        "a1",
-        "c",
-        "g"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
     }
   ]
 }

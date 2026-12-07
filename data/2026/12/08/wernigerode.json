@@ -168,6 +168,41 @@
       "section": null
     },
     {
+      "key": "allgäuer spätzleauflauf mit wirsing, schwarzwurzeln und schmelzkäse, röstzwiebeln, marinierter feldsalat mit apfel und walnüssen",
+      "name": {
+        "de": "Allgäuer Spätzleauflauf mit Wirsing, Schwarzwurzeln und Schmelzkäse, Röstzwiebeln, marinierter Feldsalat mit Apfel und Walnüssen",
+        "en": "spaetzle casserole 'Allgäuer style' with savoy cabbage, black salsifies and processed cheese, fried onions, marinated lamb´s lettuce with apple and walnuts"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1",
+        "c",
+        "g",
+        "h3"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
       "name": {
         "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",

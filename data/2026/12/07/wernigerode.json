@@ -104,16 +104,57 @@
       "section": null
     },
     {
-      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "key": "paniertes seelachsfilet, meerrettichsauce, leipziger allerlei, salzkartoffeln",
       "name": {
-        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
-        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+        "de": "Paniertes Seelachsfilet, Meerrettichsauce, Leipziger Allerlei, Salzkartoffeln",
+        "en": "breaded pollock fillet, horseradish sauce, mixed vegetables 'Leipzig style', salt potatoes"
       },
-      "labels": [],
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
       "prices": {
-        "students": 200,
-        "staff": 380,
-        "guests": 520
+        "students": 310,
+        "staff": 480,
+        "guests": 620
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "a1",
+        "d",
+        "g",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "apfelkuchen mit zimtstreusel",
+      "name": {
+        "de": "Apfelkuchen mit Zimtstreusel",
+        "en": "apple cake with cinnamon crumble"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favourite cake of our Mensa-Team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
       },
       "unassignedPrices": [],
       "tags": [
@@ -123,12 +164,12 @@
         }
       ],
       "codes": [
-        "3",
+        "a1",
         "c",
-        "j"
+        "g"
       ],
       "dinner": false,
-      "cake": false,
+      "cake": true,
       "section": null
     }
   ]

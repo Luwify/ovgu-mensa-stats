@@ -12,37 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "hähnchenschnitzel, rahmsauce, möhren-erbsen-maisgemüse, pommes frites oder salzkartoffeln",
+      "key": "hackbällchen mit tomatensauce, möhren-erbsen-maisgemüse, pommes frites oder salzkartoffeln",
       "name": {
-        "de": "Hähnchenschnitzel, Rahmsauce, Möhren-Erbsen-Maisgemüse, Pommes Frites oder Salzkartoffeln",
-        "en": "chicken escalope, cream sauce, carrot-pea-corn vegetables, french fries or salt potatoes"
-      },
-      "labels": [],
-      "prices": {
-        "students": 370,
-        "staff": 540,
-        "guests": 680
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "gefluegel",
-          "label": "Geflügel"
-        }
-      ],
-      "codes": [
-        "a1",
-        "g"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "hackbällchen mit tomatensauce, möhren-erbsengemüse, pommes frites oder salzkartoffeln",
-      "name": {
-        "de": "Hackbällchen mit Tomatensauce, Möhren-Erbsengemüse, Pommes Frites oder Salzkartoffeln",
-        "en": "meatballs with tomato sauce, carrot pea vegetables, french fries or salt potatoes"
+        "de": "Hackbällchen mit Tomatensauce, Möhren-Erbsen-Maisgemüse, Pommes Frites oder Salzkartoffeln",
+        "en": "meatballs with tomato sauce, carrot-pea-corn vegetables, french fries or salt potatoes"
       },
       "labels": [],
       "prices": {
@@ -72,10 +45,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti, belugalinsen-bolognese, veganer käseersatz",
+      "key": "spaghetti, belugalinsen-bolognese, veganer käseersatz",
       "name": {
-        "de": "Gabelspaghetti, Belugalinsen-Bolognese, veganer Käseersatz",
-        "en": "cut up shortened spaghetti, beluga lentil bolognese, vegan cheese substitute"
+        "de": "Spaghetti, Belugalinsen-Bolognese, veganer Käseersatz",
+        "en": "spaghetti, beluga lentil bolognese, vegan cheese substitute"
       },
       "labels": [
         {
@@ -103,41 +76,6 @@
         "1",
         "a1",
         "i"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "allgäuer spätzleauflauf mit wirsing, schwarzwurzeln und schmelzkäse, röstzwiebeln, marinierter feldsalat mit apfel und walnüssen",
-      "name": {
-        "de": "Allgäuer Spätzleauflauf mit Wirsing, Schwarzwurzeln und Schmelzkäse, Röstzwiebeln, marinierter Feldsalat mit Apfel und Walnüssen",
-        "en": "spaetzle casserole 'Allgäuer style' with savoy cabbage, black salsifies and processed cheese, fried onions, marinated lamb´s lettuce with apple and walnuts"
-      },
-      "labels": [
-        {
-          "de": "Aktion",
-          "en": "Special offer"
-        }
-      ],
-      "prices": {
-        "students": 340,
-        "staff": 510,
-        "guests": 650
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegetarisch",
-          "label": "vegetarisch"
-        }
-      ],
-      "codes": [
-        "1",
-        "a1",
-        "c",
-        "g",
-        "h3"
       ],
       "dinner": false,
       "cake": false,
@@ -172,10 +110,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti al pomodoro mit fruchtigem tomaten-zwiebel-basilikumsugo",
+      "key": "penne rigate al pomodoro mit fruchtigem tomaten-zwiebel-basilikumsugo",
       "name": {
-        "de": "Gabelspaghetti al Pomodoro mit fruchtigem Tomaten-Zwiebel-Basilikumsugo",
-        "en": "cut up shortened spaghetti al Pomodoro with fruity tomato-onion-basil sugo"
+        "de": "Penne Rigate al Pomodoro mit fruchtigem Tomaten-Zwiebel-Basilikumsugo",
+        "en": "Penne Rigate al Pomodoro with fruity tomato-onion-basil sugo"
       },
       "labels": [
         {
@@ -207,10 +145,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti carbonara mit schinkenspeck in käse-sahnesauce",
+      "key": "penne rigate carbonara mit schinkenspeck in käse-sahnesauce",
       "name": {
-        "de": "Gabelspaghetti Carbonara mit Schinkenspeck in Käse-Sahnesauce",
-        "en": "cut up shortened spaghetti Carbonara with ham in cheese cream sauce"
+        "de": "Penne Rigate Carbonara mit Schinkenspeck in Käse-Sahnesauce",
+        "en": "Penne Rigate Carbonara with ham in cheese cream sauce"
       },
       "labels": [
         {
@@ -233,11 +171,8 @@
       "codes": [
         "1",
         "2",
-        "3",
-        "8",
         "a1",
-        "g",
-        "i"
+        "g"
       ],
       "dinner": false,
       "cake": false,
