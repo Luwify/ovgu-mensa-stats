@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "bunter gemüsebratling, vegane sauce hollandaise, pfannengemüse, salzkartoffeln oder zartweizen",
+      "key": "bunter gemüsebratling, vegane sauce hollandaise, gemüseallerlei, salzkartoffeln oder gerste",
       "name": {
-        "de": "Bunter Gemüsebratling, vegane Sauce Hollandaise, Pfannengemüse, Salzkartoffeln oder Zartweizen",
-        "en": "colourful vegetable hash brown, vegan Sauce Hollandaise, pan-fried vegetables, salt potatoes or soft wheat"
+        "de": "Bunter Gemüsebratling, vegane Sauce Hollandaise, Gemüseallerlei, Salzkartoffeln oder Gerste",
+        "en": "colourful vegetable hash brown, vegan Sauce Hollandaise, mixed vegetables, salt potatoes oder barley"
       },
       "labels": [],
       "prices": {
@@ -32,38 +32,9 @@
       ],
       "codes": [
         "a1",
-        "a5"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "putengyros, tzatziki, pommes frites, bunter weißkrautsalat",
-      "name": {
-        "de": "Putengyros, Tzatziki, Pommes Frites, bunter Weißkrautsalat",
-        "en": "turkey gyros, tzatziki, french fries, colourful white cabbage salad"
-      },
-      "labels": [],
-      "prices": {
-        "students": 380,
-        "staff": 550,
-        "guests": 690
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "gefluegel",
-          "label": "Geflügel"
-        },
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        }
-      ],
-      "codes": [
-        "g",
-        "i"
+        "a3",
+        "a5",
+        "f"
       ],
       "dinner": false,
       "cake": false,
@@ -162,34 +133,6 @@
         "a3",
         "c",
         "g",
-        "j"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
-      "name": {
-        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
-        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
-      },
-      "labels": [],
-      "prices": {
-        "students": 200,
-        "staff": 380,
-        "guests": 520
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegetarisch",
-          "label": "vegetarisch"
-        }
-      ],
-      "codes": [
-        "3",
-        "c",
         "j"
       ],
       "dinner": false,

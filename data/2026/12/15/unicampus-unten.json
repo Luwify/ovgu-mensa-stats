@@ -1,0 +1,305 @@
+{
+  "schema": 1,
+  "date": "2026-12-15",
+  "mensa": {
+    "id": "unicampus-unten",
+    "name": {
+      "de": "UniCampus unten",
+      "en": "UniCampus lower"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "pökelnacken vom schwein, meerrettichsauce, sauerkraut, salzkartoffeln",
+      "name": {
+        "de": "Pökelnacken vom Schwein, Meerrettichsauce, Sauerkraut, Salzkartoffeln",
+        "en": "cured pork neck, horseradish sauce, sauerkraut, salt potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "5",
+        "g",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gebratene hähnchenbrust, orangen-estragonsauce, möhren-zucchini-pastinakengemüse oder kartoffelkroketten",
+      "name": {
+        "de": "Gebratene Hähnchenbrust, Orangen-Estragonsauce, Möhren-Zucchini-Pastinakengemüse oder Kartoffelkroketten",
+        "en": "fried chicken breast, orange estragon sauce, carrot-courgette-parsnip vegetables and potato croquettes"
+      },
+      "labels": [
+        {
+          "de": "Grab the prep",
+          "en": "Grab the prep"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gebratene hähnchenbrust, orangen-estragonsauce, möhren-zucchini-pastinakengemüse oder zuckerschoten, wildreismischung oder kartoffelkroketten",
+      "name": {
+        "de": "Gebratene Hähnchenbrust, Orangen-Estragonsauce, Möhren-Zucchini-Pastinakengemüse oder Zuckerschoten, Wildreismischung oder Kartoffelkroketten",
+        "en": "fried chicken breast, orange estragon sauce, carrot-courgette-parsnip vegetables or sugar snaps, wild rice mix and potato croquettes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "christmas-burger - grain-bun, plantbased chicken, cranberry-coleslaw, chili-zimtcrème, feldsalat, pommes frites, tomaten-zwiebelchutney",
+      "name": {
+        "de": "Christmas-Burger - Grain-Bun, Plantbased Chicken, Cranberry-Coleslaw, Chili-Zimtcrème, Feldsalat, Pommes Frites, Tomaten-Zwiebelchutney",
+        "en": "Christmas burger-grain bun,plantbased chicken,cranberry coleslaw,chili-cinnamon cream,farmer lettuce, french fries, tomato onion chutney"
+      },
+      "labels": [],
+      "prices": {
+        "students": 410,
+        "staff": 580,
+        "guests": 720
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "5",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "j",
+        "k",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "himbeer-streusel-kuchen vom blech",
+      "name": {
+        "de": "Himbeer-Streusel-Kuchen vom Blech",
+        "en": "raspberry crumble cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "champignon-ragout mit porree und crème fraîche, semmelknödel, marinierte blattsalate",
+      "name": {
+        "de": "Champignon-Ragout mit Porree und Crème fraîche, Semmelknödel, marinierte Blattsalate",
+        "en": "champignon ragout with leek and crème fraîche, bread dumplings, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 220,
+        "staff": 390,
+        "guests": 530
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "vegane bratwurst, zwiebelsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Vegane Bratwurst, Zwiebelsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "frieg vegan sausage, onion sauce, mashed potatoes or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a4",
+        "f"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "2 rinderhacksteaks bifteki mit weißkäsewürfel, zwiebelsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "2 Rinderhacksteaks Bifteki mit Weißkäsewürfel, Zwiebelsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 minced beef steaks Bifteki with white cheese cubes, onion sauce, mashed potatoes or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "a1",
+        "a3",
+        "a4",
+        "c",
+        "f",
+        "g",
+        "i",
+        "j"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

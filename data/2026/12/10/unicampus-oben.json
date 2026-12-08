@@ -232,10 +232,10 @@
       "section": null
     },
     {
-      "key": "vegan gefüllte kohlroulade, paprika-cremesauce, salzkartoffeln oder pommes frites, marinierte blattsalate",
+      "key": "paprikaschote mit bunter gemüsefüllung, paprika-cremesauce, salzkartoffeln oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Vegan gefüllte Kohlroulade, Paprika-Cremesauce, Salzkartoffeln oder Pommes Frites, marinierte Blattsalate",
-        "en": "Vegan stuffed cabbage roulade, bell pepper cream sauce, salt potatoes or French fries, marinated leaf salads"
+        "de": "Paprikaschote mit bunter Gemüsefüllung, Paprika-Cremesauce, Salzkartoffeln oder Pommes Frites, marinierte Blattsalate",
+        "en": "bell pepper with colourful vegetable filling, bell pepper cream sauce, salt potatoes or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -251,12 +251,18 @@
       "unassignedPrices": [],
       "tags": [
         {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
           "key": "vegan",
           "label": "vegan"
         }
       ],
       "codes": [
+        "a1",
         "f",
+        "i",
         "j"
       ],
       "dinner": true,

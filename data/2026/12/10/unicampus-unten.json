@@ -205,6 +205,44 @@
       "section": null
     },
     {
+      "key": "paprikaschote mit bunter gemüsefüllung, paprika-cremesauce, salzkartoffeln oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Paprikaschote mit bunter Gemüsefüllung, Paprika-Cremesauce, Salzkartoffeln oder Pommes Frites, marinierte Blattsalate",
+        "en": "bell pepper with colourful vegetable filling, bell pepper cream sauce, salt potatoes or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "f",
+        "i",
+        "j"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "putenschnitzel, paprika-cremesauce, salzkartoffeln oder pommes frites, marinierte blattsalate",
       "name": {
         "de": "Putenschnitzel, Paprika-Cremesauce, Salzkartoffeln oder Pommes Frites, marinierte Blattsalate",

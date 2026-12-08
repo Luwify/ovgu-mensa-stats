@@ -76,6 +76,39 @@
       "section": null
     },
     {
+      "key": "magdeburger butter-zucker-kuchen vom blech",
+      "name": {
+        "de": "Magdeburger Butter-Zucker-Kuchen vom Blech",
+        "en": "butter sugar cake 'Magdeburg Style' from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
       "key": "geschnetzeltes vom hirsch mit wald- und wiesenpilzen in wacholderrahm, heidelbeer-rotkohl, semmelknödel",
       "name": {
         "de": "Geschnetzeltes vom Hirsch mit Wald- und Wiesenpilzen in Wacholderrahm, Heidelbeer-Rotkohl, Semmelknödel",

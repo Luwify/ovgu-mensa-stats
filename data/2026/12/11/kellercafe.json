@@ -12,6 +12,39 @@
   "source": "main",
   "dishes": [
     {
+      "key": "szegediner schweinegulasch mit sauerkraut, böhmische knödel",
+      "name": {
+        "de": "Szegediner Schweinegulasch mit Sauerkraut, Böhmische Knödel",
+        "en": "'Szegedin style' pork goulash with sauerkraut, Bohemian dumplings"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 280,
+        "staff": 450,
+        "guests": 590
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "spirelli-nudeln, bolognese mit sonnenblumenhack und mediterranem gemüse, veganer käseersatz",
       "name": {
         "de": "Spirelli-Nudeln, Bolognese mit Sonnenblumenhack und mediterranem Gemüse, veganer Käseersatz",

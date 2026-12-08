@@ -24,16 +24,8 @@
         "guests": 650
       },
       "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [
-        "a1",
-        "a5"
-      ],
+      "tags": [],
+      "codes": [],
       "dinner": false,
       "cake": false,
       "section": null

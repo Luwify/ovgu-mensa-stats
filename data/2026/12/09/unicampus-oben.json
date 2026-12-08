@@ -142,10 +142,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti alla diavolo mit salami, paprika und zwiebel in tomaten-chilisauce",
+      "key": "pasta rindergulasch",
       "name": {
-        "de": "Gabelspaghetti alla Diavolo mit Salami, Paprika und Zwiebel in Tomaten-Chilisauce",
-        "en": "cut up shortened spaghetti alla Diavolo with salami, bell pepper and onions in tomato chili sauce"
+        "de": "Pasta Rindergulasch",
+        "en": "pasta beef goulash"
       },
       "labels": [
         {
@@ -161,26 +161,22 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "schwein",
-          "label": "Schwein"
+          "key": "rind",
+          "label": "Rind"
         }
       ],
       "codes": [
-        "1",
-        "2",
-        "3",
-        "a1",
-        "Q"
+        "a1"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "gabelspaghetti al broccoli mit brokkoli-cremesauce",
+      "key": "pasta al broccoli mit brokkoli-cremesauce",
       "name": {
-        "de": "Gabelspaghetti al Broccoli mit Brokkoli-Cremesauce",
-        "en": "cut up shortened spaghetti al Broccoli with broccoli cream sauce"
+        "de": "Pasta al Broccoli mit Brokkoli-Cremesauce",
+        "en": "pasta al Broccoli with broccoli cream sauce"
       },
       "labels": [
         {

@@ -196,10 +196,10 @@
       "section": null
     },
     {
-      "key": "2 vegetarische schnitzel, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
+      "key": "2 vegetarische schnitzel, tomaten-basilikumsauce, reis oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "2 vegetarische Schnitzel, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
-        "en": "2 vegetarian escalopes, tomato basil sauce, pasta or French fries, marinated leaf salads"
+        "de": "2 vegetarische Schnitzel, Tomaten-Basilikumsauce, Reis oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 vegetarian escalopes, tomato basil sauce, rice or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -230,10 +230,10 @@
       "section": null
     },
     {
-      "key": "bunte gemüse-tajine mit dörrobst und gerösteten mandeln, couscous",
+      "key": "bunte gemüse-tajine mit dörrobst und gerösteten mandeln, reis",
       "name": {
-        "de": "Bunte Gemüse-Tajine mit Dörrobst und gerösteten Mandeln, Couscous",
-        "en": "Colorful vegetable tajine with dried fruits and roasted almonds, couscous"
+        "de": "Bunte Gemüse-Tajine mit Dörrobst und gerösteten Mandeln, Reis",
+        "en": "Colorful vegetable tajine with dried fruits and roasted almonds, rice"
       },
       "labels": [
         {
@@ -257,7 +257,6 @@
         "2",
         "3",
         "5",
-        "a1",
         "h1",
         "l"
       ],
@@ -266,10 +265,10 @@
       "section": null
     },
     {
-      "key": "hähnchenschnitzel piccata im käsemantel, tomaten-basilikumsauce, pasta oder pommes frites, marinierte blattsalate",
+      "key": "hähnchenschnitzel piccata im käsemantel, tomaten-basilikumsauce, reis oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Hähnchenschnitzel Piccata im Käsemantel, Tomaten-Basilikumsauce, Pasta oder Pommes Frites, marinierte Blattsalate",
-        "en": "chicken escalope piccata in cheese coating, tomato basil sauce, pasta or French fries, marinated leaf salads"
+        "de": "Hähnchenschnitzel Piccata im Käsemantel, Tomaten-Basilikumsauce, Reis oder Pommes Frites, marinierte Blattsalate",
+        "en": "chicken escalope piccata in cheese coating, tomato basil sauce, rice or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -287,6 +286,10 @@
         {
           "key": "gefluegel",
           "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
         }
       ],
       "codes": [
