@@ -101,6 +101,37 @@
       "section": null
     },
     {
+      "key": "spirelli-nudeln, bolognese mit bio-sonnenblumenhack und mediterranem gemüse, veganer käseersatz",
+      "name": {
+        "de": "Spirelli-Nudeln, Bolognese mit BIO-Sonnenblumenhack und mediterranem Gemüse, veganer Käseersatz",
+        "en": "spirelli pasta, Bolognese with organic sunflower mince and mediterranean vegetables, vegan cheese substitute"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "christmas-burger - grain-bun, plantbased chicken, cranberry-coleslaw, chili-zimtcrème, feldsalat, pommes frites, tomaten-zwiebelchutney",
       "name": {
         "de": "Christmas-Burger - Grain-Bun, Plantbased Chicken, Cranberry-Coleslaw, Chili-Zimtcrème, Feldsalat, Pommes Frites, Tomaten-Zwiebelchutney",

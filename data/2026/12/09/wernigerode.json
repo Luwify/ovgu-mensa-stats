@@ -45,6 +45,44 @@
       "section": null
     },
     {
+      "key": "gemüse-maultaschen, käsesauce, kürbis-linsengemüse mit apfel und lauch",
+      "name": {
+        "de": "Gemüse-Maultaschen, Käsesauce, Kürbis-Linsengemüse mit Apfel und Lauch",
+        "en": "vegetable pasta bags, cheese sauce, pumpkin lentil vegetables with apple and leek"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "1",
+        "3",
+        "5",
+        "a1",
+        "c",
+        "g",
+        "i",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "2 schwarzwurzel-käse-knusperrauten, paprika-rucolasauce, buttererbsen, spätzle",
       "name": {
         "de": "2 Schwarzwurzel-Käse-Knusperrauten, Paprika-Rucolasauce, Buttererbsen, Spätzle",
@@ -108,10 +146,80 @@
       "section": null
     },
     {
-      "key": "farfalle alla diavolo mit salami, paprika und zwiebel in tomaten-chilisauce",
+      "key": "zupfkuchen vom blech",
       "name": {
-        "de": "Farfalle alla Diavolo mit Salami, Paprika und Zwiebel in Tomaten-Chilisauce",
-        "en": "farfalle alla Diavolo with salami, bell pepper and onions in tomato chili sauce"
+        "de": "Zupfkuchen vom Blech",
+        "en": "Russian plucked cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "pasta carbonara mit schinkenspeck in käse-sahnesauce",
+      "name": {
+        "de": "Pasta Carbonara mit Schinkenspeck in Käse-Sahnesauce",
+        "en": "pasta Carbonara with ham in cheese cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "8",
+        "a1",
+        "g",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pasta alla diavolo mit salami, paprika und zwiebel in tomaten-chilisauce",
+      "name": {
+        "de": "Pasta alla Diavolo mit Salami, Paprika und Zwiebel in Tomaten-Chilisauce",
+        "en": "pasta alla Diavolo with salami, bell pepper and onions in tomato chili sauce"
       },
       "labels": [
         {
@@ -143,10 +251,10 @@
       "section": null
     },
     {
-      "key": "farfalle al formaggio mit kräuter-käsesauce",
+      "key": "pasta al formaggio mit kräuter-käsesauce",
       "name": {
-        "de": "Farfalle al Formaggio mit Kräuter-Käsesauce",
-        "en": "farfalle al Formaggio with herb cheese sauce"
+        "de": "Pasta al Formaggio mit Kräuter-Käsesauce",
+        "en": "pasta al Formaggio with herb cheese sauce"
       },
       "labels": [
         {

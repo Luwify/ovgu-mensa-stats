@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "date": "2026-12-15",
+  "mensa": {
+    "id": "stendal",
+    "name": {
+      "de": "Stendal",
+      "en": "Stendal"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "gebratene hähnchenbrust, orangen-estragonsauce, möhren-zucchini-pastinakengemüse oder zuckerschoten, wildreismischung oder kartoffelkroketten",
+      "name": {
+        "de": "Gebratene Hähnchenbrust, Orangen-Estragonsauce, Möhren-Zucchini-Pastinakengemüse oder Zuckerschoten, Wildreismischung oder Kartoffelkroketten",
+        "en": "fried chicken breast, orange estragon sauce, carrot-courgette-parsnip vegetables or sugar snaps, wild rice mix and potato croquettes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "3 quarkkäulchen, zimtzucker, apfelmus",
+      "name": {
+        "de": "3 Quarkkäulchen, Zimtzucker, Apfelmus",
+        "en": "3 hash browns with quark, cinnamon sugar, apple puree"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "christmas-burger - grain-bun, plantbased chicken, cranberry-coleslaw, chili-zimtcrème, feldsalat, pommes frites, tomaten-zwiebelchutney",
+      "name": {
+        "de": "Christmas-Burger - Grain-Bun, Plantbased Chicken, Cranberry-Coleslaw, Chili-Zimtcrème, Feldsalat, Pommes Frites, Tomaten-Zwiebelchutney",
+        "en": "Christmas burger-grain bun,plantbased chicken,cranberry coleslaw,chili-cinnamon cream,farmer lettuce, french fries, tomato onion chutney"
+      },
+      "labels": [],
+      "prices": {
+        "students": 410,
+        "staff": 580,
+        "guests": 720
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "5",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "j",
+        "k",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni alla siciliana mit zucchini und aubergine in tomatensugo",
+      "name": {
+        "de": "Makkaroni alla Siciliana mit Zucchini und Aubergine in Tomatensugo",
+        "en": "macaroni alla Siciliana with courgette and eggplant in tomato sugo"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni carbonara mit schinkenspeck in käse-sahnesauce",
+      "name": {
+        "de": "Makkaroni Carbonara mit Schinkenspeck in Käse-Sahnesauce",
+        "en": "macaroni Carbonara with ham in cheese cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "8",
+        "a1",
+        "g",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

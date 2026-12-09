@@ -201,10 +201,10 @@
       "section": null
     },
     {
-      "key": "tagessuppe",
+      "key": "erbsensuppe",
       "name": {
-        "de": "Tagessuppe",
-        "en": "soup of the day"
+        "de": "Erbsensuppe",
+        "en": "pea soup"
       },
       "labels": [],
       "prices": {
@@ -217,9 +217,15 @@
         {
           "key": "suppe",
           "label": "Suppe"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
         }
       ],
-      "codes": [],
+      "codes": [
+        "i"
+      ],
       "dinner": false,
       "cake": false,
       "section": null

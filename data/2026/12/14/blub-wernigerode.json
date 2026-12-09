@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "mensa": {
+    "id": "blub-wernigerode",
+    "name": {
+      "de": "blub Wernigerode",
+      "en": "blub Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "2 fischfrikadellen, gemüse-remoulade, kartoffel-dippers, beilagensalat",
+      "name": {
+        "de": "2 Fischfrikadellen, Gemüse-Remoulade, Kartoffel-Dippers, Beilagensalat",
+        "en": "2 fishcakes, vegetable remoulade, potato dippers, side salad"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "9",
+        "a1",
+        "c",
+        "d",
+        "g",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

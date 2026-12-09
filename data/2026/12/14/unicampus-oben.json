@@ -12,108 +12,21 @@
   "source": "main",
   "dishes": [
     {
-      "key": "pfannengyros, tzatziki, pommes frites oder langkornreis, bunter weißkrautsalat",
+      "key": "pizza margherita mit pesto",
       "name": {
-        "de": "Pfannengyros, Tzatziki, Pommes Frites oder Langkornreis, bunter Weißkrautsalat",
-        "en": "pan-fried gyros, tzatziki, french fries or long grain rice, colourful white cabbage salad"
-      },
-      "labels": [],
-      "prices": {
-        "students": 370,
-        "staff": 540,
-        "guests": 680
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
-        {
-          "key": "schwein",
-          "label": "Schwein"
-        }
-      ],
-      "codes": [
-        "i"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "veganes pfannengyros, tzatziki, pommes frites oder langkornreis, bunter weißkrautsalat",
-      "name": {
-        "de": "Veganes Pfannengyros, Tzatziki, Pommes Frites oder Langkornreis, bunter Weißkrautsalat",
-        "en": "vegan pan-fried gyros, tzatziki, french fries or long grain rice, colourful white cabbage salad"
-      },
-      "labels": [],
-      "prices": {
-        "students": 370,
-        "staff": 540,
-        "guests": 680
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "one-pot pasta mit brokkoli, champignons, tomaten und basilikum",
-      "name": {
-        "de": "One-Pot Pasta mit Brokkoli, Champignons, Tomaten und Basilikum",
-        "en": "One-pot pasta with broccoli, champignons, tomato and basil"
-      },
-      "labels": [],
-      "prices": {
-        "students": 200,
-        "staff": 380,
-        "guests": 520
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [
-        "1",
-        "5",
-        "a1",
-        "l"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "makkaroni al pesto mit basilikum-pestocreme",
-      "name": {
-        "de": "Makkaroni al Pesto mit Basilikum-Pestocreme",
-        "en": "macaroni al Pesto with basil pesto cream"
+        "de": "Pizza Margherita mit Pesto",
+        "en": "Pizza Margherita with pesto"
       },
       "labels": [
         {
-          "de": "Pastabuffet",
-          "en": "pasta buffet"
+          "de": "Unser Special im HighUp",
+          "en": "our special at HighUp"
         }
       ],
       "prices": {
-        "students": 50,
-        "staff": 80,
-        "guests": 110
+        "students": 550,
+        "staff": 720,
+        "guests": 860
       },
       "unassignedPrices": [],
       "tags": [
@@ -122,49 +35,14 @@
           "label": "Knoblauch"
         },
         {
-          "key": "vegan",
-          "label": "vegan"
+          "key": "vegetarisch",
+          "label": "vegetarisch"
         }
       ],
       "codes": [
-        "a1",
-        "f"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "makkaroni alla boscaiola mit mischpilzen und schinkenspeck in tomaten-sahnesauce",
-      "name": {
-        "de": "Makkaroni alla Boscaiola mit Mischpilzen und Schinkenspeck in Tomaten-Sahnesauce",
-        "en": "macaroni alla Boscaiola with mixed mushrooms and bacon in tomato cream sauce"
-      },
-      "labels": [
-        {
-          "de": "Pastabuffet",
-          "en": "pasta buffet"
-        }
-      ],
-      "prices": {
-        "students": 50,
-        "staff": 80,
-        "guests": 110
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "schwein",
-          "label": "Schwein"
-        }
-      ],
-      "codes": [
-        "2",
-        "3",
-        "8",
         "a1",
         "g",
-        "i"
+        "h1"
       ],
       "dinner": false,
       "cake": false,

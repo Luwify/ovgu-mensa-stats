@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "5 fischstäbchen, zitronensauce, rahm-blattspinat oder buttererbsen, kartoffelstampf",
+      "key": "5 fischstäbchen, zitronensauce, rahm-blattspinat, kartoffelstampf",
       "name": {
-        "de": "5 Fischstäbchen, Zitronensauce, Rahm-Blattspinat oder Buttererbsen, Kartoffelstampf",
-        "en": "5 fish fingers, lemon sauce, creamed leaf spinach or buttered peas, mashed potatoes"
+        "de": "5 Fischstäbchen, Zitronensauce, Rahm-Blattspinat, Kartoffelstampf",
+        "en": "5 fish fingers, lemon sauce, creamed leaf spinach, mashed potatoes"
       },
       "labels": [],
       "prices": {

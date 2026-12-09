@@ -102,6 +102,39 @@
       "dinner": false,
       "cake": false,
       "section": null
+    },
+    {
+      "key": "grießbrei, zimtpflaumen, geröstete mandeln",
+      "name": {
+        "de": "Grießbrei, Zimtpflaumen, geröstete Mandeln",
+        "en": "Semolina pudding, cinnamon plums, roasted almonds"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g",
+        "h1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
     }
   ]
 }

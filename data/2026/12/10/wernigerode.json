@@ -79,10 +79,10 @@
       "section": null
     },
     {
-      "key": "glühweingulasch mit plantbased-chunks und wintergemüse, wildkräuterdip, haselnuss-schupfnudeln",
+      "key": "glühweingulasch mit plantbased-chunks und wintergemüse, wildkräuterdip, mandel-schupfnudeln",
       "name": {
-        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse, Wildkräuterdip, Haselnuss-Schupfnudeln",
-        "en": "mulled wine goulash with plant-based chunks and winter vegetables, wild herb dip, hazelnut potato noodles"
+        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse, Wildkräuterdip, Mandel-Schupfnudeln",
+        "en": "mulled wine goulash with plant-based chunks and winter vegetables, wild herb dip, almond potato noodles"
       },
       "labels": [
         {
@@ -111,12 +111,84 @@
         "a1",
         "a3",
         "a4",
+        "h1",
         "i",
         "j",
         "l"
       ],
       "dinner": false,
       "cake": false,
+      "section": null
+    },
+    {
+      "key": "spanferkel-rollbraten in bier-senfsauce, rosenkohl-möhren-pastinakengemüse, gebackene kartoffelzapfen",
+      "name": {
+        "de": "Spanferkel-Rollbraten in Bier-Senfsauce, Rosenkohl-Möhren-Pastinakengemüse, gebackene Kartoffelzapfen",
+        "en": "rolled suckling pig roast in beer mustard sauce, Brussels sprouts-carrot-parsnips vegetables, baked potato cones"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "a3",
+        "c",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pflaumen-streusel-kuchen vom blech",
+      "name": {
+        "de": "Pflaumen-Streusel-Kuchen vom Blech",
+        "en": "plum crumble cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
       "section": null
     },
     {
@@ -148,10 +220,45 @@
       "section": null
     },
     {
-      "key": "farfalle al peperoni mit paprika-chili-cremesauce",
+      "key": "pasta, wurstragout mit gewürzgurkenstreifen",
       "name": {
-        "de": "Farfalle al Peperoni mit Paprika-Chili-Cremesauce",
-        "en": "farfalle al Peperoni with paprika chili cream sauce"
+        "de": "Pasta, Wurstragout mit Gewürzgurkenstreifen",
+        "en": "pasta, sausage ragout with pickeld cucumber slices"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "8",
+        "9",
+        "a1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pasta al peperoni mit paprika-chili-cremesauce",
+      "name": {
+        "de": "Pasta al Peperoni mit Paprika-Chili-Cremesauce",
+        "en": "pasta al Peperoni with paprika chili cream sauce"
       },
       "labels": [
         {
@@ -175,6 +282,39 @@
         "2",
         "a1",
         "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pasta al formaggio mit kräuter-käsesauce",
+      "name": {
+        "de": "Pasta al Formaggio mit Kräuter-Käsesauce",
+        "en": "pasta al Formaggio with herb cheese sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1",
+        "g"
       ],
       "dinner": false,
       "cake": false,

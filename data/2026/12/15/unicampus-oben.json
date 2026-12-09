@@ -12,189 +12,33 @@
   "source": "main",
   "dishes": [
     {
-      "key": "pfannengyros, tzatziki, pommes frites oder langkornreis, bunter weißkrautsalat",
+      "key": "pizza spinaci mit gorgonzola",
       "name": {
-        "de": "Pfannengyros, Tzatziki, Pommes Frites oder Langkornreis, bunter Weißkrautsalat",
-        "en": "pan-fried gyros, tzatziki, french fries or long grain rice, colourful white cabbage salad"
-      },
-      "labels": [],
-      "prices": {
-        "students": 370,
-        "staff": 540,
-        "guests": 680
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
-        {
-          "key": "schwein",
-          "label": "Schwein"
-        }
-      ],
-      "codes": [
-        "i"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "veganes pfannengyros, tzatziki, pommes frites oder langkornreis, bunter weißkrautsalat",
-      "name": {
-        "de": "Veganes Pfannengyros, Tzatziki, Pommes Frites oder Langkornreis, bunter Weißkrautsalat",
-        "en": "vegan pan-fried gyros, tzatziki, french fries or long grain rice, colourful white cabbage salad"
-      },
-      "labels": [],
-      "prices": {
-        "students": 370,
-        "staff": 540,
-        "guests": 680
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "spirelli-nudeln, bolognese mit bio-sonnenblumenhack und mediterranem gemüse, veganer käseersatz",
-      "name": {
-        "de": "Spirelli-Nudeln, Bolognese mit BIO-Sonnenblumenhack und mediterranem Gemüse, veganer Käseersatz",
-        "en": "spirelli pasta, Bolognese with organic sunflower mince and mediterranean vegetables, vegan cheese substitute"
-      },
-      "labels": [],
-      "prices": {
-        "students": 200,
-        "staff": 380,
-        "guests": 520
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [
-        "1",
-        "a1"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "himbeer-streusel-kuchen vom blech",
-      "name": {
-        "de": "Himbeer-Streusel-Kuchen vom Blech",
-        "en": "raspberry crumble cake from the baking tray"
+        "de": "Pizza Spinaci mit Gorgonzola",
+        "en": "Pizza Spinaci with gorgonzola"
       },
       "labels": [
         {
-          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
-          "en": "Today's favorite cake of the Mensa team"
+          "de": "Unser Special im HighUp",
+          "en": "our special at HighUp"
         }
       ],
       "prices": {
-        "students": 150,
-        "staff": 180,
-        "guests": 210
+        "students": 550,
+        "staff": 720,
+        "guests": 860
       },
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "vegetarisch",
-          "label": "vegetarisch"
+          "key": "knoblauch",
+          "label": "Knoblauch"
         }
       ],
       "codes": [
         "a1",
-        "c",
-        "g"
-      ],
-      "dinner": false,
-      "cake": true,
-      "section": null
-    },
-    {
-      "key": "makkaroni alla siciliana mit zucchini und aubergine in tomatensugo",
-      "name": {
-        "de": "Makkaroni alla Siciliana mit Zucchini und Aubergine in Tomatensugo",
-        "en": "macaroni alla Siciliana with courgette and eggplant in tomato sugo"
-      },
-      "labels": [
-        {
-          "de": "Pastabuffet",
-          "en": "pasta buffet"
-        }
-      ],
-      "prices": {
-        "students": 50,
-        "staff": 80,
-        "guests": 110
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [
-        "a1"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "makkaroni al ragù alla bolognese mit rinderhack und wurzelgemüse in tomatensauce",
-      "name": {
-        "de": "Makkaroni al Ragù alla Bolognese mit Rinderhack und Wurzelgemüse in Tomatensauce",
-        "en": "macaroni al Ragù alla Bolognese with minced beef and root vegetables in tomato sauce"
-      },
-      "labels": [
-        {
-          "de": "Pastabuffet",
-          "en": "pasta buffet"
-        }
-      ],
-      "prices": {
-        "students": 50,
-        "staff": 80,
-        "guests": 110
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
-        {
-          "key": "rind",
-          "label": "Rind"
-        }
-      ],
-      "codes": [
-        "a1",
-        "i"
+        "g",
+        "T"
       ],
       "dinner": false,
       "cake": false,

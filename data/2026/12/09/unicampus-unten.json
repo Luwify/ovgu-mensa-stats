@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "schweinerückensteak, schmorzwiebeln in sauce, grüne bohnen oder rahm-schwarzwurzeln, pommes frites oder bratkartoffeln",
+      "key": "schweinerückensteak, schmorzwiebeln in sauce, grüne bohnen oder rahm-kohlrabi, pommes frites oder bratkartoffeln",
       "name": {
-        "de": "Schweinerückensteak, Schmorzwiebeln in Sauce, grüne Bohnen oder Rahm-Schwarzwurzeln, Pommes Frites oder Bratkartoffeln",
-        "en": "pork loin steak, braised onions in sauce, green beans or creamed black salsify, french fries or fried potatoes"
+        "de": "Schweinerückensteak, Schmorzwiebeln in Sauce, grüne Bohnen oder Rahm-Kohlrabi, Pommes Frites oder Bratkartoffeln",
+        "en": "pork loin steak, braised onions in sauce, green beans or creamed kohlrabi, french fries or fried potatoes"
       },
       "labels": [],
       "prices": {
@@ -257,6 +257,7 @@
         "5",
         "a1",
         "f",
+        "i",
         "l"
       ],
       "dinner": true,

@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "date": "2026-12-16",
+  "mensa": {
+    "id": "herrenkrug",
+    "name": {
+      "de": "Herrenkrug",
+      "en": "Herrenkrug"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "kasslerbraten, karotten-sauerkraut oder möhren-kohlrabigemüse, semmelknödel",
+      "name": {
+        "de": "Kasslerbraten, Karotten-Sauerkraut oder Möhren-Kohlrabigemüse, Semmelknödel",
+        "en": "smoked pork roast, carrot sauerkraut or carrot kohlrabi vegetables, bread dumplings"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "8",
+        "a1",
+        "c",
+        "g",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "mini-schweinegrillhaxe, majoran-senfsauce, karotten-sauerkraut oder möhren-kohlrabigemüse, semmelknödel",
+      "name": {
+        "de": "Mini-Schweinegrillhaxe, Majoran-Senfsauce, Karotten-Sauerkraut oder Möhren-Kohlrabigemüse, Semmelknödel",
+        "en": "small grilled pork leg, marjoram mustard sauce, carrot sauerkraut or carrot kohlrabi vegetables, bread dumplings"
+      },
+      "labels": [],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "kichererbsenbällchen, steckrüben-karotten-lauchcurry, basmatireis",
+      "name": {
+        "de": "Kichererbsenbällchen, Steckrüben-Karotten-Lauchcurry, Basmatireis",
+        "en": "falafel, turnip-carrot-leek curry, basmati rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 310,
+        "staff": 480,
+        "guests": 620
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "3 quarkkäulchen, zimtzucker, apfelmus",
+      "name": {
+        "de": "3 Quarkkäulchen, Zimtzucker, Apfelmus",
+        "en": "3 hash browns with quark, cinnamon sugar, apple puree"
+      },
+      "labels": [
+        {
+          "de": "Ausgabe Cafeteria",
+          "en": "Counter Cafeteria"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni al spinaci mit spinat-cremesauce",
+      "name": {
+        "de": "Makkaroni al Spinaci mit Spinat-Cremesauce",
+        "en": "macaroni al Spinaci with spinach cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni alla capricciosa mit kochschinken, salami, champignons und brokkoli in tomaten-sahnesauce",
+      "name": {
+        "de": "Makkaroni alla Capricciosa mit Kochschinken, Salami, Champignons und Brokkoli in Tomaten-Sahnesauce",
+        "en": "macaroni alla Capricciosa with cooked ham, salami, champignons and broccoli in tomato cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "8",
+        "a1",
+        "g",
+        "Q"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

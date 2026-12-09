@@ -12,40 +12,6 @@
   "source": "main",
   "dishes": [
     {
-      "key": "3 palatschinken mit quarkfüllung, zimtpflaumen, geröstete mandeln",
-      "name": {
-        "de": "3 Palatschinken mit Quarkfüllung, Zimtpflaumen, geröstete Mandeln",
-        "en": "3 pancakes with quark filling, cinnamon plums, roasted almonds"
-      },
-      "labels": [
-        {
-          "de": "Ausgabe Cafeteria",
-          "en": "Counter Cafeteria"
-        }
-      ],
-      "prices": {
-        "students": 310,
-        "staff": 480,
-        "guests": 620
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegetarisch",
-          "label": "vegetarisch"
-        }
-      ],
-      "codes": [
-        "a1",
-        "c",
-        "g",
-        "h1"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
       "key": "grießbrei, zimtpflaumen, geröstete mandeln",
       "name": {
         "de": "Grießbrei, Zimtpflaumen, geröstete Mandeln",
@@ -146,10 +112,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti alla diavolo mit salami, paprika und zwiebel in tomaten-chilisauce",
+      "key": "pasta alla diavolo mit salami, paprika und zwiebel in tomaten-chilisauce",
       "name": {
-        "de": "Gabelspaghetti alla Diavolo mit Salami, Paprika und Zwiebel in Tomaten-Chilisauce",
-        "en": "cut up shortened spaghetti alla Diavolo with salami, bell pepper and onions in tomato chili sauce"
+        "de": "Pasta alla Diavolo mit Salami, Paprika und Zwiebel in Tomaten-Chilisauce",
+        "en": "pasta alla Diavolo with salami, bell pepper and onions in tomato chili sauce"
       },
       "labels": [
         {
@@ -181,10 +147,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti al funghi mit champignons in cremesauce",
+      "key": "pasta al funghi mit champignons in cremesauce",
       "name": {
-        "de": "Gabelspaghetti al Funghi mit Champignons in Cremesauce",
-        "en": "cut up shortened spaghetti al Funghi with champignons in cream sauce"
+        "de": "Pasta al Funghi mit Champignons in Cremesauce",
+        "en": "pasta al Funghi with champignons in cream sauce"
       },
       "labels": [
         {

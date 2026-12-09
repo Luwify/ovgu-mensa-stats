@@ -171,10 +171,10 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti alla casalinga mit kochschinken und erbsen in sahnesauce",
+      "key": "gabelspaghetti alla diavolo mit salami, schinken,paprika und zwiebel in tomaten-chilisauce",
       "name": {
-        "de": "Gabelspaghetti alla Casalinga mit Kochschinken und Erbsen in Sahnesauce",
-        "en": "cut up shortened spaghetti alla Casalinga with cooked ham and peas in cream sauce"
+        "de": "Gabelspaghetti alla Diavolo mit Salami, Schinken,Paprika und Zwiebel in Tomaten-Chilisauce",
+        "en": "cut up shortened spaghetti alla Diavolo with salami, ham,bell pepper and onions in tomato chili sauce"
       },
       "labels": [],
       "prices": {
@@ -190,11 +190,12 @@
         }
       ],
       "codes": [
+        "1",
         "2",
         "3",
         "8",
         "a1",
-        "g"
+        "Q"
       ],
       "dinner": false,
       "cake": false,
