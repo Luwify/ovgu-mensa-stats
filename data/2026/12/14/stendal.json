@@ -12,37 +12,59 @@
   "source": "main",
   "dishes": [
     {
-      "key": "geschmorte rinderroulade, zwiebelsauce, rotkohl oder balkangemüse, kartoffelklöße oder salzkartoffeln",
+      "key": "bunte gemüse-schupfnudeln",
       "name": {
-        "de": "Geschmorte Rinderroulade, Zwiebelsauce, Rotkohl oder Balkangemüse, Kartoffelklöße oder Salzkartoffeln",
-        "en": "braised beef roulade, onion sauce, red cabbage or Balkan vegetables, potato dumplings or salt potatoes"
+        "de": "Bunte Gemüse-Schupfnudeln",
+        "en": "colourful vegetables potato noodles"
       },
-      "labels": [],
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
       "prices": {
-        "students": 450,
-        "staff": 620,
-        "guests": 760
+        "students": 200,
+        "staff": 380,
+        "guests": 520
       },
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "rind",
-          "label": "Rind"
-        },
-        {
-          "key": "schwein",
-          "label": "Schwein"
+          "key": "vegan",
+          "label": "vegan"
         }
       ],
       "codes": [
-        "2",
-        "3",
-        "5",
-        "8",
-        "9",
-        "g",
-        "j",
-        "l"
+        "a1",
+        "h2"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gebratene hähnchenbrust, orangen-estragonsauce, möhren-zucchini-pastinakengemüse oder zuckerschoten, wildreismischung oder kartoffelkroketten",
+      "name": {
+        "de": "Gebratene Hähnchenbrust, Orangen-Estragonsauce, Möhren-Zucchini-Pastinakengemüse oder Zuckerschoten, Wildreismischung oder Kartoffelkroketten",
+        "en": "fried chicken breast, orange estragon sauce, carrot-courgette-parsnip vegetables or sugar snaps, wild rice mix and potato croquettes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
       ],
       "dinner": false,
       "cake": false,
@@ -109,10 +131,10 @@
       "section": null
     },
     {
-      "key": "makkaroni al broccoli mit brokkoli-cremesauce",
+      "key": "makkaroni dazu paprika-chilisoße",
       "name": {
-        "de": "Makkaroni al Broccoli mit Brokkoli-Cremesauce",
-        "en": "macaroni al Broccoli with broccoli cream sauce"
+        "de": "Makkaroni dazu Paprika-Chilisoße",
+        "en": "macaroni additional bell pepper chili sauce"
       },
       "labels": [
         {
@@ -133,6 +155,7 @@
         }
       ],
       "codes": [
+        "2",
         "a1",
         "f"
       ],

@@ -44,10 +44,10 @@
       "section": null
     },
     {
-      "key": "hähnchenbrust milano mit tomaten-käsefüllung, rahmsauce, kaisergemüse, kartoffelkroketten",
+      "key": "hähnchenbrust milano mit tomaten-käsefüllung, rahmsauce, kaisergemüse, kartoffelkroketten, pommes frites",
       "name": {
-        "de": "Hähnchenbrust Milano mit Tomaten-Käsefüllung, Rahmsauce, Kaisergemüse, Kartoffelkroketten",
-        "en": "chicken breast 'Milano' with tomato cheese filling, cream sauce, mixed creamed vegetables, potato croquettes"
+        "de": "Hähnchenbrust Milano mit Tomaten-Käsefüllung, Rahmsauce, Kaisergemüse, Kartoffelkroketten, Pommes Frites",
+        "en": "chicken breast 'Milano' with tomato cheese filling, cream sauce, mixed creamed vegetables, potato croquettes, french fries"
       },
       "labels": [],
       "prices": {
@@ -133,10 +133,10 @@
       "section": null
     },
     {
-      "key": "glühweingulasch mit plantbased-chunks und wintergemüse, wildkräuterdip, haselnuss-schupfnudeln",
+      "key": "glühweingulasch mit plantbased-chunks und wintergemüse, wildkräuterdip, kürbiskern-schupfnudeln, tagliatelle",
       "name": {
-        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse, Wildkräuterdip, Haselnuss-Schupfnudeln",
-        "en": "mulled wine goulash with plant-based chunks and winter vegetables, wild herb dip, hazelnut potato noodles"
+        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse, Wildkräuterdip, Kürbiskern-Schupfnudeln, Tagliatelle",
+        "en": "mulled wine goulash with plant-based chunks and winter vegetables, wild herb dip, pumpkin potato noodles, tagliatelle"
       },
       "labels": [
         {
@@ -165,7 +165,6 @@
         "a1",
         "a3",
         "a4",
-        "h2",
         "i",
         "j",
         "l"
@@ -244,10 +243,10 @@
       "section": null
     },
     {
-      "key": "putenschnitzel, paprika-cremesauce, salzkartoffeln oder pommes frites, marinierte blattsalate",
+      "key": "geflügel-hackbällchen, paprika-cremesauce, salzkartoffeln oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Putenschnitzel, Paprika-Cremesauce, Salzkartoffeln oder Pommes Frites, marinierte Blattsalate",
-        "en": "turkey escalope, bell pepper cream sauce, salt potatoes or French fries, marinated leaf salads"
+        "de": "Geflügel-Hackbällchen, Paprika-Cremesauce, Salzkartoffeln oder Pommes Frites, marinierte Blattsalate",
+        "en": "poultry meatballs, bell pepper cream sauce, salt potatoes or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -269,6 +268,8 @@
       ],
       "codes": [
         "a1",
+        "a3",
+        "c",
         "f"
       ],
       "dinner": true,

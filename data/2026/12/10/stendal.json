@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "hähnchenbrust milano mit tomaten-käsefüllung, rahmsauce, kaisergemüse, kartoffelkroketten",
+      "key": "putenschnitzel, rahmsauce, kaisergemüse, kartoffelkroketten",
       "name": {
-        "de": "Hähnchenbrust Milano mit Tomaten-Käsefüllung, Rahmsauce, Kaisergemüse, Kartoffelkroketten",
-        "en": "chicken breast 'Milano' with tomato cheese filling, cream sauce, mixed creamed vegetables, potato croquettes"
+        "de": "Putenschnitzel, Rahmsauce, Kaisergemüse, Kartoffelkroketten",
+        "en": "turkey escalope, cream sauce, mixed creamed vegetables, potato croquettes"
       },
       "labels": [],
       "prices": {
@@ -39,10 +39,10 @@
       "section": null
     },
     {
-      "key": "kidneybohnen-curry, basmatireis, koriandergrün",
+      "key": "kidneybohnen-curry, langkornreis, koriandergrün",
       "name": {
-        "de": "Kidneybohnen-Curry, Basmatireis, Koriandergrün",
-        "en": "kidney bean curry, basmati rice, coriander leaves"
+        "de": "Kidneybohnen-Curry, Langkornreis, Koriandergrün",
+        "en": "kidney bean curry, long grain rice, coriander leaves"
       },
       "labels": [],
       "prices": {

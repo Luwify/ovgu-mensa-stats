@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "mensa": {
+    "id": "wernigerode",
+    "name": {
+      "de": "Wernigerode",
+      "en": "Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "gebratenes seelachsfilet, petersiliensauce, kürbis-möhren-kartoffelstampf, mais-lauchsalat",
+      "name": {
+        "de": "Gebratenes Seelachsfilet, Petersiliensauce, Kürbis-Möhren-Kartoffelstampf, Mais-Lauchsalat",
+        "en": "fried pollock fillet, parsley sauce, pumpkin-carrot-potato mash, corn leek salad"
+      },
+      "labels": [],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "d",
+        "g",
+        "k"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "blumenkohl-knusper-medaillon, brokkoli, vegane sauce hollandaise, salzkartoffeln",
+      "name": {
+        "de": "Blumenkohl-Knusper-Medaillon, Brokkoli, vegane Sauce Hollandaise, Salzkartoffeln",
+        "en": "crunchy cauliflower medallion, broccoli, vegan Sauce Hollandaise, salt potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "chili con carne, langkornreis, coleslaw-salat",
+      "name": {
+        "de": "Chili con carne, Langkornreis, Coleslaw-Salat",
+        "en": "chili con care, long grain rice, coleslaw salad"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "2",
+        "a1",
+        "c"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni alla napoli mit fruchtiger tomaten-basilikumsauce",
+      "name": {
+        "de": "Makkaroni alla Napoli mit fruchtiger Tomaten-Basilikumsauce",
+        "en": "macaroni alla Napoli with fruity tomato-basil sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "5",
+        "a1",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

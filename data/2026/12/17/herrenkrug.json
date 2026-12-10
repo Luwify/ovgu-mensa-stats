@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "mensa": {
+    "id": "herrenkrug",
+    "name": {
+      "de": "Herrenkrug",
+      "en": "Herrenkrug"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "rindergulasch, blumenkohl oder rosenkohl, kartoffelstampf oder spätzle",
+      "name": {
+        "de": "Rindergulasch, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Spätzle",
+        "en": "beef goulash, cauliflower or brussel sprouts, mashed potatoes or spaetzle"
+      },
+      "labels": [],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gebackenes schweinerückensteak in senf-zwiebel-eihülle, rahmsauce, blumenkohl oder rosenkohl, kartoffelstampf oder spätzle",
+      "name": {
+        "de": "Gebackenes Schweinerückensteak in Senf-Zwiebel-Eihülle, Rahmsauce, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Spätzle",
+        "en": "baked pork loin steak in mustard-onion-egg coating, cream sauce, cauliflower or brussel sprouts, mashed potatoes or spaetzle"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "a1",
+        "c",
+        "g",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "seelachsfilet im sesammantel, schwarzwurzel-möhrenragout, grüne bandnudeln",
+      "name": {
+        "de": "Seelachsfilet im Sesammantel, Schwarzwurzel-Möhrenragout, grüne Bandnudeln",
+        "en": "pollock fillet in sesame crust, salsify carrot ragout, green ribbon noodles"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "d",
+        "g",
+        "k"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "sojafrikassee mit spargel, champignons und kapern, möhren-erbsengemüse, langkornreis",
+      "name": {
+        "de": "Sojafrikassee mit Spargel, Champignons und Kapern, Möhren-Erbsengemüse, Langkornreis",
+        "en": "soya fricassee with asparagus, champignons and capers, carrot pea vegetables, long grain rice"
+      },
+      "labels": [
+        {
+          "de": "Ausgabe Cafeteria",
+          "en": "Counter Cafeteria"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "f",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "walnuss-cheddar-burger mit birnen-chutney und rucola-friseesalat, pommes frites, gemüsesalsa",
+      "name": {
+        "de": "Walnuss-Cheddar-Burger mit Birnen-Chutney und Rucola-Friseesalat, Pommes Frites, Gemüsesalsa",
+        "en": "Walnut and cheddar burger with pear chutney and arugula endive salad, french fries, vegetable salsa"
+      },
+      "labels": [],
+      "prices": {
+        "students": 460,
+        "staff": 630,
+        "guests": 770
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "c",
+        "f",
+        "g",
+        "h3",
+        "i",
+        "j",
+        "k",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

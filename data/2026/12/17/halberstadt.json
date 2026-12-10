@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "mensa": {
+    "id": "halberstadt",
+    "name": {
+      "de": "DomCafete Halberstadt",
+      "en": "DomCafete Halberstadt"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "putengeschnetzeltes arabische art in koriander-frischkäsesoße, grüne bohnen, basmatireis",
+      "name": {
+        "de": "Putengeschnetzeltes Arabische Art in Koriander-Frischkäsesoße, grüne Bohnen, Basmatireis",
+        "en": "turkey strips 'Arabic style' in coriander cream cheese sauce, green beans, basmati rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "kartoffeleintopf",
+      "name": {
+        "de": "Kartoffeleintopf",
+        "en": "potato stew"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "eine bockwurst zum eintopf",
+      "name": {
+        "de": "Eine Bockwurst zum Eintopf",
+        "en": "a sausage for the stew"
+      },
+      "labels": [],
+      "prices": {
+        "students": 150,
+        "staff": 170,
+        "guests": 190
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "8"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

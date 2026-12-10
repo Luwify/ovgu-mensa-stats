@@ -12,40 +12,6 @@
   "source": "main",
   "dishes": [
     {
-      "key": "2 fischfrikadellen, zitronensauce, rahm-blattspinat oder buttererbsen, kartoffelstampf",
-      "name": {
-        "de": "2 Fischfrikadellen, Zitronensauce, Rahm-Blattspinat oder Buttererbsen, Kartoffelstampf",
-        "en": "2 fishcakes, lemon sauce, creamed leaf spinach or buttered peas, mashed potatoes"
-      },
-      "labels": [],
-      "prices": {
-        "students": 280,
-        "staff": 450,
-        "guests": 590
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "fisch",
-          "label": "Fisch"
-        },
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        }
-      ],
-      "codes": [
-        "3",
-        "a1",
-        "d",
-        "g",
-        "j"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
       "key": "hähnchenbrust milano mit tomaten-käsefüllung, rahmsauce, kaisergemüse, kartoffelkroketten",
       "name": {
         "de": "Hähnchenbrust Milano mit Tomaten-Käsefüllung, Rahmsauce, Kaisergemüse, Kartoffelkroketten",
@@ -73,10 +39,10 @@
       "section": null
     },
     {
-      "key": "5 fischstäbchen, zitronensauce, rahm-blattspinat oder buttererbsen, kartoffelstampf",
+      "key": "5 fischstäbchen, zitronensauce, buttererbsen, kartoffelstampf",
       "name": {
-        "de": "5 Fischstäbchen, Zitronensauce, Rahm-Blattspinat oder Buttererbsen, Kartoffelstampf",
-        "en": "5 fish fingers, lemon sauce, creamed leaf spinach or buttered peas, mashed potatoes"
+        "de": "5 Fischstäbchen, Zitronensauce, Buttererbsen, Kartoffelstampf",
+        "en": "5 fish fingers, lemon sauce, buttered peas, mashed potatoes"
       },
       "labels": [],
       "prices": {

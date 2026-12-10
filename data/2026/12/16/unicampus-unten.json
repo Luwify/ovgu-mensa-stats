@@ -100,6 +100,40 @@
       "section": null
     },
     {
+      "key": "mini-schweinegrillhaxe, majoran-senfsauce möhren-kohlrabigemüse, semmelknödel",
+      "name": {
+        "de": "Mini-Schweinegrillhaxe, Majoran-Senfsauce Möhren-Kohlrabigemüse, Semmelknödel",
+        "en": "small grilled pork leg, marjoram mustard sauce carrot kohlrabi vegetables, bread dumplings"
+      },
+      "labels": [
+        {
+          "de": "Grab the prep",
+          "en": "Grab the prep"
+        }
+      ],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "3 quarkkäulchen, zimtzucker, apfelmus",
       "name": {
         "de": "3 Quarkkäulchen, Zimtzucker, Apfelmus",

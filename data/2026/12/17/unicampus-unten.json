@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "mensa": {
+    "id": "unicampus-unten",
+    "name": {
+      "de": "UniCampus unten",
+      "en": "UniCampus lower"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "seelachsfilet im sesammantel, schwarzwurzel-möhrenragout, grüne bandnudeln",
+      "name": {
+        "de": "Seelachsfilet im Sesammantel, Schwarzwurzel-Möhrenragout, grüne Bandnudeln",
+        "en": "pollock fillet in sesame crust, salsify carrot ragout, green ribbon noodles"
+      },
+      "labels": [
+        {
+          "de": "Grab the prep",
+          "en": "Grab the prep"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "d",
+        "g",
+        "k"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "champignon-sahne-hähnchen, blumenkohl oder rosenkohl, kartoffelstampf oder spätzle",
+      "name": {
+        "de": "Champignon-Sahne-Hähnchen, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Spätzle",
+        "en": "mushroom cream chicken, cauliflower or brussel sprouts, mashed potatoes or spaetzle"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "seelachsfilet im sesammantel, schwarzwurzel-möhrenragout, grüne bandnudeln",
+      "name": {
+        "de": "Seelachsfilet im Sesammantel, Schwarzwurzel-Möhrenragout, grüne Bandnudeln",
+        "en": "pollock fillet in sesame crust, salsify carrot ragout, green ribbon noodles"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "d",
+        "g",
+        "k"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "sojageschnetzeltes mit ananas, paprika, karotte, bambus und lauch in süß-saurer sauce, langkornreis",
+      "name": {
+        "de": "Sojageschnetzeltes mit Ananas, Paprika, Karotte, Bambus und Lauch in süß-saurer Sauce, Langkornreis",
+        "en": "soya strips with pineapple, bell pepper, carrot, bamboo and leek in sweet and sour sauce, long grain rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "magdeburger butter-zucker-kuchen vom blech",
+      "name": {
+        "de": "Magdeburger Butter-Zucker-Kuchen vom Blech",
+        "en": "butter sugar cake 'Magdeburg Style' from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "walnuss-cheddar-burger mit birnen-chutney und rucola-friseesalat, pommes frites, gemüsesalsa",
+      "name": {
+        "de": "Walnuss-Cheddar-Burger mit Birnen-Chutney und Rucola-Friseesalat, Pommes Frites, Gemüsesalsa",
+        "en": "Walnut and cheddar burger with pear chutney and arugula endive salad, french fries, vegetable salsa"
+      },
+      "labels": [],
+      "prices": {
+        "students": 460,
+        "staff": 630,
+        "guests": 770
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "c",
+        "f",
+        "g",
+        "h3",
+        "i",
+        "j",
+        "k",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "2 grill-käsesteaks, bördeländer letschosoße, langkornreis oder pommes frites und marinierte blattsalate",
+      "name": {
+        "de": "2 Grill-Käsesteaks, Bördeländer Letschosoße, Langkornreis oder Pommes Frites und marinierte Blattsalate",
+        "en": "2 grilled cheese steaks, Bördeländer lecho sauce, long grain rice or French fries and marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "veganes schnitzel, bördeländer letschosauce, langkornreis oder pommes frites und marinierte blattsalate",
+      "name": {
+        "de": "Veganes Schnitzel, Bördeländer Letschosauce, Langkornreis oder Pommes Frites und marinierte Blattsalate",
+        "en": "Vegan escalope, Bördeländer bell pepper tomato stew, long grain rice or French fries and marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "a1"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "rahmgeschnetzeltes vom rind, bunte gemüse-schupfnudeln, reibekäse",
+      "name": {
+        "de": "Rahmgeschnetzeltes vom Rind, bunte Gemüse-Schupfnudeln, Reibekäse",
+        "en": "beef slices in cream sauce, colourful vegetable-potato noodles, grated cheese"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 390,
+        "staff": 560,
+        "guests": 700
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

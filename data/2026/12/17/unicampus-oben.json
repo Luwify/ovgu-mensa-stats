@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "mensa": {
+    "id": "unicampus-oben",
+    "name": {
+      "de": "UniCampus oben",
+      "en": "UniCampus upper"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "pizza fungi mit pesto",
+      "name": {
+        "de": "Pizza Fungi mit Pesto",
+        "en": "Pizza Fungi with pesto"
+      },
+      "labels": [
+        {
+          "de": "Unser Special im HighUp",
+          "en": "our special at HighUp"
+        }
+      ],
+      "prices": {
+        "students": 550,
+        "staff": 720,
+        "guests": 860
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g",
+        "h1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "2 grill-käsesteaks, bördeländer letschosoße oder pommes frites und marinierte blattsalate",
+      "name": {
+        "de": "2 Grill-Käsesteaks, Bördeländer Letschosoße oder Pommes Frites und marinierte Blattsalate",
+        "en": "2 grilled cheese steaks, Bördeländer lecho sauce or French fries and marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im oberen Speisesaal",
+          "en": "Dinner in the upper dining room"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "veganes schnitzel, bördeländer letschosauce oder pommes frites und marinierte blattsalate",
+      "name": {
+        "de": "Veganes Schnitzel, Bördeländer Letschosauce oder Pommes Frites und marinierte Blattsalate",
+        "en": "Vegan escalope, Bördeländer bell pepper tomato stew or French fries and marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im oberen Speisesaal",
+          "en": "Dinner in the upper dining room"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "a1"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "rahmgeschnetzeltes vom rind, bunte gemüse-schupfnudeln, reibekäse",
+      "name": {
+        "de": "Rahmgeschnetzeltes vom Rind, bunte Gemüse-Schupfnudeln, Reibekäse",
+        "en": "beef slices in cream sauce, colourful vegetable-potato noodles, grated cheese"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im oberen Speisesaal",
+          "en": "Dinner in the upper dining room"
+        }
+      ],
+      "prices": {
+        "students": 390,
+        "staff": 560,
+        "guests": 700
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

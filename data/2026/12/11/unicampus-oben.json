@@ -139,15 +139,19 @@
       "section": null
     },
     {
-      "key": "gabelspaghetti alla cesare mit geflügelhackfleisch in käse-sahnesauce",
+      "key": "geschnetzeltes vom hirsch mit wald- und wiesenpilzen in wacholderrahm oder rindergulasch",
       "name": {
-        "de": "Gabelspaghetti alla Cesare mit Geflügelhackfleisch in Käse-Sahnesauce",
-        "en": "cut up shortened spaghetti alla Cesare with minced poultry in cheese cream sauce"
+        "de": "Geschnetzeltes vom Hirsch mit Wald- und Wiesenpilzen in Wacholderrahm oder Rindergulasch",
+        "en": "sautéed venison strips with forest and meadow mushrooms in juniper cream or beef goulash"
       },
       "labels": [
         {
           "de": "Pastabuffet",
           "en": "pasta buffet"
+        },
+        {
+          "de": "Gabelspaghetti Save the meal",
+          "en": "cut up shortened spaghetti Save the meal"
         }
       ],
       "prices": {
@@ -158,12 +162,15 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "gefluegel",
-          "label": "Geflügel"
+          "key": "rind",
+          "label": "Rind"
+        },
+        {
+          "key": "wild",
+          "label": "Wild"
         }
       ],
       "codes": [
-        "1",
         "a1",
         "g"
       ],

@@ -32,17 +32,18 @@
       ],
       "codes": [
         "a1",
-        "g"
+        "g",
+        "i"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "tofugulasch puszta art mit paprika, zwiebel und gewürzgurke, bio vollkorn-penne rigate",
+      "key": "plantbased-chunks puszta art mit paprika und zwiebeln, bio vollkorn-penne rigate",
       "name": {
-        "de": "Tofugulasch Puszta Art mit Paprika, Zwiebel und Gewürzgurke, BIO Vollkorn-Penne Rigate",
-        "en": "tofu goulash 'Puszta style' with bell pepper, onion and pickled cucumber, organic wholemeal Penne Rigate"
+        "de": "Plantbased-Chunks Puszta Art mit Paprika und Zwiebeln, BIO Vollkorn-Penne Rigate",
+        "en": "Puszta-Style Plant-Based Chunks with Bell Peppers and Onions, organic wholemeal Penne Rigate"
       },
       "labels": [
         {
@@ -58,15 +59,22 @@
       "unassignedPrices": [],
       "tags": [
         {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
           "key": "vegan",
           "label": "vegan"
         }
       ],
       "codes": [
         "2",
+        "3",
+        "5",
         "9",
         "a1",
-        "f"
+        "a3",
+        "l"
       ],
       "dinner": false,
       "cake": false,
