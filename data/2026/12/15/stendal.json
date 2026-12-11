@@ -115,6 +115,42 @@
       "section": null
     },
     {
+      "key": "entenkeule, orangensauce, grünkohl, kartoffelklöße mit geröstetem semmelschmelz",
+      "name": {
+        "de": "Entenkeule, Orangensauce, Grünkohl, Kartoffelklöße mit geröstetem Semmelschmelz",
+        "en": "duck leg, orange sauce, kale, potato dumplings with breadcrumbs butter"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 520,
+        "staff": 690,
+        "guests": 830
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "a1",
+        "g",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
       "name": {
         "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
@@ -143,10 +179,10 @@
       "section": null
     },
     {
-      "key": "makkaroni alla siciliana mit zucchini und aubergine in tomatensugo",
+      "key": "makkaroni dazu paprika-chilisoße",
       "name": {
-        "de": "Makkaroni alla Siciliana mit Zucchini und Aubergine in Tomatensugo",
-        "en": "macaroni alla Siciliana with courgette and eggplant in tomato sugo"
+        "de": "Makkaroni dazu Paprika-Chilisoße",
+        "en": "macaroni additional bell pepper chili sauce"
       },
       "labels": [
         {
@@ -174,10 +210,10 @@
       "section": null
     },
     {
-      "key": "makkaroni carbonara mit schinkenspeck in käse-sahnesauce",
+      "key": "makkaroni paprika-sahne-hähnchen",
       "name": {
-        "de": "Makkaroni Carbonara mit Schinkenspeck in Käse-Sahnesauce",
-        "en": "macaroni Carbonara with ham in cheese cream sauce"
+        "de": "Makkaroni Paprika-Sahne-Hähnchen",
+        "en": "macaroni bell pepper cream chicken"
       },
       "labels": [
         {
@@ -193,18 +229,14 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "schwein",
-          "label": "Schwein"
+          "key": "gefluegel",
+          "label": "Geflügel"
         }
       ],
       "codes": [
-        "1",
         "2",
-        "3",
-        "8",
         "a1",
-        "g",
-        "i"
+        "g"
       ],
       "dinner": false,
       "cake": false,

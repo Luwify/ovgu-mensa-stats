@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "date": "2026-12-18",
+  "mensa": {
+    "id": "kellercafe",
+    "name": {
+      "de": "Kellercafé",
+      "en": "Kellercafé"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "2 back-emmentaler, tomatensauce, spirelli-nudeln oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "2 Back-Emmentaler, Tomatensauce, Spirelli-Nudeln oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 baked Emmental cheese, tomato sauce, spirelli noodles or French fries, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "a2",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "schweineschnitzel, champignon-cremesauce, pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Schweineschnitzel, Champignon-Cremesauce, Pommes Frites, marinierte Blattsalate",
+        "en": "pork escalope with breading, champignon cream sauce, french fries, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "1",
+        "5",
+        "a1",
+        "c",
+        "f",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "veganes schnitzel, champignon-cremesauce, pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Veganes Schnitzel, Champignon-Cremesauce, Pommes Frites, marinierte Blattsalate",
+        "en": "Vegan escalope, champignon cream sauce, french fries, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "5",
+        "a1",
+        "f",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

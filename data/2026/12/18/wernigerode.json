@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "date": "2026-12-18",
+  "mensa": {
+    "id": "wernigerode",
+    "name": {
+      "de": "Wernigerode",
+      "en": "Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "sojageschnetzeltes mit ananas, paprika, karotte, bambus und lauch in süß-saurer sauce, langkornreis",
+      "name": {
+        "de": "Sojageschnetzeltes mit Ananas, Paprika, Karotte, Bambus und Lauch in süß-saurer Sauce, Langkornreis",
+        "en": "soya strips with pineapple, bell pepper, carrot, bamboo and leek in sweet and sour sauce, long grain rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "sudenburger currywurst, pommes frites, bunter weißkrautsalat",
+      "name": {
+        "de": "Sudenburger Currywurst, Pommes Frites, bunter Weißkrautsalat",
+        "en": "currywurst 'Sudenburger style', french fries, colourful white cabbage salad"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "8",
+        "9",
+        "Q"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

@@ -44,10 +44,10 @@
       "section": null
     },
     {
-      "key": "gebratene hähnchenbrust, orangen-estragonsauce, möhren-zucchini-pastinakengemüse oder zuckerschoten, wildreismischung oder kartoffelkroketten",
+      "key": "putenbruststeak, orangen-estragonsauce, möhren-zucchini-pastinakengemüse oder zuckerschoten, wildreismischung oder kartoffelkroketten",
       "name": {
-        "de": "Gebratene Hähnchenbrust, Orangen-Estragonsauce, Möhren-Zucchini-Pastinakengemüse oder Zuckerschoten, Wildreismischung oder Kartoffelkroketten",
-        "en": "fried chicken breast, orange estragon sauce, carrot-courgette-parsnip vegetables or sugar snaps, wild rice mix and potato croquettes"
+        "de": "Putenbruststeak, Orangen-Estragonsauce, Möhren-Zucchini-Pastinakengemüse oder Zuckerschoten, Wildreismischung oder Kartoffelkroketten",
+        "en": "turkey breast steak, orange estragon sauce, carrot-courgette-parsnip vegetables or sugar snaps, wild rice mix and potato croquettes"
       },
       "labels": [],
       "prices": {
@@ -71,10 +71,10 @@
       "section": null
     },
     {
-      "key": "red thai curry mit hähnchen, möhren, zuckerschoten, paprika, sprossen und erdnüssen, bio-langkornreis",
+      "key": "red thai curry mit hähnchen, möhren, zuckerschoten, paprika, sprossen und erdnüssen, wildreismischung",
       "name": {
-        "de": "Red Thai Curry mit Hähnchen, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, BIO-Langkornreis",
-        "en": "Red Thai curry with chicken, carrots, sugar snaps, bell peppers, sprouts and peanuts, organic long grain rice"
+        "de": "Red Thai Curry mit Hähnchen, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, Wildreismischung",
+        "en": "Red Thai curry with chicken, carrots, sugar snaps, bell peppers, sprouts and peanuts, wild rice mix"
       },
       "labels": [],
       "prices": {
@@ -131,10 +131,10 @@
       "section": null
     },
     {
-      "key": "makkaroni dazu paprika-chilisoße",
+      "key": "gabelspaghetti alla contadina mit champignons in tomaten-basilikumsauce",
       "name": {
-        "de": "Makkaroni dazu Paprika-Chilisoße",
-        "en": "macaroni additional bell pepper chili sauce"
+        "de": "Gabelspaghetti alla Contadina mit Champignons in Tomaten-Basilikumsauce",
+        "en": "cut up shortened spaghetti alla Contadina with champignons in tomato basil sauce"
       },
       "labels": [
         {
@@ -155,19 +155,17 @@
         }
       ],
       "codes": [
-        "2",
-        "a1",
-        "f"
+        "a1"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "makkaroni paprika-sahne-hähnchen",
+      "key": "makkaroni al formaggio mit kräuter-käsesauce",
       "name": {
-        "de": "Makkaroni Paprika-Sahne-Hähnchen",
-        "en": "macaroni bell pepper cream chicken"
+        "de": "Makkaroni al Formaggio mit Kräuter-Käsesauce",
+        "en": "macaroni al Formaggio with herb cheese sauce"
       },
       "labels": [
         {
@@ -183,14 +181,12 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "gefluegel",
-          "label": "Geflügel"
+          "key": "vegan",
+          "label": "vegan"
         }
       ],
       "codes": [
-        "2",
-        "a1",
-        "g"
+        "a1"
       ],
       "dinner": false,
       "cake": false,

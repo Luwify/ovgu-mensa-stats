@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "mensa": {
+    "id": "stendal",
+    "name": {
+      "de": "Stendal",
+      "en": "Stendal"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "champignon-sahne-hähnchen, blumenkohl oder rosenkohl, kartoffelstampf oder spätzle",
+      "name": {
+        "de": "Champignon-Sahne-Hähnchen, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Spätzle",
+        "en": "mushroom cream chicken, cauliflower or brussel sprouts, mashed potatoes or spaetzle"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "seelachsfilet im sesammantel, schwarzwurzel-möhrenragout, grüne bandnudeln",
+      "name": {
+        "de": "Seelachsfilet im Sesammantel, Schwarzwurzel-Möhrenragout, grüne Bandnudeln",
+        "en": "pollock fillet in sesame crust, salsify carrot ragout, green ribbon noodles"
+      },
+      "labels": [],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "d",
+        "g",
+        "k"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "walnuss-cheddar-burger mit birnen-chutney und rucola-friseesalat, pommes frites, gemüsesalsa",
+      "name": {
+        "de": "Walnuss-Cheddar-Burger mit Birnen-Chutney und Rucola-Friseesalat, Pommes Frites, Gemüsesalsa",
+        "en": "Walnut and cheddar burger with pear chutney and arugula endive salad, french fries, vegetable salsa"
+      },
+      "labels": [],
+      "prices": {
+        "students": 460,
+        "staff": 630,
+        "guests": 770
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "c",
+        "f",
+        "g",
+        "h3",
+        "i",
+        "j",
+        "k",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni al´asciutta mit schweinehack und wurzelgemüse in tomaten-sahnesauce",
+      "name": {
+        "de": "Makkaroni al´Asciutta mit Schweinehack und Wurzelgemüse in Tomaten-Sahnesauce",
+        "en": "macaroni al´Asciutta with minced pork and root vegetables in tomato cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g",
+        "i"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "makkaroni tofugulasch puszta art mit paprika, zwiebel und gewürzgurke",
+      "name": {
+        "de": "Makkaroni Tofugulasch Puszta Art mit Paprika, Zwiebel und Gewürzgurke",
+        "en": "macaroni tofu goulash 'Puszta style' with bell pepper, onion and pickled cucumber"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "9",
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

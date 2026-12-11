@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "date": "2026-12-18",
+  "mensa": {
+    "id": "unicampus-oben",
+    "name": {
+      "de": "UniCampus oben",
+      "en": "UniCampus upper"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "pizza broccoli mit sauce hollandaise",
+      "name": {
+        "de": "Pizza Broccoli mit Sauce Hollandaise",
+        "en": "Pizza Broccoli with Sauce Hollandaise"
+      },
+      "labels": [
+        {
+          "de": "Unser Special im HighUp",
+          "en": "our special at HighUp"
+        }
+      ],
+      "prices": {
+        "students": 550,
+        "staff": 720,
+        "guests": 860
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "yellow thai curry mit plantbased chicken, möhren, zuckerschoten, paprika, sprossen und erdnüssen, langkornreis",
+      "name": {
+        "de": "Yellow Thai Curry mit Plantbased Chicken, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, Langkornreis",
+        "en": "Yellow Thai curry with plant-based chicken, carrots, mangetout, bell pepper, sprouts and peanuts, long grain rice"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im oberen Speisesaal",
+          "en": "Dinner in the upper dining room"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "e",
+        "f"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "vegetarisch gefüllte zucchini, tomatensauce, pasta, marinierte blattsalate",
+      "name": {
+        "de": "Vegetarisch gefüllte Zucchini, Tomatensauce, Pasta, marinierte Blattsalate",
+        "en": "vegetarian filled courgette, tomato sauce, pasta, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im oberen Speisesaal",
+          "en": "Dinner in the upper dining room"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "2",
+        "a1",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "paniertes jagdwurstschnitzel, tomatensauce, pasta, marinierte blattsalate",
+      "name": {
+        "de": "Paniertes Jagdwurstschnitzel, Tomatensauce, Pasta, marinierte Blattsalate",
+        "en": "escalope chasseur, tomato sauce, pasta, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im oberen Speisesaal",
+          "en": "Dinner in the upper dining room"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "8",
+        "a1"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

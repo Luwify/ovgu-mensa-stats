@@ -12,34 +12,34 @@
   "source": "main",
   "dishes": [
     {
-      "key": "veggie köttbullar, rahmsauce, buttererbsen, preiselbeeren, kartoffelstampf",
+      "key": "entenkeule, orangensauce, rotkohl, kartoffelklöße",
       "name": {
-        "de": "Veggie Köttbullar, Rahmsauce, Buttererbsen, Preiselbeeren, Kartoffelstampf",
-        "en": "veggie köttbullar, cream sauce, butter peas, European cranberries, mashed potatoes"
+        "de": "Entenkeule, Orangensauce, Rotkohl, Kartoffelklöße",
+        "en": "duck leg, orange sauce, red cabbage, potato dumplings"
       },
       "labels": [
         {
-          "de": "Grab the prep",
-          "en": "Grab the prep"
+          "de": "Save the meal",
+          "en": "Save the meal"
         }
       ],
       "prices": {
-        "students": 380,
-        "staff": 550,
-        "guests": 690
+        "students": 520,
+        "staff": 690,
+        "guests": 830
       },
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "vegetarisch",
-          "label": "vegetarisch"
+          "key": "gefluegel",
+          "label": "Geflügel"
         }
       ],
       "codes": [
         "3",
-        "a1",
-        "a4",
-        "g"
+        "5",
+        "9",
+        "l"
       ],
       "dinner": false,
       "cake": false,

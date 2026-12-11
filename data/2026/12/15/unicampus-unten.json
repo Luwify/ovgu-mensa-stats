@@ -42,38 +42,6 @@
       "section": null
     },
     {
-      "key": "gebratene hähnchenbrust, orangen-estragonsauce, möhren-zucchini-pastinakengemüse oder kartoffelkroketten",
-      "name": {
-        "de": "Gebratene Hähnchenbrust, Orangen-Estragonsauce, Möhren-Zucchini-Pastinakengemüse oder Kartoffelkroketten",
-        "en": "fried chicken breast, orange estragon sauce, carrot-courgette-parsnip vegetables and potato croquettes"
-      },
-      "labels": [
-        {
-          "de": "Grab the prep",
-          "en": "Grab the prep"
-        }
-      ],
-      "prices": {
-        "students": 340,
-        "staff": 510,
-        "guests": 650
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "gefluegel",
-          "label": "Geflügel"
-        }
-      ],
-      "codes": [
-        "a1",
-        "g"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
       "key": "gebratene hähnchenbrust, orangen-estragonsauce, möhren-zucchini-pastinakengemüse oder zuckerschoten, wildreismischung oder kartoffelkroketten",
       "name": {
         "de": "Gebratene Hähnchenbrust, Orangen-Estragonsauce, Möhren-Zucchini-Pastinakengemüse oder Zuckerschoten, Wildreismischung oder Kartoffelkroketten",

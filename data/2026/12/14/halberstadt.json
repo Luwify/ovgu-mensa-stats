@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "gebratene hähnchenbrust mit tomate und mozzarella überbacken, basilikum-pestosauce, brokkoli, nudeln oder couscous",
+      "key": "gebratene hähnchenbrust mit tomate und mozzarella überbacken, basilikum-pestosauce, brokkoli, nudeln, bulgur",
       "name": {
-        "de": "Gebratene Hähnchenbrust mit Tomate und Mozzarella überbacken, Basilikum-Pestosauce, Brokkoli, Nudeln oder Couscous",
-        "en": "fried chicken breast gratinated with tomato and mozzarella cheese, basil pesto sauce, broccoli, noodles or couscous"
+        "de": "Gebratene Hähnchenbrust mit Tomate und Mozzarella überbacken, Basilikum-Pestosauce, Brokkoli, Nudeln, Bulgur",
+        "en": "fried chicken breast gratinated with tomato and mozzarella cheese, basil pesto sauce, broccoli, noodles, couscous"
       },
       "labels": [],
       "prices": {
@@ -45,9 +45,9 @@
       "section": null
     },
     {
-      "key": "vegetarisch gefüllte zucchini, tomatensauce, brokkoli, couscous",
+      "key": "vegetarisch gefüllte zucchini, tomatensauce, brokkoli, bulgur",
       "name": {
-        "de": "Vegetarisch gefüllte Zucchini, Tomatensauce, Brokkoli, Couscous",
+        "de": "Vegetarisch gefüllte Zucchini, Tomatensauce, Brokkoli, Bulgur",
         "en": "vegetarian filled courgette, tomato sauce, broccoli, couscous"
       },
       "labels": [],
