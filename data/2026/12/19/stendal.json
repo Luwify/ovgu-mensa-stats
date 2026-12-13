@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "date": "2026-12-19",
+  "mensa": {
+    "id": "stendal",
+    "name": {
+      "de": "Stendal",
+      "en": "Stendal"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "glühweingulasch mit plantbased-chunks und wintergemüse mit kartoffelpüree",
+      "name": {
+        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse mit Kartoffelpüree",
+        "en": "mulled wine goulash with plant-based chunks and winter vegetables with mashed potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "a3",
+        "g",
+        "i",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}
