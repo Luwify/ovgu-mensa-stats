@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "mensa": {
+    "id": "blub-wernigerode",
+    "name": {
+      "de": "blub Wernigerode",
+      "en": "blub Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "chili con carne, langkornreis, coleslaw-salat",
+      "name": {
+        "de": "Chili con carne, Langkornreis, Coleslaw-Salat",
+        "en": "chili con care, long grain rice, coleslaw salad"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "2",
+        "a1",
+        "c"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

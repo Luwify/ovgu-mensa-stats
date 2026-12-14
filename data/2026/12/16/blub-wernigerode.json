@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "date": "2026-12-16",
+  "mensa": {
+    "id": "blub-wernigerode",
+    "name": {
+      "de": "blub Wernigerode",
+      "en": "blub Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "milchreis, zimtzucker, apfel-birnenkompott",
+      "name": {
+        "de": "Milchreis, Zimtzucker, Apfel-Birnenkompott",
+        "en": "rice pudding, cinnamon sugar, apple pear compote"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

@@ -12,6 +12,37 @@
   "source": "main",
   "dishes": [
     {
+      "key": "kichererbsenbällchen, steckrüben-karotten-lauchcurry, basmatireis",
+      "name": {
+        "de": "Kichererbsenbällchen, Steckrüben-Karotten-Lauchcurry, Basmatireis",
+        "en": "falafel, turnip-carrot-leek curry, basmati rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 310,
+        "staff": 480,
+        "guests": 620
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "schmorkohl mit rinderhackfleisch, salzkartoffeln",
       "name": {
         "de": "Schmorkohl mit Rinderhackfleisch, Salzkartoffeln",

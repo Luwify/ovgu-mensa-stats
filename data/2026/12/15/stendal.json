@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "geschmorte rinderroulade, zwiebelsauce, rotkohl oder balkangemüse, kartoffelklöße oder salzkartoffeln",
+      "key": "geschmorte rinderroulade, zwiebelsauce, rotkohl, kartoffelklöße oder salzkartoffeln",
       "name": {
-        "de": "Geschmorte Rinderroulade, Zwiebelsauce, Rotkohl oder Balkangemüse, Kartoffelklöße oder Salzkartoffeln",
-        "en": "braised beef roulade, onion sauce, red cabbage or Balkan vegetables, potato dumplings or salt potatoes"
+        "de": "Geschmorte Rinderroulade, Zwiebelsauce, Rotkohl, Kartoffelklöße oder Salzkartoffeln",
+        "en": "braised beef roulade, onion sauce, red cabbage, potato dumplings or salt potatoes"
       },
       "labels": [],
       "prices": {
