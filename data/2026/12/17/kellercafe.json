@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "3 quarkkäulchen, zimtzucker, apfelmus",
+      "key": "milchreis, zimtzucker, apfelmus",
       "name": {
-        "de": "3 Quarkkäulchen, Zimtzucker, Apfelmus",
-        "en": "3 hash browns with quark, cinnamon sugar, apple puree"
+        "de": "Milchreis, Zimtzucker, Apfelmus",
+        "en": "rice pudding, cinnamon sugar, apple puree"
       },
       "labels": [],
       "prices": {
@@ -32,9 +32,36 @@
       ],
       "codes": [
         "3",
-        "a1",
-        "c",
         "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "entenkeule, orangensauce, grünkohl, kartoffelklöße",
+      "name": {
+        "de": "Entenkeule, Orangensauce, Grünkohl, Kartoffelklöße",
+        "en": "duck leg, orange sauce, kale, potato dumplings"
+      },
+      "labels": [],
+      "prices": {
+        "students": 520,
+        "staff": 690,
+        "guests": 830
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "j",
+        "l"
       ],
       "dinner": false,
       "cake": false,

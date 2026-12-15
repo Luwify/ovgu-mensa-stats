@@ -141,10 +141,10 @@
       "section": null
     },
     {
-      "key": "makkaroni al´asciutta mit schweinehack und wurzelgemüse in tomaten-sahnesauce",
+      "key": "makkaroni carbonara mit schinkenspeck in käse-sahnesauce",
       "name": {
-        "de": "Makkaroni al´Asciutta mit Schweinehack und Wurzelgemüse in Tomaten-Sahnesauce",
-        "en": "macaroni al´Asciutta with minced pork and root vegetables in tomato cream sauce"
+        "de": "Makkaroni Carbonara mit Schinkenspeck in Käse-Sahnesauce",
+        "en": "macaroni Carbonara with ham in cheese cream sauce"
       },
       "labels": [
         {
@@ -160,15 +160,15 @@
       "unassignedPrices": [],
       "tags": [
         {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
-        {
           "key": "schwein",
           "label": "Schwein"
         }
       ],
       "codes": [
+        "1",
+        "2",
+        "3",
+        "8",
         "a1",
         "g",
         "i"

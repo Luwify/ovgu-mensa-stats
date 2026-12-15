@@ -12,6 +12,43 @@
   "source": "main",
   "dishes": [
     {
+      "key": "glühweingulasch mit plantbased-chunks und wintergemüse, wildkräuterdip, haselnuss-schupfnudeln",
+      "name": {
+        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse, Wildkräuterdip, Haselnuss-Schupfnudeln",
+        "en": "mulled wine goulash with plant-based chunks and winter vegetables, wild herb dip, hazelnut potato noodles"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "5",
+        "a1",
+        "a3",
+        "a4",
+        "h2",
+        "i",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "christmas-burger - grain-bun, plantbased chicken, cranberry-coleslaw, chili-zimtcrème, feldsalat, pommes frites, tomaten-zwiebelchutney",
       "name": {
         "de": "Christmas-Burger - Grain-Bun, Plantbased Chicken, Cranberry-Coleslaw, Chili-Zimtcrème, Feldsalat, Pommes Frites, Tomaten-Zwiebelchutney",

@@ -12,40 +12,6 @@
   "source": "main",
   "dishes": [
     {
-      "key": "seelachsfilet im sesammantel, schwarzwurzel-möhrenragout, grüne bandnudeln",
-      "name": {
-        "de": "Seelachsfilet im Sesammantel, Schwarzwurzel-Möhrenragout, grüne Bandnudeln",
-        "en": "pollock fillet in sesame crust, salsify carrot ragout, green ribbon noodles"
-      },
-      "labels": [
-        {
-          "de": "Grab the prep",
-          "en": "Grab the prep"
-        }
-      ],
-      "prices": {
-        "students": 340,
-        "staff": 510,
-        "guests": 650
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "fisch",
-          "label": "Fisch"
-        }
-      ],
-      "codes": [
-        "a1",
-        "d",
-        "g",
-        "k"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
       "key": "champignon-sahne-hähnchen, blumenkohl oder rosenkohl, kartoffelstampf oder spätzle",
       "name": {
         "de": "Champignon-Sahne-Hähnchen, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Spätzle",
@@ -129,39 +95,6 @@
       ],
       "dinner": false,
       "cake": false,
-      "section": null
-    },
-    {
-      "key": "magdeburger butter-zucker-kuchen vom blech",
-      "name": {
-        "de": "Magdeburger Butter-Zucker-Kuchen vom Blech",
-        "en": "butter sugar cake 'Magdeburg Style' from the baking tray"
-      },
-      "labels": [
-        {
-          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
-          "en": "Today's favorite cake of the Mensa team"
-        }
-      ],
-      "prices": {
-        "students": 150,
-        "staff": 180,
-        "guests": 210
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegetarisch",
-          "label": "vegetarisch"
-        }
-      ],
-      "codes": [
-        "a1",
-        "c",
-        "g"
-      ],
-      "dinner": false,
-      "cake": true,
       "section": null
     },
     {
