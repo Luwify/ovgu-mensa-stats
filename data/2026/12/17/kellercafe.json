@@ -68,6 +68,47 @@
       "section": null
     },
     {
+      "key": "glühweingulasch mit plantbased-chunks und wintergemüse, wildkräuterdip kartoffelklöße",
+      "name": {
+        "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse, Wildkräuterdip Kartoffelklöße",
+        "en": "mulled wine goulash with plant-based chunks and winter vegetables, wild herb dip potato dumplings"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 310,
+        "staff": 480,
+        "guests": 620
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "alkohol",
+          "label": "enth lt Alkohol"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "a3",
+        "a4",
+        "i",
+        "j",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "schweineschnitzel, champignon-cremesauce, pommes frites, marinierte blattsalate",
       "name": {
         "de": "Schweineschnitzel, Champignon-Cremesauce, Pommes Frites, marinierte Blattsalate",

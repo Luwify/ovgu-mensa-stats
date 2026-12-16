@@ -159,10 +159,10 @@
       "section": null
     },
     {
-      "key": "tagessuppe",
+      "key": "tomatencremesuppe",
       "name": {
-        "de": "Tagessuppe",
-        "en": "soup of the day"
+        "de": "Tomatencremesuppe",
+        "en": "tomato cream soup"
       },
       "labels": [],
       "prices": {
@@ -175,9 +175,15 @@
         {
           "key": "suppe",
           "label": "Suppe"
+        },
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
         }
       ],
-      "codes": [],
+      "codes": [
+        "g"
+      ],
       "dinner": false,
       "cake": false,
       "section": null
@@ -219,10 +225,10 @@
       "section": null
     },
     {
-      "key": "paniertes jagdwurstschnitzel, tomatensauce, pasta oder pommes frites, marinierte blattsalate",
+      "key": "paniertes jagdwurstschnitzel, tomatensauce, pasta, marinierte blattsalate",
       "name": {
-        "de": "Paniertes Jagdwurstschnitzel, Tomatensauce, Pasta oder Pommes Frites, marinierte Blattsalate",
-        "en": "escalope chasseur, tomato sauce, pasta or French fries, marinated leaf salads"
+        "de": "Paniertes Jagdwurstschnitzel, Tomatensauce, Pasta, marinierte Blattsalate",
+        "en": "escalope chasseur, tomato sauce, pasta, marinated leaf salads"
       },
       "labels": [
         {

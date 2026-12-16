@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "putenschnitzel, rahmsauce, kaisergemüse, pommes frites",
+      "key": "putenschnitzel, rahmsauce, kaisergemüse, möhren-kohlrabigemüse, pommes frites",
       "name": {
-        "de": "Putenschnitzel, Rahmsauce, Kaisergemüse, Pommes Frites",
-        "en": "turkey escalope, cream sauce, mixed creamed vegetables, french fries"
+        "de": "Putenschnitzel, Rahmsauce, Kaisergemüse, Möhren-Kohlrabigemüse, Pommes Frites",
+        "en": "turkey escalope, cream sauce, mixed creamed vegetables, carrot kohlrabi vegetables, french fries"
       },
       "labels": [],
       "prices": {
@@ -69,10 +69,10 @@
       "section": null
     },
     {
-      "key": "kichererbsenbällchen, steckrüben-karotten-lauchcurry, basmatireis",
+      "key": "kichererbsenbällchen, steckrüben-karotten-lauchcurry, langkornreis",
       "name": {
-        "de": "Kichererbsenbällchen, Steckrüben-Karotten-Lauchcurry, Basmatireis",
-        "en": "falafel, turnip-carrot-leek curry, basmati rice"
+        "de": "Kichererbsenbällchen, Steckrüben-Karotten-Lauchcurry, Langkornreis",
+        "en": "falafel, turnip-carrot-leek curry, long grain rice"
       },
       "labels": [],
       "prices": {
@@ -100,10 +100,10 @@
       "section": null
     },
     {
-      "key": "3 quarkkäulchen, zimtzucker, apfelmus",
+      "key": "3 quarkkäulchen, zimtzucker, apfelmus 3 palatschinken mit quarkfüllung 4 eierkuchen",
       "name": {
-        "de": "3 Quarkkäulchen, Zimtzucker, Apfelmus",
-        "en": "3 hash browns with quark, cinnamon sugar, apple puree"
+        "de": "3 Quarkkäulchen, Zimtzucker, Apfelmus 3 Palatschinken mit Quarkfüllung 4 Eierkuchen",
+        "en": "3 hash browns with quark, cinnamon sugar, apple puree 3 pancakes with quark filling 4 pancakes"
       },
       "labels": [],
       "prices": {
@@ -122,6 +122,32 @@
         "3",
         "a1",
         "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "hähnchenkeule, rahmsauce, möhren-kohlrabigemüse, pommes frites",
+      "name": {
+        "de": "Hähnchenkeule, Rahmsauce, Möhren-Kohlrabigemüse, Pommes Frites",
+        "en": "chicken leg, cream sauce, carrot kohlrabi vegetables, french fries"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
         "g"
       ],
       "dinner": false,
@@ -225,10 +251,10 @@
       "section": null
     },
     {
-      "key": "gebratene hähnchenbrust im cornflakes-knuspermantel, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "key": "2 mini chicken-haxen, rahmsauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Gebratene Hähnchenbrust im Cornflakes-Knuspermantel, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
-        "en": "fried chicken breast in crispy cornflakes coating, cream sauce, mashed potatoes or French fries, marinated leaf salads"
+        "de": "2 Mini Chicken-Haxen, Rahmsauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "2 mini chicken legs, cream sauce, mashed potatoes or French fries, marinated leaf salads"
       },
       "labels": [
         {
@@ -249,7 +275,9 @@
         }
       ],
       "codes": [
+        "2",
         "3",
+        "8",
         "a1",
         "g"
       ],

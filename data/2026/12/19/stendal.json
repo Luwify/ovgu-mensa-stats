@@ -12,6 +12,41 @@
   "source": "main",
   "dishes": [
     {
+      "key": "wildbratwurst, zwiebelsauce, rotkohl, kartoffelklöße oder salzkartoffeln",
+      "name": {
+        "de": "Wildbratwurst, Zwiebelsauce, Rotkohl, Kartoffelklöße oder Salzkartoffeln",
+        "en": "venison sausage, onion sauce, red cabbage, potato dumplings or salt potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 450,
+        "staff": 620,
+        "guests": 760
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        },
+        {
+          "key": "wild",
+          "label": "Wild"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "8",
+        "9",
+        "g",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "glühweingulasch mit plantbased-chunks und wintergemüse mit kartoffelpüree",
       "name": {
         "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse mit Kartoffelpüree",

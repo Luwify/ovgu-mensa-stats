@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "gebratenes seelachsfilet, petersiliensauce, kürbis-möhren-kartoffelstampf, mais-lauchsalat",
+      "key": "gebratenes seehechtfilet, kräuter-remoulade, marinierte blattsalate, bratkartoffeln",
       "name": {
-        "de": "Gebratenes Seelachsfilet, Petersiliensauce, Kürbis-Möhren-Kartoffelstampf, Mais-Lauchsalat",
-        "en": "fried pollock fillet, parsley sauce, pumpkin-carrot-potato mash, corn leek salad"
+        "de": "Gebratenes Seehechtfilet, Kräuter-Remoulade, marinierte Blattsalate, Bratkartoffeln",
+        "en": "fried hake fillet, herb remoulade, marinated leaf salads, fried potatoes"
       },
       "labels": [],
       "prices": {
@@ -31,10 +31,13 @@
         }
       ],
       "codes": [
-        "3",
+        "1",
+        "2",
+        "9",
+        "c",
         "d",
-        "g",
-        "k"
+        "f",
+        "j"
       ],
       "dinner": false,
       "cake": false,

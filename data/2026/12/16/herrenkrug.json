@@ -12,41 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "kasslerbraten, karotten-sauerkraut oder möhren-kohlrabigemüse, semmelknödel",
+      "key": "mini-schweinegrillhaxe, majoran-senfsauce, karotten-sauerkraut oder grünkohl, semmelknödel oder kartoffelklöße",
       "name": {
-        "de": "Kasslerbraten, Karotten-Sauerkraut oder Möhren-Kohlrabigemüse, Semmelknödel",
-        "en": "smoked pork roast, carrot sauerkraut or carrot kohlrabi vegetables, bread dumplings"
-      },
-      "labels": [],
-      "prices": {
-        "students": 370,
-        "staff": 540,
-        "guests": 680
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "schwein",
-          "label": "Schwein"
-        }
-      ],
-      "codes": [
-        "2",
-        "8",
-        "a1",
-        "c",
-        "g",
-        "i"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "mini-schweinegrillhaxe, majoran-senfsauce, karotten-sauerkraut oder möhren-kohlrabigemüse, semmelknödel",
-      "name": {
-        "de": "Mini-Schweinegrillhaxe, Majoran-Senfsauce, Karotten-Sauerkraut oder Möhren-Kohlrabigemüse, Semmelknödel",
-        "en": "small grilled pork leg, marjoram mustard sauce, carrot sauerkraut or carrot kohlrabi vegetables, bread dumplings"
+        "de": "Mini-Schweinegrillhaxe, Majoran-Senfsauce, Karotten-Sauerkraut oder Grünkohl, Semmelknödel oder Kartoffelklöße",
+        "en": "small grilled pork leg, marjoram mustard sauce, carrot sauerkraut or kale, bread dumplings or potato dumplings"
       },
       "labels": [],
       "prices": {
@@ -62,41 +31,16 @@
         }
       ],
       "codes": [
+        "2",
+        "3",
+        "5",
+        "8",
         "a1",
         "c",
         "g",
-        "j"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "kichererbsenbällchen, steckrüben-karotten-lauchcurry, basmatireis",
-      "name": {
-        "de": "Kichererbsenbällchen, Steckrüben-Karotten-Lauchcurry, Basmatireis",
-        "en": "falafel, turnip-carrot-leek curry, basmati rice"
-      },
-      "labels": [],
-      "prices": {
-        "students": 310,
-        "staff": 480,
-        "guests": 620
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [
-        "a1",
-        "f"
+        "i",
+        "j",
+        "l"
       ],
       "dinner": false,
       "cake": false,
@@ -131,6 +75,36 @@
         "a1",
         "c",
         "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "kürbis-chiasamen-taler, steckrüben-karotten-lauchcurry, basmatireis",
+      "name": {
+        "de": "Kürbis-Chiasamen-Taler, Steckrüben-Karotten-Lauchcurry, Basmatireis",
+        "en": "Pumpkin and Chia Seed Cookies, turnip-carrot-leek curry, basmati rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 310,
+        "staff": 480,
+        "guests": 620
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "f"
       ],
       "dinner": false,
       "cake": false,
@@ -196,9 +170,11 @@
         "1",
         "2",
         "3",
+        "5",
         "8",
         "a1",
         "g",
+        "l",
         "Q"
       ],
       "dinner": false,

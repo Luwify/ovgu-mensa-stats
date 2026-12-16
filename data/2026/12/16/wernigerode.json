@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "crunchy kimchi-burger mit chinakohl, sesamgurken und koriander-aioli, kartoffel-dippers, wasabidip",
+      "key": "crunchy kimchi-burger mit chinakohl, sesamgurken und koriander-aioli, pommes frites, wasabidip",
       "name": {
-        "de": "Crunchy Kimchi-Burger mit Chinakohl, Sesamgurken und Koriander-Aioli, Kartoffel-Dippers, Wasabidip",
-        "en": "Crunchy Kimchi Burger with Chinese cabbage, sesame cucumbers and cilantro aioli, potato dippers, wasabi dip"
+        "de": "Crunchy Kimchi-Burger mit Chinakohl, Sesamgurken und Koriander-Aioli, Pommes Frites, Wasabidip",
+        "en": "Crunchy Kimchi Burger with Chinese cabbage, sesame cucumbers and cilantro aioli, french fries, wasabi dip"
       },
       "labels": [],
       "prices": {
@@ -76,10 +76,10 @@
       "section": null
     },
     {
-      "key": "schweineschnitzel hubertus art mit wald- und wiesenpilzen in schnittlauchrahm, beilagensalat, pommes frites",
+      "key": "schweineschnitzel hubertus art mit wald- und wiesenpilzen in schnittlauchrahm, beilagensalat, pommes frites oder kartoffelstampf",
       "name": {
-        "de": "Schweineschnitzel Hubertus Art mit Wald- und Wiesenpilzen in Schnittlauchrahm, Beilagensalat, Pommes Frites",
-        "en": "pork escalope with breading 'Hubertus style' with mixed mushrooms and chives cream, side salad, french fries"
+        "de": "Schweineschnitzel Hubertus Art mit Wald- und Wiesenpilzen in Schnittlauchrahm, Beilagensalat, Pommes Frites oder Kartoffelstampf",
+        "en": "pork escalope with breading 'Hubertus style' with mixed mushrooms and chives cream, side salad, french fries or mashed potato"
       },
       "labels": [],
       "prices": {
@@ -104,6 +104,39 @@
       ],
       "dinner": false,
       "cake": false,
+      "section": null
+    },
+    {
+      "key": "pflaumen-streusel-kuchen vom blech",
+      "name": {
+        "de": "Pflaumen-Streusel-Kuchen vom Blech",
+        "en": "plum crumble cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
       "section": null
     },
     {
@@ -135,10 +168,47 @@
       "section": null
     },
     {
-      "key": "makkaroni al spinaci mit spinat-cremesauce",
+      "key": "pasta al tonno mit thunfisch und oliven in tomatensauce",
       "name": {
-        "de": "Makkaroni al Spinaci mit Spinat-Cremesauce",
-        "en": "macaroni al Spinaci with spinach cream sauce"
+        "de": "Pasta al Tonno mit Thunfisch und Oliven in Tomatensauce",
+        "en": "pasta al Tonno with tuna and olives in tomato sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "7",
+        "a1",
+        "d"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pasta alla caponata mit mediterranem gemüse in tomatensugo",
+      "name": {
+        "de": "Pasta alla Caponata mit mediterranem Gemüse in Tomatensugo",
+        "en": "pasta alla Caponata with mediterranean vegetables in tomato sugo"
       },
       "labels": [
         {
@@ -159,18 +229,17 @@
         }
       ],
       "codes": [
-        "a1",
-        "f"
+        "a1"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "makkaroni alla cipolla mit geflügelhackfleisch in zwiebel-sahnesauce",
+      "key": "pasta alla cipolla mit geflügelhackfleisch in zwiebel-sahnesauce",
       "name": {
-        "de": "Makkaroni alla Cipolla mit Geflügelhackfleisch in Zwiebel-Sahnesauce",
-        "en": "macaroni alla Cipolla with chicken breast strips in onion cream sauce"
+        "de": "Pasta alla Cipolla mit Geflügelhackfleisch in Zwiebel-Sahnesauce",
+        "en": "pasta alla Cipolla with chicken breast strips in onion cream sauce"
       },
       "labels": [
         {
