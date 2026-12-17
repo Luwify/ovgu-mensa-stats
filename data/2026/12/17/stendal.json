@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "champignon-sahne-hähnchen, blumenkohl oder rosenkohl, kartoffelstampf oder spätzle",
+      "key": "champignon-sahne-hähnchen, blumenkohl oder rosenkohl, kartoffelstampf oder basmatireis",
       "name": {
-        "de": "Champignon-Sahne-Hähnchen, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Spätzle",
-        "en": "mushroom cream chicken, cauliflower or brussel sprouts, mashed potatoes or spaetzle"
+        "de": "Champignon-Sahne-Hähnchen, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Basmatireis",
+        "en": "mushroom cream chicken, cauliflower or brussel sprouts, mashed potatoes or basmati rice"
       },
       "labels": [],
       "prices": {
@@ -33,7 +33,6 @@
       "codes": [
         "3",
         "a1",
-        "c",
         "g"
       ],
       "dinner": false,
@@ -70,10 +69,10 @@
       "section": null
     },
     {
-      "key": "walnuss-cheddar-burger mit birnen-chutney und rucola-friseesalat, pommes frites, gemüsesalsa",
+      "key": "walnuss-cheddar-burger mit pfirsich-chutney und rucola-friseesalat, pommes frites, gemüsesalsa",
       "name": {
-        "de": "Walnuss-Cheddar-Burger mit Birnen-Chutney und Rucola-Friseesalat, Pommes Frites, Gemüsesalsa",
-        "en": "Walnut and cheddar burger with pear chutney and arugula endive salad, french fries, vegetable salsa"
+        "de": "Walnuss-Cheddar-Burger mit Pfirsich-Chutney und Rucola-Friseesalat, Pommes Frites, Gemüsesalsa",
+        "en": "Walnut and cheddar burger with peach chutney and arugula endive salad, french fries, vegetable salsa"
       },
       "labels": [],
       "prices": {
@@ -91,7 +90,6 @@
       "codes": [
         "1",
         "2",
-        "3",
         "5",
         "a1",
         "a2",

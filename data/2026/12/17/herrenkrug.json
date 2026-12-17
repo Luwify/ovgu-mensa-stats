@@ -12,12 +12,17 @@
   "source": "main",
   "dishes": [
     {
-      "key": "rindergulasch, blumenkohl oder rosenkohl, kartoffelstampf oder spätzle",
+      "key": "rindergulasch, rotkohl oder rosenkohl, kartoffelstampf oder kartoffelklöße",
       "name": {
-        "de": "Rindergulasch, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Spätzle",
-        "en": "beef goulash, cauliflower or brussel sprouts, mashed potatoes or spaetzle"
+        "de": "Rindergulasch, Rotkohl oder Rosenkohl, Kartoffelstampf oder Kartoffelklöße",
+        "en": "beef goulash, red cabbage or brussel sprouts, mashed potatoes or potato dumplings"
       },
-      "labels": [],
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
       "prices": {
         "students": 400,
         "staff": 570,
@@ -32,19 +37,21 @@
       ],
       "codes": [
         "3",
+        "5",
+        "9",
         "a1",
-        "c",
-        "g"
+        "g",
+        "l"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "gebackenes schweinerückensteak in senf-zwiebel-eihülle, rahmsauce, blumenkohl oder rosenkohl, kartoffelstampf oder spätzle",
+      "key": "gebackenes schweinerückensteak in senf-zwiebel-eihülle, rahmsauce, rotkohl oder rosenkohl, kartoffelstampf oder kartoffelklöße",
       "name": {
-        "de": "Gebackenes Schweinerückensteak in Senf-Zwiebel-Eihülle, Rahmsauce, Blumenkohl oder Rosenkohl, Kartoffelstampf oder Spätzle",
-        "en": "baked pork loin steak in mustard-onion-egg coating, cream sauce, cauliflower or brussel sprouts, mashed potatoes or spaetzle"
+        "de": "Gebackenes Schweinerückensteak in Senf-Zwiebel-Eihülle, Rahmsauce, Rotkohl oder Rosenkohl, Kartoffelstampf oder Kartoffelklöße",
+        "en": "baked pork loin steak in mustard-onion-egg coating, cream sauce, red cabbage or brussel sprouts, mashed potatoes or potato dumplings"
       },
       "labels": [],
       "prices": {
@@ -62,6 +69,7 @@
       "codes": [
         "3",
         "5",
+        "9",
         "a1",
         "c",
         "g",
@@ -73,10 +81,10 @@
       "section": null
     },
     {
-      "key": "seelachsfilet im sesammantel, schwarzwurzel-möhrenragout, grüne bandnudeln",
+      "key": "seelachsfilet im sesammantel, gemüseragout, grüne bandnudeln",
       "name": {
-        "de": "Seelachsfilet im Sesammantel, Schwarzwurzel-Möhrenragout, grüne Bandnudeln",
-        "en": "pollock fillet in sesame crust, salsify carrot ragout, green ribbon noodles"
+        "de": "Seelachsfilet im Sesammantel, Gemüseragout, grüne Bandnudeln",
+        "en": "Sesame-crusted pollock fillet, vegetable ragout, green ribbon noodlesdles"
       },
       "labels": [],
       "prices": {
@@ -89,11 +97,16 @@
         {
           "key": "fisch",
           "label": "Fisch"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
         }
       ],
       "codes": [
         "a1",
         "d",
+        "f",
         "g",
         "k"
       ],
@@ -102,10 +115,10 @@
       "section": null
     },
     {
-      "key": "sojafrikassee mit spargel, champignons und kapern, möhren-erbsengemüse, langkornreis",
+      "key": "sojafrikassee mit spargel, champignons und kapern, möhren-erbsengemüse, reis",
       "name": {
-        "de": "Sojafrikassee mit Spargel, Champignons und Kapern, Möhren-Erbsengemüse, Langkornreis",
-        "en": "soya fricassee with asparagus, champignons and capers, carrot pea vegetables, long grain rice"
+        "de": "Sojafrikassee mit Spargel, Champignons und Kapern, Möhren-Erbsengemüse, Reis",
+        "en": "soya fricassee with asparagus, champignons and capers, carrot pea vegetables, rice"
       },
       "labels": [
         {
@@ -135,6 +148,46 @@
       "section": null
     },
     {
+      "key": "hähnchenbrust formaggio mit kräuter-frischkäsefüllung, rahmsauce, rotkohl oder rosenkohl, kartoffelstampf oder kartoffelklöße",
+      "name": {
+        "de": "Hähnchenbrust Formaggio mit Kräuter-Frischkäsefüllung, Rahmsauce, Rotkohl oder Rosenkohl, Kartoffelstampf oder Kartoffelklöße",
+        "en": "chicken breast Formaggio with herb and cream cheese filling, cream sauce, red cabbage or brussel sprouts, mashed potatoes or potato dumplings"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "9",
+        "a1",
+        "g",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "walnuss-cheddar-burger mit birnen-chutney und rucola-friseesalat, pommes frites, gemüsesalsa",
       "name": {
         "de": "Walnuss-Cheddar-Burger mit Birnen-Chutney und Rucola-Friseesalat, Pommes Frites, Gemüsesalsa",
@@ -154,7 +207,6 @@
         }
       ],
       "codes": [
-        "1",
         "2",
         "3",
         "5",

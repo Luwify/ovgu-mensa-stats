@@ -77,38 +77,6 @@
         "de": "Bunte Gemüse-Paella mit gebratenem Räuchertofu",
         "en": "colourful vegetable paella with fried smoked tofu"
       },
-      "labels": [
-        {
-          "de": "Grab the prep",
-          "en": "Grab the prep"
-        }
-      ],
-      "prices": {
-        "students": 200,
-        "staff": 380,
-        "guests": 520
-      },
-      "unassignedPrices": [],
-      "tags": [
-        {
-          "key": "vegan",
-          "label": "vegan"
-        }
-      ],
-      "codes": [
-        "2",
-        "f"
-      ],
-      "dinner": false,
-      "cake": false,
-      "section": null
-    },
-    {
-      "key": "bunte gemüse-paella mit gebratenem räuchertofu",
-      "name": {
-        "de": "Bunte Gemüse-Paella mit gebratenem Räuchertofu",
-        "en": "colourful vegetable paella with fried smoked tofu"
-      },
       "labels": [],
       "prices": {
         "students": 200,
