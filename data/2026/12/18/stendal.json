@@ -39,10 +39,10 @@
       "section": null
     },
     {
-      "key": "schmorkohl mit rinderhackfleisch, salzkartoffeln",
+      "key": "schmorkohl mit rinderhackfleisch, kartoffelpüree",
       "name": {
-        "de": "Schmorkohl mit Rinderhackfleisch, Salzkartoffeln",
-        "en": "braised kalee with minced beef meat, salt potatoes"
+        "de": "Schmorkohl mit Rinderhackfleisch, Kartoffelpüree",
+        "en": "braised kalee with minced beef meat, mashed potatoes"
       },
       "labels": [],
       "prices": {
@@ -58,6 +58,8 @@
         }
       ],
       "codes": [
+        "3",
+        "g",
         "j"
       ],
       "dinner": false,

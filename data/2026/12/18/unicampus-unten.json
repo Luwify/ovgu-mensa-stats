@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "käseschnitzel, tomatensauce, spirelli-nudeln oder pommes frites, marinierte blattsalate",
+      "key": "käseschnitzel, tomatensauce, spaghetti oder pommes frites, marinierte blattsalate",
       "name": {
-        "de": "Käseschnitzel, Tomatensauce, Spirelli-Nudeln oder Pommes Frites, marinierte Blattsalate",
-        "en": "cheese escalope, tomato sauce, spirelli noodles or French fries, marinated leaf salads"
+        "de": "Käseschnitzel, Tomatensauce, Spaghetti oder Pommes Frites, marinierte Blattsalate",
+        "en": "cheese escalope, tomato sauce, spaghetti or French fries, marinated leaf salads"
       },
       "labels": [],
       "prices": {
@@ -75,7 +75,7 @@
       "key": "bunte gemüse-paella mit gebratenem räuchertofu",
       "name": {
         "de": "Bunte Gemüse-Paella mit gebratenem Räuchertofu",
-        "en": "colourful vegetable paella with fried smoked tofu"
+        "en": "colourful vegetable paella with fried tofu"
       },
       "labels": [],
       "prices": {
@@ -93,6 +93,44 @@
       "codes": [
         "2",
         "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "champignon-sahne-hähnchen, asiatischem pfannengemüse oder mais, couscous oder pommes frites",
+      "name": {
+        "de": "Champignon-Sahne-Hähnchen, asiatischem Pfannengemüse oder Mais, Couscous oder Pommes Frites",
+        "en": "mushroom cream chicken, asian pan vegetables or corn, couscous or French fries"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "2",
+        "a1",
+        "f",
+        "g"
       ],
       "dinner": false,
       "cake": false,
@@ -145,47 +183,48 @@
           "label": "Suppe"
         },
         {
-          "key": "vegetarisch",
-          "label": "vegetarisch"
+          "key": "vegan",
+          "label": "vegan"
         }
       ],
       "codes": [
-        "g"
+        "f"
       ],
       "dinner": false,
       "cake": false,
       "section": null
     },
     {
-      "key": "yellow thai curry mit plantbased chicken, möhren, zuckerschoten, paprika, sprossen und erdnüssen, langkornreis",
+      "key": "sojageschnetzeltes mit ananas, paprika, karotte, bambus und lauch in süß-saurer sauce, langkornreis",
       "name": {
-        "de": "Yellow Thai Curry mit Plantbased Chicken, Möhren, Zuckerschoten, Paprika, Sprossen und Erdnüssen, Langkornreis",
-        "en": "Yellow Thai curry with plant-based chicken, carrots, mangetout, bell pepper, sprouts and peanuts, long grain rice"
+        "de": "Sojageschnetzeltes mit Ananas, Paprika, Karotte, Bambus und Lauch in süß-saurer Sauce, Langkornreis",
+        "en": "soya strips with pineapple, bell pepper, carrot, bamboo and leek in sweet and sour sauce, long grain rice"
       },
       "labels": [
         {
           "de": "Abendessen im Café Latte",
           "en": "Dinner at Café Latte"
+        },
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
         }
       ],
       "prices": {
-        "students": 340,
-        "staff": 510,
-        "guests": 650
+        "students": 200,
+        "staff": 380,
+        "guests": 520
       },
       "unassignedPrices": [],
       "tags": [
-        {
-          "key": "knoblauch",
-          "label": "Knoblauch"
-        },
         {
           "key": "vegan",
           "label": "vegan"
         }
       ],
       "codes": [
-        "e",
+        "2",
+        "9",
         "f"
       ],
       "dinner": true,

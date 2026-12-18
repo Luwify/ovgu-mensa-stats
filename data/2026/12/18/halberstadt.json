@@ -12,10 +12,10 @@
   "source": "main",
   "dishes": [
     {
-      "key": "currywurstpfanne, pommes frites, weißkrautsalat",
+      "key": "currywurstpfanne, pommes frites, beilagensalat",
       "name": {
-        "de": "Currywurstpfanne, Pommes Frites, Weißkrautsalat",
-        "en": "curry wurst pan, french fries, white cabbage salad"
+        "de": "Currywurstpfanne, Pommes Frites, Beilagensalat",
+        "en": "curry wurst pan, french fries, side salad"
       },
       "labels": [],
       "prices": {
@@ -32,10 +32,12 @@
       ],
       "codes": [
         "3",
+        "5",
         "8",
         "9",
         "i",
-        "j"
+        "j",
+        "l"
       ],
       "dinner": false,
       "cake": false,
@@ -68,6 +70,73 @@
         "1",
         "a1",
         "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pflaumen-streusel-kuchen vom blech",
+      "name": {
+        "de": "Pflaumen-Streusel-Kuchen vom Blech",
+        "en": "plum crumble cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "hähnchengeschnetzeltes hubertus art mit waldpilzen und lauch in rahmsauce, beilagensalat, pommes frites",
+      "name": {
+        "de": "Hähnchengeschnetzeltes Hubertus Art mit Waldpilzen und Lauch in Rahmsauce, Beilagensalat, Pommes Frites",
+        "en": "chicken slices in cream sauce 'Hubertus style' with forest mushrooms and leek in cream sauce, side salad, french fries"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "3",
+        "5",
+        "g",
+        "l"
       ],
       "dinner": false,
       "cake": false,

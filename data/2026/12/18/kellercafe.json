@@ -45,7 +45,12 @@
         "de": "Schweineschnitzel, Champignon-Cremesauce, Pommes Frites, marinierte Blattsalate",
         "en": "pork escalope with breading, champignon cream sauce, french fries, marinated leaf salads"
       },
-      "labels": [],
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
       "prices": {
         "students": 340,
         "staff": 510,
@@ -76,7 +81,12 @@
         "de": "Veganes Schnitzel, Champignon-Cremesauce, Pommes Frites, marinierte Blattsalate",
         "en": "Vegan escalope, champignon cream sauce, french fries, marinated leaf salads"
       },
-      "labels": [],
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
       "prices": {
         "students": 340,
         "staff": 510,

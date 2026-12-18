@@ -52,10 +52,10 @@
       "section": null
     },
     {
-      "key": "rinderhacksteak mit frischkäsefüllung, metaxasauce, bunter weißkrautsalat, pommes frites",
+      "key": "rinderhacksteak mit frischkäsefüllung, metaxasauce, bunter weißkrautsalat, langkornreis",
       "name": {
-        "de": "Rinderhacksteak mit Frischkäsefüllung, Metaxasauce, bunter Weißkrautsalat, Pommes Frites",
-        "en": "minced beef steak with cream cheese filling, metaxa sauce, colourful white cabbage salad, french fries"
+        "de": "Rinderhacksteak mit Frischkäsefüllung, Metaxasauce, bunter Weißkrautsalat, Langkornreis",
+        "en": "minced beef steak with cream cheese filling, metaxa sauce, colourful white cabbage salad, long grain rice"
       },
       "labels": [
         {
@@ -124,6 +124,42 @@
       "codes": [
         "3",
         "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "chili con carne, langkornreis oder nudeln, bunter weißkrautsalat",
+      "name": {
+        "de": "Chili con carne, Langkornreis oder Nudeln, bunter Weißkrautsalat",
+        "en": "chili con care, long grain rice or noodles, colourful white cabbage salad"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "2",
+        "a1"
       ],
       "dinner": false,
       "cake": false,
