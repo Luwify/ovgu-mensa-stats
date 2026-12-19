@@ -47,6 +47,37 @@
       "section": null
     },
     {
+      "key": "nudelauflauf",
+      "name": {
+        "de": "Nudelauflauf",
+        "en": "Pasta casserole"
+      },
+      "labels": [
+        {
+          "de": "Save the meal",
+          "en": "Save the meal"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "a1"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
       "key": "glühweingulasch mit plantbased-chunks und wintergemüse mit kartoffelpüree",
       "name": {
         "de": "Glühweingulasch mit Plantbased-Chunks und Wintergemüse mit Kartoffelpüree",
