@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "date": "2027-01-04",
+  "mensa": {
+    "id": "wernigerode",
+    "name": {
+      "de": "Wernigerode",
+      "en": "Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "bunte bulgur-gemüsepfanne, aprikosen-tomatenchutney",
+      "name": {
+        "de": "Bunte Bulgur-Gemüsepfanne, Aprikosen-Tomatenchutney",
+        "en": "colourful bulgur vegetable pan, apricot tomato chutney"
+      },
+      "labels": [
+        {
+          "de": "Veganuary",
+          "en": "Veganuary"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "5",
+        "a1",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "putenschnitzel, rahmsauce, balkangemüse, salzkartoffeln",
+      "name": {
+        "de": "Putenschnitzel, Rahmsauce, Balkangemüse, Salzkartoffeln",
+        "en": "turkey escalope, cream sauce, Balkan vegetables, salt potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "date": "2027-01-04",
+  "mensa": {
+    "id": "herrenkrug",
+    "name": {
+      "de": "Herrenkrug",
+      "en": "Herrenkrug"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "königsberger klopse vom kalb, kapernsoße, salzkartoffeln oder langkornreis, rote beete-salat",
+      "name": {
+        "de": "Königsberger Klopse vom Kalb, Kapernsoße, Salzkartoffeln oder Langkornreis, Rote Beete-Salat",
+        "en": "'Königsberger style' veal meatballs, caper sauce, salt potatoes or long grain rice, beetroot salad"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "9",
+        "a1",
+        "a3",
+        "c",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "putenschnitzel, rahmsauce, balkangemüse, pommes frites oder salzkartoffeln",
+      "name": {
+        "de": "Putenschnitzel, Rahmsauce, Balkangemüse, Pommes Frites oder Salzkartoffeln",
+        "en": "turkey escalope, cream sauce, Balkan vegetables, french fries or salt potatoes"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "bunte bulgur-gemüsepfanne, aprikosen-tomatenchutney",
+      "name": {
+        "de": "Bunte Bulgur-Gemüsepfanne, Aprikosen-Tomatenchutney",
+        "en": "colourful bulgur vegetable pan, apricot tomato chutney"
+      },
+      "labels": [
+        {
+          "de": "Ausgabe Cafeteria",
+          "en": "Counter Cafeteria"
+        },
+        {
+          "de": "Veganuary",
+          "en": "Veganuary"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "5",
+        "a1",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "portion pommes frites, ketchup oder mayonnaise, marinierte blattsalate",
+      "name": {
+        "de": "Portion Pommes Frites, Ketchup oder Mayonnaise, marinierte Blattsalate",
+        "en": "Serving of french fries, ketchup or mayonnaise, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "3",
+        "c",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pasta al peperoni mit paprika-chili-cremesauce",
+      "name": {
+        "de": "Pasta al Peperoni mit Paprika-Chili-Cremesauce",
+        "en": "pasta al Peperoni with paprika chili cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Veganuary",
+          "en": "Veganuary"
+        },
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "2",
+        "a1",
+        "f"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "pasta alla cesare mit geflügelhackfleisch in käse-sahnesauce",
+      "name": {
+        "de": "Pasta alla Cesare mit Geflügelhackfleisch in Käse-Sahnesauce",
+        "en": "pasta alla Cesare with minced poultry in cheese cream sauce"
+      },
+      "labels": [
+        {
+          "de": "Pastabuffet",
+          "en": "pasta buffet"
+        }
+      ],
+      "prices": {
+        "students": 50,
+        "staff": 80,
+        "guests": 110
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "1",
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}
