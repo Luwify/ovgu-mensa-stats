@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "date": "2027-01-05",
+  "mensa": {
+    "id": "unicampus-unten",
+    "name": {
+      "de": "UniCampus unten",
+      "en": "UniCampus lower"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "2 back-hirtenkäse, tomaten-olivendip, ratatouille, bio-langkornreis",
+      "name": {
+        "de": "2 Back-Hirtenkäse, Tomaten-Olivendip, Ratatouille, BIO-Langkornreis",
+        "en": "2 baked herder's cheese, tomato olive dip, ratatouille, organic long grain rice"
+      },
+      "labels": [],
+      "prices": {
+        "students": 380,
+        "staff": 550,
+        "guests": 690
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "7",
+        "a1",
+        "a2",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "new orleans beef-burger mit honey-bbq-sauce und röstzwiebeln, kartoffelspalten, buttermilch-ranch-dip",
+      "name": {
+        "de": "New Orleans Beef-Burger mit Honey-BBQ-Sauce und Röstzwiebeln, Kartoffelspalten, Buttermilch-Ranch-Dip",
+        "en": "New Orleans beef burger with honey BBQ sauce and fried onions, potato wedges, buttermilk ranch dip"
+      },
+      "labels": [],
+      "prices": {
+        "students": 400,
+        "staff": 570,
+        "guests": 710
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "rind",
+          "label": "Rind"
+        }
+      ],
+      "codes": [
+        "1",
+        "9",
+        "a1",
+        "c",
+        "g",
+        "i",
+        "j",
+        "k"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "one-pot pasta mit brokkoli, champignons, tomaten und basilikum",
+      "name": {
+        "de": "One-Pot Pasta mit Brokkoli, Champignons, Tomaten und Basilikum",
+        "en": "One-pot pasta with broccoli, champignons, tomato and basil"
+      },
+      "labels": [
+        {
+          "de": "Veganuary",
+          "en": "Veganuary"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "5",
+        "a1",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "gebratene hähnchenbrust, kerbelsauce, leipziger allerlei, wildreismischung oder kartoffelkroketten",
+      "name": {
+        "de": "Gebratene Hähnchenbrust, Kerbelsauce, Leipziger Allerlei, Wildreismischung oder Kartoffelkroketten",
+        "en": "fried chicken breast, chervil sauce, mixed vegetables 'Leipzig style', wild rice mix and potato croquettes"
+      },
+      "labels": [
+        {
+          "de": "Aktionstheke",
+          "en": "Promotional counter"
+        }
+      ],
+      "prices": {
+        "students": 340,
+        "staff": 510,
+        "guests": 650
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "a1",
+        "g"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "saftiger mohn-schmand-kuchen vom blech",
+      "name": {
+        "de": "Saftiger Mohn-Schmand-Kuchen vom Blech",
+        "en": "juicy poppy seed sour cream cake from the baking tray"
+      },
+      "labels": [
+        {
+          "de": "Der heutige Lieblingskuchen vom Mensa-Team",
+          "en": "Today's favorite cake of the Mensa team"
+        }
+      ],
+      "prices": {
+        "students": 150,
+        "staff": 180,
+        "guests": 210
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "c",
+        "g"
+      ],
+      "dinner": false,
+      "cake": true,
+      "section": null
+    },
+    {
+      "key": "kartoffel-blumenkohl-brokkoliauflauf",
+      "name": {
+        "de": "Kartoffel-Blumenkohl-Brokkoliauflauf",
+        "en": "potato cauliflower broccoli casserole"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 220,
+        "staff": 390,
+        "guests": 530
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegetarisch",
+          "label": "vegetarisch"
+        }
+      ],
+      "codes": [
+        "c",
+        "g"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "backed cauli wings, champignon-cremesauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Backed Cauli Wings, Champignon-Cremesauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "Baked Cauli Wings, champignon cream sauce, mashed potatoes or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        },
+        {
+          "de": "Veganuary",
+          "en": "Veganuary"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "5",
+        "a1",
+        "a4",
+        "f",
+        "l"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "hähnchen-cordon bleu mit putenkochschinken-goudafüllung, champignon-cremesauce, kartoffelstampf oder pommes frites, marinierte blattsalate",
+      "name": {
+        "de": "Hähnchen-Cordon bleu mit Putenkochschinken-Goudafüllung, Champignon-Cremesauce, Kartoffelstampf oder Pommes Frites, marinierte Blattsalate",
+        "en": "chicken cordon bleu with cooked turkey ham Gouda cheese filling, champignon cream sauce, mashed potatoes or French fries, marinated leaf salads"
+      },
+      "labels": [
+        {
+          "de": "Abendessen im unteren Speisesaal",
+          "en": "Dinner in the lower dining room"
+        }
+      ],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "gefluegel",
+          "label": "Geflügel"
+        }
+      ],
+      "codes": [
+        "1",
+        "2",
+        "5",
+        "8",
+        "a1",
+        "a4",
+        "f",
+        "g",
+        "l"
+      ],
+      "dinner": true,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

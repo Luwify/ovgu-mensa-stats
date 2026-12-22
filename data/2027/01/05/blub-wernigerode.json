@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "date": "2027-01-05",
+  "mensa": {
+    "id": "blub-wernigerode",
+    "name": {
+      "de": "blub Wernigerode",
+      "en": "blub Wernigerode"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "heiße bockwurst, kartoffelsalat, senf oder ketchup",
+      "name": {
+        "de": "Heiße Bockwurst, Kartoffelsalat, Senf oder Ketchup",
+        "en": "mit Kartoffelsalat und Senf oder Ketchup, potato salad, mustard or ketchup"
+      },
+      "labels": [],
+      "prices": {
+        "students": 230,
+        "staff": 400,
+        "guests": 555
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        },
+        {
+          "key": "schwein",
+          "label": "Schwein"
+        }
+      ],
+      "codes": [
+        "2",
+        "3",
+        "8",
+        "9",
+        "a1",
+        "f",
+        "i",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}

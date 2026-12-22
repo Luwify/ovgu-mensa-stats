@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "date": "2027-01-05",
+  "mensa": {
+    "id": "halberstadt",
+    "name": {
+      "de": "DomCafete Halberstadt",
+      "en": "DomCafete Halberstadt"
+    }
+  },
+  "fixed": false,
+  "source": "main",
+  "dishes": [
+    {
+      "key": "one-pot pasta mit brokkoli, champignons, tomaten und basilikum",
+      "name": {
+        "de": "One-Pot Pasta mit Brokkoli, Champignons, Tomaten und Basilikum",
+        "en": "One-pot pasta with broccoli, champignons, tomato and basil"
+      },
+      "labels": [
+        {
+          "de": "Veganuary",
+          "en": "Veganuary"
+        }
+      ],
+      "prices": {
+        "students": 200,
+        "staff": 380,
+        "guests": 520
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "vegan",
+          "label": "vegan"
+        }
+      ],
+      "codes": [
+        "1",
+        "5",
+        "a1",
+        "l"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    },
+    {
+      "key": "fish and chips, kräuter-aioli, marinierte blattsalate",
+      "name": {
+        "de": "Fish and Chips, Kräuter-Aioli, marinierte Blattsalate",
+        "en": "Fish and Chips, herb aioli, marinated leaf salads"
+      },
+      "labels": [],
+      "prices": {
+        "students": 370,
+        "staff": 540,
+        "guests": 680
+      },
+      "unassignedPrices": [],
+      "tags": [
+        {
+          "key": "fisch",
+          "label": "Fisch"
+        },
+        {
+          "key": "knoblauch",
+          "label": "Knoblauch"
+        }
+      ],
+      "codes": [
+        "a1",
+        "a4",
+        "d",
+        "f",
+        "g",
+        "j"
+      ],
+      "dinner": false,
+      "cake": false,
+      "section": null
+    }
+  ]
+}
